@@ -44,7 +44,9 @@ export const languages = {
   "tl": { label: "Tagalog", path: "/tl/" },
   "bn": { label: "বাংলা", path: "/bn/" },
   "hi": { label: "हिंदी", path: "/hi/"},
-  
+
+  // Languages in Caucasus
+  "hy": { label: "Հայերեն", path: "/hy" },
 
   // CJK (East Asian)
   "zh-CN": { label: "简体中文", path: "/zh-CN/" },
