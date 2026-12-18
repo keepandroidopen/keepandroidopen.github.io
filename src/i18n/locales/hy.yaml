@@ -36,25 +36,6 @@ title: "Եկե՛ք Android-ը բաց պահենք"
 # [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
 description: "Ձեր հեռախոսը շուտով կդադարի ձերը լինելուց։ 2027 թվականին Google-ը կարգելափակի Android-ի բոլոր այն հավելվածները, որոնց մշակողները չեն գրանցվել ընկերությունում։"
 
-# Shared site strings (also used by CTA/footer on other pages)
-# [en] contact_header: "Contact"
-contact_header: "Կոնտակտներ"
-# [en] contact_email: "Email"
-contact_email: "Էլ․ փոստ"
-# [en] site_problems_header: "Problems"
-site_problems_header: "Խնդիրներ"
-# [en] site_report_issues: "Report Site Issues"
-site_report_issues: "Զեկուցել սխալի մասին"
-# [en] site_disclaimer: "**Disclaimer:** This website is a community-driven noncommercial undertaking. It is operated solely for informational and educational purposes."
-site_disclaimer: >-
-  **Նախազգուշացում․** Այս կայքը համայնքի կողմից իրականացվող ոչ առևտրային նախաձեռնություն է։ Այն գործում է բացառապես տեղեկատվական և կրթական նպատակներով։
-# [en] site_privacy: "**Privacy:** This site uses no cookies and performs no user tracking or logging."
-site_privacy: "**Գաղտնիություն․** Կայքը չի օգտագործում քուքիներ (cookies) և չի հետևում օգտատերերին։"
-# [en] site_copyright: "**Copyright:** None. This work is marked"
-site_copyright: "**Հեղինակային իրավունք՝** Բացակայում է։ Այս աշխատանքը նշված է"
-# [en] open_letter_cta: "Read our open letter opposing the Android Developer Verification program"
-open_letter_cta: "Կարդացեք Android-ի մշակողների ստուգման ծրագրի դեմ ուղղված մեր բաց նամակը"
-
 #Hero
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Ձեր հեռախոսը շուտով կդադարի ձերը լինելուց։"
@@ -64,18 +45,6 @@ hero_countdown_label: "օր է մնացել մինչև սահմանափակու�
 hero_sub: "2027 թվականից[*](FAQ_URL) սկսած՝ Google-ի կողմից իրականացվող աննկատ թարմացումը կարգելափակի Android-ի ցանկացած հավելված, որի մշակողը չի գրանցվել Google-ում, չի ստորագրել պայմանագիրը, չի կատարել վճարում և պետական ​​մարմնի կողմից տրված անձը հաստատող փաստաթղթի միջոցով չի հաստատել իր ինքնությունը։"
 # [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Ամբողջ աշխարհում՝ յուրաքանչյուր հավելված և յուրաքանչյուր սարքավորում՝ առանց հրաժարվելու հնարավորության։"
-
-# Social button labels
-# [en] spread_label_x: "Post on X"
-spread_label_x: "Կիսվել X հարթակում"
-# [en] spread_label_mastodon: "Post on Mastodon"
-spread_label_mastodon: "Կիսվել Mastodon-ում"
-# [en] spread_label_bluesky: "Post on Bluesky"
-spread_label_bluesky: "Կիսվել Bluesky-ում"
-# [en] spread_label_linkedin: "LinkedIn"
-spread_label_linkedin: "LinkedIn"
-# [en] spread_label_facebook: "Facebook"
-spread_label_facebook: "Facebook"
 
 # What Google is doing
 # [en] what_heading: "What Google is doing"
@@ -109,23 +78,26 @@ impact_you_heading: "Ձեզ"
 impact_you_p1: "Դուք գնել եք Android սմարթֆոն, քանի որ Google-ը հայտարարել էր, որ այն բաց օպերացիոն համակարգ է։ Դուք ազատ էիք տեղադրել այն ամենը, ինչ ցանկանում էիք. պայմանավորվածությունը հենց այդպիսին էր։"
 # [en] impact_you_p2: "Google is now rewriting that deal, retroactively, on hardware you already own. After the update lands, you can only run software that Google has pre-approved. On your phone: *your* property, that *you* paid for."
 impact_you_p2: >-
-  Այժմ Google-ը փոխում է այդ պայմանավորվածությունը՝ այն սարքավորումների դեպքում, որոնք արդեն իսկ ձեր սեփականությունն են։ Թարմացումը տեղադրելուց հետո դուք կկարողանաք գործարկել միայն այն հավելվածները, որոնք նախապես հաստատվել են Google-ի կողմից։ Ձեր իսկ սմարթֆոնի վրա՝ ձեր սեփականության, որի համար դուք վճարել եք։
+  Այժմ Google-ը փոխում է այդ պայմանավորվածությունը՝ այն սարքավորումների դեպքում, որոնք արդեն իսկ ձեր սեփականությունն են։ Թարմացումը տեղադրելուց հետո դուք կկարողանաք գործարկել միայն այն հավելվածները, որոնք նախապես հաստատվել են Google-ի կողմից։
+  Ձեր իսկ սմարթֆոնի վրա՝ ձեր սեփականության, որի համար դուք վճարել եք։
 # [en] impact_dev_heading: "Independent developers"
 impact_dev_heading: "Անկախ մշակողներին"
 # [en] impact_dev_p1: "A teenager's first app, a volunteer's privacy tool, or a company's confidential internal beta. It doesn't matter. After September 2026, none of these can be installed without Google's blessing."
 impact_dev_p1: >-
-  Լինի դա դեռահասի ստեղծած առաջին հավելվածը, կամավորների կողմից մշակված՝ գաղտնիության պաշտպանության գործիք, թե ընկերության ներքին, գաղտնի բետա-տարբերակ՝ տարբերություն չկա։ Մինչև 2027 թվականը դրանցից ոչ մեկը հնարավոր չի լինի տեղադրել առանց Google-ի հաստատման։
+  Լինի դա դեռահասի ստեղծած առաջին հավելվածը, կամավորների կողմից մշակված՝ գաղտնիության պաշտպանության գործիք, թե ընկերության ներքին, գաղտնի բետա-տարբերակ՝ տարբերություն չկա։
+  Մինչև 2027 թվականը դրանցից ոչ մեկը հնարավոր չի լինի տեղադրել առանց Google-ի հաստատման։
 # [en] impact_dev_p2: "[F-Droid](https://f-droid.org), home to thousands of free and open-source Android apps, has called this an [\"existential\" threat](https://f-droid.org/en/2025/09/29/google-developer-registration-decree.html). Cory Doctorow calls it [\"Darth Android\"](https://pluralistic.net/2025/09/01/fulu/)."
 impact_dev_p2: >-
-  [F-Droid](https://f-droid.org)-ը, որտեղ հասանելի են հազարավոր անվճար, բաց կոդով Android հավելվածներ, սա որակել է որպես [գոյաբանական սպառնալիք](https://f-droid.org/en/2025/09/29/google-developer-registration-decree.html)։ Քորի Դոկտորոուն սա անվանում է [«Darth Android» («Դարթ Անդրոիդ»)](https://pluralistic.net/2025/09/01/fulu/)։
+  [F-Droid](https://f-droid.org)-ը, որտեղ հասանելի են հազարավոր անվճար, բաց կոդով Android հավելվածներ, սա որակել է որպես [գոյաբանական սպառնալիք](https://f-droid.org/en/2025/09/29/google-developer-registration-decree.html)։
+  Քորի Դոկտորոուն սա անվանում է [«Darth Android» («Դարթ Անդրոիդ»)](https://pluralistic.net/2025/09/01/fulu/)։
 # [en] impact_gov_heading: "Governments & civil society"
 impact_gov_heading: "Կառավարություններին և քաղաքացիական հասարակություններին։"
 # [en] impact_gov_p1: "Google has a [documented track record](https://www.aclu.org/news/free-speech/app-store-oligopoly) of complying when authoritarian regimes demand app removals. With this program, the software that runs your country's institutions will exist at the pleasure of a single unaccountable foreign corporation."
 impact_gov_p1: >-
-  Google-ն ունի հավելվածները ավտորիտար վարչակարգերի պահանջով հեռացնելու [փաստագրված պատմություն](https://www.aclu.org/news/free-speech/app-store-oligopoly)։ Այս ծրագրի միջոցով ձեր երկրի պետական ​​հաստատությունների գործունեությունն ապահովող ծրագրային ապահովումը լիովին կախվածության մեջ կհայտնվի մեկ օտարերկրյա ընկերության՝ որևէ մեկի առջև հաշվետու չլինող այդ ընկերության քմահաճույքներից։
+  Google-ն ունի հավելվածները ավտորիտար վարչակարգերի պահանջով հեռացնելու [փաստագրված պատմություն](https://www.aclu.org/news/free-speech/app-store-oligopoly)։
+  Այս ծրագրի միջոցով ձեր երկրի պետական ​​հաստատությունների գործունեությունն ապահովող ծրագրային ապահովումը լիովին կախվածության մեջ կհայտնվի մեկ օտարերկրյա ընկերության՝ որևէ մեկի առջև հաշվետու չլինող այդ ընկերության քմահաճույքներից։
 # [en] impact_gov_p2: "The [EFF calls](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship) app gatekeeping \"an ever-expanding pathway to internet censorship.\""
-impact_gov_p2: >-
-  [EFF](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship)-ը հավելվածների հասանելիության նկատմամբ վերահսկողությունը բնորոշում է որպես ինտերնետային գրաքննության տանող՝ «անընդհատ ընդլայնվող» ուղի։
+impact_gov_p2: "[EFF](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship)-ը հավելվածների հասանելիության նկատմամբ վերահսկողությունը բնորոշում է որպես ինտերնետային գրաքննության տանող՝ «անընդհատ ընդլայնվող» ուղի։"
 
 # Advanced flow
 # [en] flow_heading: "Google's \"escape hatch\" is a trap door"
@@ -172,9 +144,7 @@ precedent_p2: >-
   Android-ի բաց լինելը երբեք պարզապես մի հատկանիշ չի եղել, այլ՝ *խոստում*․ հենց այդ հատկանիշն էր այն տարբերում iPhone-ից։ Միլիոնավոր մարդիկ հենց այդ պատճառով են ընտրել Android-ը։
   Այժմ Google-ը դրժում է այդ խոստումը...
 # [en] precedent_arstechnica: "[Ars Technica](https://arstechnica.com/gadgets/2026/03/with-developer-verification-googles-apple-envy-threatens-to-dismantle-androids-open-legacy/): *\"Google's Apple envy threatens to dismantle Android's open legacy.\"*"
-precedent_arstechnica: >-
-  [Ars Technica](https://arstechnica.com/gadgets/2026/03/with-developer-verification-googles-apple-envy-threatens-to-dismantle-androids-open-legacy/):
-  *«Apple-ի հանդեպ Google-ի նախանձը սպառնում է քանդել Android-ի բաց ժառանգությունը»։*
+precedent_arstechnica: "[Ars Technica](https://arstechnica.com/gadgets/2026/03/with-developer-verification-googles-apple-envy-threatens-to-dismantle-androids-open-legacy/)՝ *«Apple-ի հանդեպ Google-ի նախանձը սպառնում է քանդել Android-ի բաց ժառանգությունը»։*"
 
 # Objections
 # [en] objections_heading: "But wait, isn't this..."
@@ -226,18 +196,15 @@ act_share: "**Տեղեկացրեք ուրիշներին այս էջի մասին
 # [en] act_astroturf: "**Push back on astroturfers.** The \"well, actually...\" crowd is out in force. Don't let them set the narrative."
 act_astroturf: "**Հակազդե՛ք նրանց աջակցությանը։** Հավաքվել են մեծ թվով այնպիսի մարդիկ, ովքեր սիրում են ամեն ինչ ուղղել՝ ասելով․ «Դե, իրականում...»։ Թույլ մի՛ տվեք, որ նրանք թելադրեն իրադարձությունների ընթացքը։"
 # [en] act_petition: "**[Sign the change.org petition](https://www.change.org/p/stop-google-from-limiting-apk-file-usage/)** and join the over 100,000 signatories who have made their voices heard."
-act_petition: >-
-  **[Ստորագրե՛ք change.org-ի խնդրագիրը](https://www.change.org/p/stop-google-from-limiting-apk-file-usage/)** և միացե՛ք ավելի քան 100,000 ստորագրողների, ովքեր բարձրաձայնել են իրենց դիրքորոշումը։
+act_petition: "**[Ստորագրե՛ք change.org-ի խնդրագիրը](https://www.change.org/p/stop-google-from-limiting-apk-file-usage/)** և միացե՛ք ավելի քան 100,000 ստորագրողների, ովքեր բարձրաձայնել են իրենց դիրքորոշումը։"
 # [en] act_letter: "**[Read and share our open letter](/open-letter)**"
 act_letter: "**[Կարդացե՛ք և տարածե՛ք մեր բաց նամակը](/open-letter)**"
 # [en] act_survey: "**Tell Google what you think of this** through their own [developer verification survey](https://docs.google.com/forms/d/e/1FAIpQLSfN3UQeNspQsZCO2ITkdzMxv81rJDEGGjO-UIDDY28Rz_GEVA/viewform?pli=1) <small>(for all the good that will do)</small>."
-act_survey: >-
-  **Հայտնեք Google-ին ձեր կարծիքը**՝ օգտվելով նրանց [մշակողների հաստատման հարցումից](https://docs.google.com/forms/d/e/1FAIpQLSfN3UQeNspQsZCO2ITkdzMxv81rJDEGGjO-UIDDY28Rz_GEVA/viewform?pli=1) <small>(եթե դա, իհարկե, ընդհանրապես որևէ նշանակություն ունի)</small>
+act_survey: "**Հայտնեք Google-ին ձեր կարծիքը**՝ օգտվելով նրանց [մշակողների հաստատման հարցումից](https://docs.google.com/forms/d/e/1FAIpQLSfN3UQeNspQsZCO2ITkdzMxv81rJDEGGjO-UIDDY28Rz_GEVA/viewform?pli=1) <small>(եթե դա, իհարկե, ընդհանրապես որևէ նշանակություն ունի)</small>"
 # [en] act_dev_heading: "Developers"
 act_dev_heading: "Մշակողներ"
 # [en] act_dev_intro: "<strong style=\"text-transform: uppercase;\">Do not sign up.</strong> Don't join the program by signing up for the Android Developer Console and agreeing to their irrevocable Terms and Conditions. Don't verify your identity. *Don't play ball.*"
-act_dev_intro: >-
-  <strong style="text-transform: uppercase;">Մի՛ գրանցվեք։</strong> Մի՛ միացեք այս ծրագրին՝ գրանցվելով Android Developer Console-ում և համաձայնելով դրա անշրջելի պայմաններին։ Մի՛ հաստատեք ձեր ինքնությունը։
+act_dev_intro: "<strong style=\"text-transform: uppercase;\">Մի՛ գրանցվեք։</strong> Մի՛ միացեք այս ծրագրին՝ գրանցվելով Android Developer Console-ում և համաձայնելով դրա անշրջելի պայմաններին։ Մի՛ հաստատեք ձեր ինքնությունը։"
 # [en] act_dev_resist: "Google's plan only works if developers comply. Don't."
 act_dev_resist: "Google-ի ծրագիրն աշխատում է միայն այն դեպքում, եթե մշակողները հետևեն դրան։ Մի՛ արեք դա։"
 # [en] act_dev_talk: "Talk other developers and organizations out of signing up."
@@ -249,8 +216,7 @@ act_dev_banner: "Ունե՞ք կայք։ [Ավելացրեք հետհաշվար�
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Google-ի աշխատակիցներ"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
-act_google_text: >-
-  Եթե ​​որևէ բան գիտեք ծրագրի տեխնիկական իրականացման կամ դրա ներքին տրամաբանության մասին, կապ հաստատեք [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) հասցեով՝ *ոչ աշխատանքային համակարգչից* և *ոչ Gmail-ի հաշվից*։ Երաշխավորվում է խիստ գաղտնիություն։
+act_google_text: "Եթե ​​որևէ բան գիտեք ծրագրի տեխնիկական իրականացման կամ դրա ներքին տրամաբանության մասին, կապ հաստատեք [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) հասցեով՝ *ոչ աշխատանքային համակարգչից* և *ոչ Gmail-ի հաշվից*։ Երաշխավորվում է խիստ գաղտնիություն։"
 
 # Voices section
 # [en] voices_heading: "What they're saying"
@@ -279,28 +245,6 @@ signatories_count: "{count} կազմակերպություն {countries} երկ�
 signatories_open_letter_link: "բաց նամակը"
 # [en] signatories_more: "Read the full open letter and thank the signatories"
 signatories_more: "Կարդացեք հրապարակային նամակը և շնորհակալություն հայտնեք նրանց, ովքեր ստորագրել են այն։"
-
-# Footer
-# [en] footer_get_involved: "Get involved"
-footer_get_involved: "Մասնակցե՛ք"
-# [en] footer_take_action: "Take action & resources"
-footer_take_action: "Գործողություններ և ռեսուրսներ"
-# [en] footer_open_letter: "Open letter"
-footer_open_letter: "Բաց նամակ"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Ավելացրեք հետհաշվարկի պաստառ"
-# [en] footer_sign_petition: "Sign the petition"
-footer_sign_petition: "Ստորագրե՛ք խնդրագիրը"
-# [en] footer_contact: "Contact"
-footer_contact: "Կապվեք մեզ հետ"
-# [en] footer_report_issues: "Report site issues"
-footer_report_issues: "Հայտնել կայքի հետ կապված խնդիրների մասին"
-# [en] footer_translations: "Translations"
-footer_translations: "Թարգմանություններ"
-# [en] footer_languages: "English (+ 31 languages)"
-footer_languages: "Հայերեն (+ 31 languages)"
-# [en] footer_help_translate: "Help translate"
-footer_help_translate: "Օգնություն թարգմանության հարցում"
 
 # CTA banners
 # [en] cta_action_label: "Take Action"
@@ -425,8 +369,61 @@ social_callout_facebook_9: "Չհաստատված հավելվածները «թո
 # [en] social_callout_facebook_10: "From students building their first apps to volunteers creating privacy tools, Google's mandatory registration policy will freeze out innovation. Help us keep Android open! {url}"
 social_callout_facebook_10: "Սկսած իրենց առաջին հավելվածները ստեղծող ուսանողներից մինչև գաղտնիության պաշտպանության գործիքներ մշակող կամավորներ՝ Google-ի՝ գրանցումը պարտադիր դարձնելու քաղաքականությունը կխոչընդոտի նորարարությունը։ Օգնե՛ք մեզ պահպանել Android-ը բաց հարթակ։ {url}"
 
-# FAQ page
+# Social button labels
+# [en] spread_label_x: "Post on X"
+spread_label_x: "Կիսվել X հարթակում"
+# [en] spread_label_mastodon: "Post on Mastodon"
+spread_label_mastodon: "Կիսվել Mastodon-ում"
+# [en] spread_label_bluesky: "Post on Bluesky"
+spread_label_bluesky: "Կիսվել Bluesky-ում"
+# [en] spread_label_linkedin: "LinkedIn"
+spread_label_linkedin: "LinkedIn"
+# [en] spread_label_facebook: "Facebook"
+spread_label_facebook: "Facebook"
+
+# Footer
+# [en] footer_get_involved: "Get involved"
+footer_get_involved: "Մասնակցե՛ք"
+# [en] footer_take_action: "Take action & resources"
+footer_take_action: "Գործողություններ և ռեսուրսներ"
+# [en] footer_open_letter: "Open letter"
+footer_open_letter: "Բաց նամակ"
+# [en] footer_add_banner: "Add countdown banner"
+footer_add_banner: "Ավելացրեք հետհաշվարկի պաստառ"
+# [en] footer_faq: "FAQ"
 footer_faq: "Հարց ու պատասխան"
+# [en] footer_sign_petition: "Sign the petition"
+footer_sign_petition: "Ստորագրե՛ք խնդրագիրը"
+# [en] footer_contact: "Contact"
+footer_contact: "Կապվեք մեզ հետ"
+# [en] footer_report_issues: "Report site issues"
+footer_report_issues: "Հայտնել կայքի հետ կապված խնդիրների մասին"
+# [en] footer_translations: "Translations"
+footer_translations: "Թարգմանություններ"
+# [en] footer_languages: "English (+ 31 languages)"
+footer_languages: "Հայերեն (+ 31 languages)"
+# [en] footer_help_translate: "Help translate"
+footer_help_translate: "Օգնություն թարգմանության հարցում"
+
+# Shared site strings (also used by CTA/footer on other pages)
+# [en] contact_header: "Contact"
+contact_header: "Կոնտակտներ"
+# [en] contact_email: "Email"
+contact_email: "Էլ․ փոստ"
+# [en] site_problems_header: "Problems"
+site_problems_header: "Խնդիրներ"
+# [en] site_report_issues: "Report Site Issues"
+site_report_issues: "Զեկուցել սխալի մասին"
+# [en] site_disclaimer: "**Disclaimer:** This website is a community-driven noncommercial undertaking. It is operated solely for informational and educational purposes."
+site_disclaimer: "**Նախազգուշացում․** Այս կայքը համայնքի կողմից իրականացվող ոչ առևտրային նախաձեռնություն է։ Այն գործում է բացառապես տեղեկատվական և կրթական նպատակներով։"
+# [en] site_privacy: "**Privacy:** This site uses no cookies and performs no user tracking or logging."
+site_privacy: "**Գաղտնիություն․** Կայքը չի օգտագործում քուքիներ (cookies) և չի հետևում օգտատերերին։"
+# [en] site_copyright: "**Copyright:** None. This work is marked"
+site_copyright: "**Հեղինակային իրավունք՝** Բացակայում է։ Այս աշխատանքը նշված է"
+# [en] open_letter_cta: "Read our open letter opposing the Android Developer Verification program"
+open_letter_cta: "Կարդացեք Android-ի մշակողների ստուգման ծրագրի դեմ ուղղված մեր բաց նամակը"
+
+# FAQ page
 faq_title: "Հարց ու պատասխան"
 faq_description: "Հաճախակի տրվող հարցեր Google-ի՝ Android-ի մշակողների ստուգման ծրագրի և հավելվածների՝ առաջիկայում սպասվող արգելափակման վերաբերյալ։"
 faq_intro: "Պատասխաններ հաճախ տրվող հարցերին՝ կապված Google-ի՝ Android-ի մշակողների ստուգման ծրագրի և հավելվածների արգելափակման հետ։ Մենք կթարմացնենք այս էջը՝ իրավիճակի զարգացմանը զուգընթաց։"
