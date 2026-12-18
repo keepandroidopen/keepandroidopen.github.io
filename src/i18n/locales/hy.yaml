@@ -1,0 +1,437 @@
+# ==========================================================================
+# Keep Android Open — HY Translation File
+# ==========================================================================
+#
+# HOW TO TRANSLATE:
+#
+#   1. Find the key you want to translate in the "TRANSLATABLE KEYS" section
+#      below (they are listed as comments with their English values).
+#
+#   2. Uncomment the line (remove the leading "# ") and replace the English
+#      text with your translation.
+#
+#   3. Use markdown for formatting: **bold**, *italic*, [link text](url).
+#      Do not use raw HTML tags like <strong> or <a href="...">.
+#
+#   4. Keep YAML quoting intact: use double quotes for values that contain
+#      special characters. For long values, use >- for folded scalars.
+#
+#   5. Validate your file at https://onlineyamltools.com/validate-yaml
+#      The file must be valid YAML and must NOT contain duplicate keys.
+#
+#   6. Submit your changes as a pull request on GitHub.
+#
+# IMPORTANT:
+#   Translations MAY be drafted with the assistance of a machine translation
+#   tool or LLM, but they MUST be reviewed and submitted by a NATIVE SPEAKER
+#   of the target language. We do not accept unreviewed machine translations.
+#   Fluency, natural phrasing, and cultural accuracy matter.
+# ==========================================================================
+
+# Active translations for this locale:
+
+# Meta
+# [en] title: "Keep Android Open"
+title: "Եկե՛ք Android-ը բաց պահենք"
+# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
+description: "Ձեր հեռախոսը շուտով կդադարի ձերը լինելուց։ 2027 թվականին Google-ը կարգելափակի Android-ի բոլոր այն հավելվածները, որոնց մշակողները չեն գրանցվել ընկերությունում։"
+
+# Shared site strings (also used by CTA/footer on other pages)
+# [en] contact_header: "Contact"
+contact_header: "Կոնտակտներ"
+# [en] contact_email: "Email"
+contact_email: "Էլ․ փոստ"
+# [en] site_problems_header: "Problems"
+site_problems_header: "Խնդիրներ"
+# [en] site_report_issues: "Report Site Issues"
+site_report_issues: "Զեկուցել սխալի մասին"
+# [en] site_disclaimer: "**Disclaimer:** This website is a community-driven noncommercial undertaking. It is operated solely for informational and educational purposes."
+site_disclaimer: >-
+  **Նախազգուշացում․** Այս կայքը համայնքի կողմից իրականացվող ոչ առևտրային նախաձեռնություն է։ Այն գործում է բացառապես տեղեկատվական և կրթական նպատակներով։
+# [en] site_privacy: "**Privacy:** This site uses no cookies and performs no user tracking or logging."
+site_privacy: "**Գաղտնիություն․** Կայքը չի օգտագործում քուքիներ (cookies) և չի հետևում օգտատերերին։"
+# [en] site_copyright: "**Copyright:** None. This work is marked"
+site_copyright: "**Հեղինակային իրավունք՝** Բացակայում է։ Այս աշխատանքը նշված է"
+# [en] open_letter_cta: "Read our open letter opposing the Android Developer Verification program"
+open_letter_cta: "Կարդացեք Android-ի մշակողների ստուգման ծրագրի դեմ ուղղված մեր բաց նամակը"
+
+#Hero
+# [en] hero_lede: "Your phone is about to stop being yours."
+hero_lede: "Ձեր հեռախոսը շուտով կդադարի ձերը լինելուց։"
+# [en] hero_countdown_label: "days until lockdown"
+hero_countdown_label: "օր է մնացել մինչև սահմանափակումը"
+# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+hero_sub: "2027 թվականից[*](FAQ_URL) սկսած՝ Google-ի կողմից իրականացվող աննկատ թարմացումը կարգելափակի Android-ի ցանկացած հավելված, որի մշակողը չի գրանցվել Google-ում, չի ստորագրել պայմանագիրը, չի կատարել վճարում և պետական ​​մարմնի կողմից տրված անձը հաստատող փաստաթղթի միջոցով չի հաստատել իր ինքնությունը։"
+# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
+hero_kicker: "Ամբողջ աշխարհում՝ յուրաքանչյուր հավելված և յուրաքանչյուր սարքավորում՝ առանց հրաժարվելու հնարավորության։"
+
+# Social button labels
+# [en] spread_label_x: "Post on X"
+spread_label_x: "Կիսվել X հարթակում"
+# [en] spread_label_mastodon: "Post on Mastodon"
+spread_label_mastodon: "Կիսվել Mastodon-ում"
+# [en] spread_label_bluesky: "Post on Bluesky"
+spread_label_bluesky: "Կիսվել Bluesky-ում"
+# [en] spread_label_linkedin: "LinkedIn"
+spread_label_linkedin: "LinkedIn"
+# [en] spread_label_facebook: "Facebook"
+spread_label_facebook: "Facebook"
+
+# What Google is doing
+# [en] what_heading: "What Google is doing"
+what_heading: "Ինչ է անում Google-ը"
+# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
+what_intro: >-
+  2025 թվականի օգոստոսին Google-ը [հայտարարեց](https://developer.android.com/developer-verification) նոր պահանջի մասին. սկսած 2027 թվականից՝ **Android հավելվածների յուրաքանչյուր մշակող պարտավոր կլինի գրանցվել Google-ում**, նախքան իր ստեղծած ծրագրային ապահովումը հնարավոր կլինի տեղադրել որևէ սարքավորման վրա։ Սա վերաբերում է ոչ միայն Play Store-ի հավելվածներին, այլև բոլոր հավելվածներին։
+  Սա ներառում է նաև ընկերների միջև փոխանակվող հավելվածները, [F-Droid](https://f-droid.org)-ի միջոցով տարածվողները, ինչպես նաև սիրողական մակարդակով՝ անձնական օգտագործման համար ստեղծված ծրագրերը։
+  Անկախ մշակողները, կրոնական և համայնքային խմբերը, ինչպես նաև սիրողական մակարդակով զբաղվող անհատները այլևս չեն կարողանա մշակել և տարածել իրենց սեփական ծրագրային ապահովումը։
+# [en] what_registration: "Registration requires:"
+what_registration: "Գրանցվելու համար անհրաժեշտ է․"
+# [en] what_req_fee: "Paying a fee to Google"
+what_req_fee: "Google-ին վճարել համապատասխան վարձ"
+# [en] what_req_terms: "Agreeing to Google's Terms and Conditions"
+what_req_terms: "Համաձայնել Google-ի պայմաններին և կանոններին"
+# [en] what_req_id: "Surrendering your government-issued identification"
+what_req_id: "Անցնել ինքնության հաստատման գործընթաց՝ ներկայացնելով անձը հաստատող պաշտոնական փաստաթուղթ"
+# [en] what_req_signing: "Providing evidence of your private signing key"
+what_req_signing: "Հաստատել ստորագրման մասնավոր բանալիի (private signing key) նկատմամբ սեփականության իրավունքը"
+# [en] what_req_appids: "Listing all current and all future application identifiers"
+what_req_appids: "Տրամադրել հավելվածների բոլոր ընթացիկ և ապագա նույնացուցիչները (identifiers)"
+# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
+what_pullquote: "Եթե մշակողները չպահպանեն կանոնները, ապա նրանց հավելվածները կարգելափակվեն աշխարհի բոլոր Android սարքերում։"
+
+# Who this hurts
+# [en] impact_heading: "Who this hurts"
+impact_heading: "Ո՞ւմ է սա վերաբերում։"
+# [en] impact_you_heading: "You"
+impact_you_heading: "Ձեզ"
+# [en] impact_you_p1: "You bought an Android phone because Google told you it was open. You could install what you wanted, and that was the deal."
+impact_you_p1: "Դուք գնել եք Android սմարթֆոն, քանի որ Google-ը հայտարարել էր, որ այն բաց օպերացիոն համակարգ է։ Դուք ազատ էիք տեղադրել այն ամենը, ինչ ցանկանում էիք. պայմանավորվածությունը հենց այդպիսին էր։"
+# [en] impact_you_p2: "Google is now rewriting that deal, retroactively, on hardware you already own. After the update lands, you can only run software that Google has pre-approved. On your phone: *your* property, that *you* paid for."
+impact_you_p2: >-
+  Այժմ Google-ը փոխում է այդ պայմանավորվածությունը՝ այն սարքավորումների դեպքում, որոնք արդեն իսկ ձեր սեփականությունն են։ Թարմացումը տեղադրելուց հետո դուք կկարողանաք գործարկել միայն այն հավելվածները, որոնք նախապես հաստատվել են Google-ի կողմից։ Ձեր իսկ սմարթֆոնի վրա՝ ձեր սեփականության, որի համար դուք վճարել եք։
+# [en] impact_dev_heading: "Independent developers"
+impact_dev_heading: "Անկախ մշակողներին"
+# [en] impact_dev_p1: "A teenager's first app, a volunteer's privacy tool, or a company's confidential internal beta. It doesn't matter. After September 2026, none of these can be installed without Google's blessing."
+impact_dev_p1: >-
+  Լինի դա դեռահասի ստեղծած առաջին հավելվածը, կամավորների կողմից մշակված՝ գաղտնիության պաշտպանության գործիք, թե ընկերության ներքին, գաղտնի բետա-տարբերակ՝ տարբերություն չկա։ Մինչև 2027 թվականը դրանցից ոչ մեկը հնարավոր չի լինի տեղադրել առանց Google-ի հաստատման։
+# [en] impact_dev_p2: "[F-Droid](https://f-droid.org), home to thousands of free and open-source Android apps, has called this an [\"existential\" threat](https://f-droid.org/en/2025/09/29/google-developer-registration-decree.html). Cory Doctorow calls it [\"Darth Android\"](https://pluralistic.net/2025/09/01/fulu/)."
+impact_dev_p2: >-
+  [F-Droid](https://f-droid.org)-ը, որտեղ հասանելի են հազարավոր անվճար, բաց կոդով Android հավելվածներ, սա որակել է որպես [գոյաբանական սպառնալիք](https://f-droid.org/en/2025/09/29/google-developer-registration-decree.html)։ Քորի Դոկտորոուն սա անվանում է [«Darth Android» («Դարթ Անդրոիդ»)](https://pluralistic.net/2025/09/01/fulu/)։
+# [en] impact_gov_heading: "Governments & civil society"
+impact_gov_heading: "Կառավարություններին և քաղաքացիական հասարակություններին։"
+# [en] impact_gov_p1: "Google has a [documented track record](https://www.aclu.org/news/free-speech/app-store-oligopoly) of complying when authoritarian regimes demand app removals. With this program, the software that runs your country's institutions will exist at the pleasure of a single unaccountable foreign corporation."
+impact_gov_p1: >-
+  Google-ն ունի հավելվածները ավտորիտար վարչակարգերի պահանջով հեռացնելու [փաստագրված պատմություն](https://www.aclu.org/news/free-speech/app-store-oligopoly)։ Այս ծրագրի միջոցով ձեր երկրի պետական ​​հաստատությունների գործունեությունն ապահովող ծրագրային ապահովումը լիովին կախվածության մեջ կհայտնվի մեկ օտարերկրյա ընկերության՝ որևէ մեկի առջև հաշվետու չլինող այդ ընկերության քմահաճույքներից։
+# [en] impact_gov_p2: "The [EFF calls](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship) app gatekeeping \"an ever-expanding pathway to internet censorship.\""
+impact_gov_p2: >-
+  [EFF](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship)-ը հավելվածների հասանելիության նկատմամբ վերահսկողությունը բնորոշում է որպես ինտերնետային գրաքննության տանող՝ «անընդհատ ընդլայնվող» ուղի։
+
+# Advanced flow
+# [en] flow_heading: "Google's \"escape hatch\" is a trap door"
+flow_heading: "Google-ի «փախուստի ուղին» թակարդ է"
+# [en] flow_intro: "Google says \"power users\" can [\"still install\"](https://android-developers.googleblog.com/2026/03/android-developer-verification.html) unverified apps. Here's what that *actually* looks like:"
+flow_intro: >-
+  Google-ը հայտնում է, որ [փորձառու օգտատերերը](https://android-developers.googleblog.com/2026/03/android-developer-verification.html) հնարավորություն կունենան տեղադրել չստուգված հավելվածներ։
+  Ահա թե ինչպես է դա *իրականում* տեղի ունենում․
+# [en] flow_step1: "Delve into System Settings, find Developer Options"
+flow_step1: "Բացեք համակարգային կարգավորումները (System Settings) և գտեք «Մշակողի համար նախատեսված ընտրանքներ» (Developer Options) բաժինը"
+# [en] flow_step2: "Tap the build number **seven times** to enable Developer Mode"
+flow_step2: "«Հավաքման համարը» (build number) հատվածի վրա սեղմեք **յոթ անգամ**՝ «Մշակողի ռեժիմը» ​​(Developer Mode) ակտիվացնելու համար"
+# [en] flow_step3: "Dismiss scare screens about coercion"
+flow_step3: "Անտեսեք հարկադրանքի մասին տագնապալի էկրանները"
+# [en] flow_step4: "Enter your PIN"
+flow_step4: "Մուտքագրեք PIN կոդը"
+# [en] flow_step5: "Restart the device"
+flow_step5: "Վերագործարկեք սարքավորումը"
+# [en] flow_step6: "**Wait 24 hours**"
+flow_step6: "**Սպասեք 24 ժամ**"
+# [en] flow_step7: "Come back, dismiss more scare screens"
+flow_step7: "Վերադարձե՛ք և անտեսե՛ք է՛լ ավելի տագնապալի նախազգուշացումները"
+# [en] flow_step8: "Pick \"allow temporarily\" (7 days) or \"allow indefinitely\""
+flow_step8: "Ընտրեք տարբերակներից մեկը՝ «թույլատրել ժամանակավորապես» (7 օրով) կամ «թույլատրել անժամկետ»"
+# [en] flow_step9: "Confirm, again, that you understand \"the risks\""
+flow_step9: "Եվս մեկ անգամ հաստատեք, որ տեղյակ եք բոլոր «ռիսկերի» մասին"
+# [en] flow_summary: "Nine steps. A mandatory 24-hour cooling-off period. *For installing software on a device you own.*"
+flow_summary: "9 քայլ։ 24-ժամյա պարտադիր սպասման ժամանակահատված։ *Ձեր սեփականությունը հանդիսացող սարքի վրա հավելված տեղադրելու դեպքում*"
+# [en] flow_detail: "Worse: this flow runs entirely through **Google Play Services**, not the Android OS. Google can change it, tighten it, or kill it at any time, with no OS update required and no consent needed."
+flow_detail: "Ավելին՝ այս գործընթացն ամբողջությամբ իրականացվում է **Google Play ծառայությունների** միջոցով, այլ ոչ թե բուն Android օպերացիոն համակարգի։ Google-ը կարող է ցանկացած պահի փոփոխել, հետաձգել կամ ամբողջությամբ դադարեցնել այն՝ առանց համակարգային թարմացման և առանց ձեր համաձայնության։"
+
+# Precedent
+# [en] precedent_heading: "This is bigger than Android"
+precedent_heading: "Սա ավելին է, քան Android-ը"
+# [en] precedent_pullquote: "If Google can retroactively lock down billions of devices that were sold as open platforms, every hardware manufacturer on the planet is watching."
+precedent_pullquote: "Եթե Google-ը սկսի հետադարձ ուժով սահմանափակումներ կիրառել միլիարդավոր այն սարքավորումների նկատմամբ, որոնք վաճառվել են որպես բաց հարթակներ, ապա սարքավորումներ արտադրող յուրաքանչյուր ընկերություն դա ի գիտություն կընդունի։"
+# [en] precedent_p1: "The principle being established: **the company that made your device gets to decide, after you've bought it, what software you're allowed to run.** In software, this is called a \"rug pull\"; but at least you could always install competing software. In hardware, it is a *fait accompli* that strips you of your agency and renders you powerless to the whims of a single unaccountable gatekeeper and convicted monopolist."
+precedent_p1: >-
+  Ստեղծվող նախադեպը հետևյալն է․ ձեր սարքի արտադրողը կարող է որոշել, թե որ հավելվածները կարող եք գործարկել՝ նույնիսկ այն բանից հետո, երբ արդեն գնել եք սարքը։ Ծրագրային ապահովման մշակման ոլորտում սա հայտնի է որպես «հանկարծակի հիմքը ոտքի տակից քաշել» (անգլ.՝ *rug pull*) երևույթ,
+  մինչդեռ պատմականորեն օգտատերերն ազատ են եղել տեղադրելու նաև մրցակից հավելվածներ։ Սարքավորումների աշխարհում, սակայն, սա դառնում է «կատարված փաստ» (*fait accompli*), որը զրկում է ձեզ ընտրության հնարավորությունից և անպաշտպան թողնում մեկ մենաշնորհատիրոջ քմահաճույքների դեմ։ Այդ մենաշնորհատերը ոչ մեկի առջև հաշվետու չէ, դատական ​​կարգով ճանաչվել է օրենք խախտող և վերահսկում է հավելվածներին հասանելիությունը։
+
+# [en] precedent_p2: "Android's openness was never just a feature. It was the *promise* that distinguished it from iPhone. Millions chose Android for exactly that reason. Google is now revoking that promise unilaterally, on devices *already* in people's pockets, because they've decided they have enough market dominance and regulatory capture to get away with it."
+precedent_p2: >-
+  Android-ի բաց լինելը երբեք պարզապես մի հատկանիշ չի եղել, այլ՝ *խոստում*․ հենց այդ հատկանիշն էր այն տարբերում iPhone-ից։ Միլիոնավոր մարդիկ հենց այդ պատճառով են ընտրել Android-ը։
+  Այժմ Google-ը դրժում է այդ խոստումը...
+# [en] precedent_arstechnica: "[Ars Technica](https://arstechnica.com/gadgets/2026/03/with-developer-verification-googles-apple-envy-threatens-to-dismantle-androids-open-legacy/): *\"Google's Apple envy threatens to dismantle Android's open legacy.\"*"
+precedent_arstechnica: >-
+  [Ars Technica](https://arstechnica.com/gadgets/2026/03/with-developer-verification-googles-apple-envy-threatens-to-dismantle-androids-open-legacy/):
+  *«Apple-ի հանդեպ Google-ի նախանձը սպառնում է քանդել Android-ի բաց ժառանգությունը»։*
+
+# Objections
+# [en] objections_heading: "But wait, isn't this..."
+objections_heading: Բայց սպասե՛ք, մի՞թե սա..."
+# [en] obj_security_q: "\"...just about security?\""
+obj_security_q: "«...ընդամենը անվտանգության մասին է»։"
+# [en] obj_security_a: "The security rationale is a smokescreen. Google Play Protect already scans for malware independent of developer identity. Requiring a government ID doesn't make code safer. It makes *developers* identifiable and controllable. Malware authors can register. Indie developers and dissidents often can't. The [EFF](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship) is blunt: identity-based gatekeeping is a censorship tool, not a security one."
+obj_security_a: >-
+  «Անվտանգության» մասին փաստարկը պարզապես ճշմարտությունը քողարկելու փորձ է։ Google Play Protect-ն արդեն իսկ ստուգում է հավելվածները՝ վիրուսներ հայտնաբերելու նպատակով՝ անկախ նրանից, թե ով է դրանց մշակողը։ Անձնագրի պահանջը բուն ծրագրային կոդն ավելի ապահով չի դարձնում․ փոխարենը՝ այն հնարավորություն է տալիս պարզել *մշակողների* ինքնությունը և նրանց ենթարկել վերահսկողության։ Վիրուսներ ստեղծողները կարող են գրանցվել նույնքան հեշտությամբ, որքան ցանկացած ուրիշը, մինչդեռ անկախ մշակողները կամ այլախոհները հաճախ զրկված են այդ հնարավորությունից։
+  Ինչպես նշում է [EFF](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship)-ը, անձի ինքնության վրա հիմնված մուտքի վերահսկումը գործիք է ոչ թե անվտանգությունն ապահովելու, այլ վերահսկողություն սահմանելու համար։
+# [en] obj_sideloading_q: "\"...still sideloading if you use the advanced flow?\""
+obj_sideloading_q: "«...դեռ համարվո՞ւմ է կողմնակի տեղադրում (sideloading), եթե օգտագործում եք առաջադեմ ընթացակարգը»։"
+# [en] obj_sideloading_a: "Nine steps, 24-hour wait, buried in Developer Options, delivered through a proprietary service that Google can revoke whenever they want. That's not sideloading. That's a **deterrence mechanism** built to ensure almost nobody completes it. And since it runs through Play Services rather than the OS, Google can tighten or kill it silently."
+obj_sideloading_a: >-
+  Ինը քայլ, 24-ժամյա սպասման ժամանակահատված, ծրագրավորողների համար նախատեսված կարգավորումների խորքում թաքնված ընտրանքներ և Google-ին պատկանող ծառայություն, որը վերջինս կարող է անջատել ցանկացած պահի. սա «սայդլոուդինգ» (sideloading) չէ։
+  Սա վերահսկողական մեխանիզմ է, որը նախատեսված է երաշխավորելու, որ ոչ ոք չի կարողանա իրականում շրջանցել այն։ Եվ քանի որ այն գործում է ոչ թե բուն օպերացիոն համակարգի, այլ Google Play ծառայությունների միջոցով, Google-ը կարող է առանց աղմուկի խստացնել այդ սահմանափակումները կամ ընդհանրապես վերացնել դրանք։
+# [en] obj_hide_q: "\"...only a problem if you have something to hide?\""
+obj_hide_q: "«...խնդիր է միայն այն դեպքում, եթե թաքցնելու բան ունե՞ք»։"
+# [en] obj_hide_a: "Whistleblowers, journalists, and activists under authoritarian governments will be the first victims. People in domestic abuse situations are next. All these groups have legitimate reasons to distribute or use software without putting their legal identity in a Google database. Anonymous open-source contribution is a tradition older than Google itself. This policy ends it on Android."
+obj_hide_a: >-
+  Ավտորիտար վարչակարգերի պայմաններում ապրող ահազանգողները, լրագրողներն ու ակտիվիստները կդառնան առաջին զոհերը։ Նրանց կհաջորդեն ընտանեկան բռնության իրավիճակում հայտնված մարդիկ։ Այս բոլոր խմբերն ունեն հիմնավոր պատճառներ՝ օգտագործելու կամ տարածելու ծրագրային ապահովում՝ առանց իրենց իրավական ինքնությունը Google-ի տվյալների բազայի հետ կապելու։
+  Բաց կոդով նախագծերում անանուն ներդրումներ կատարելը մի ավանդույթ է, որը գոյություն է ունեցել դեռ Google-ի հայտնվելուց առաջ։ Android-ի համատեքստում այս քաղաքականությունն այլևս կիրառելի չէ։
+# [en] obj_apple_q: "\"...the same thing Apple does?\""
+obj_apple_q: "«...նո՞ւյն բանը չէ, ինչ անում է Apple-ը»։"
+# [en] obj_apple_a: "Apple has been a walled garden from day one. People chose Android *because it was different*. \"Apple does it too\" is a race to the bottom and a weak *tu quoque* argument. And under regulatory pressure (the EU's Digital Markets Act), even Apple is being forced to open up. Google is moving in the opposite direction: attempting to further entrench its gatekeeping status."
+obj_apple_a: >-
+  Apple-ը հենց սկզբից էլ գործել է որպես «փակ համակարգ» (walled garden)։ Մարդիկ ընտրել են Android-ը հենց այն պատճառով, որ այն *տարբերվում էր*։ «Apple-ն էլ է այդպես անում» մոտեցումը տանում է դեպի որակի անկում և հանդիսանում է «դու էլ ես այդպես անում» (*tu quoque*) տրամաբանական սխալի վրա հիմնված թույլ փաստարկ։
+  Ավելին, կարգավորող մարմինների ճնշման ներքո (ԵՄ «Թվային շուկաների մասին» ակտ)՝ նույնիսկ Apple-ը ստիպված եղավ բացել իր համակարգը։ Google-ը, ընդհակառակը, շարժվում է հակառակ ուղղությամբ՝ փորձելով է՛լ ավելի ամրապնդել իր՝ որպես «դարպասապահի» (gatekeeper) կարգավիճակը։
+# [en] obj_cost_q: "\"...just $25 and some paperwork?\""
+obj_cost_q: "«...ընդամենը 25 դոլար է և մի փոքր թղթաբանություն»։"
+# [en] obj_cost_a: "Maybe, if you're a developer in the US with a credit card and a driver's license. Try being a student in sub-Saharan Africa, or a dissident in Myanmar, or a volunteer maintaining a community health app. The cost isn't only financial: you're surrendering government ID and evidence of your signing keys to a company that [routinely complies](https://www.theregister.com/2025/08/26/android_developer_verification_sideloading/) with government demands to remove apps and expose developers."
+obj_cost_a: >-
+  Գուցե, եթե դուք ԱՄՆ-ում գտնվող ծրագրավորող եք՝ վարկային քարտով և վարորդական իրավունքով։ Իսկ փորձե՛ք պատկերացնել ձեզ որպես ուսանող Սահարայից հարավ ընկած Աֆրիկայում, այլախոհ՝ Մյանմայում կամ կամավոր, որն աջակցում է համայնքային առողջապահական հավելվածի աշխատանքին։
+  Խնդիրը միայն ֆինանսական ծախսերը չեն. դուք պետական ​​նույնականացման փաստաթուղթ և տեղեկություններ ձեր թվային ստորագրման բանալիների մասին տրամադրում եք մի ընկերության, որը [պարբերաբար կատարում է](https://www.theregister.com/2025/08/26/android_developer_verification_sideloading/) կառավարությունների պահանջները՝ հեռացնել հավելվածները և բացահայտել դրանց մշակողներին։
+
+# Fight back
+# [en] act_heading: "Fight back"
+act_heading: "Եկե՛ք պայքարենք"
+# [en] act_everyone_heading: "Everyone"
+act_everyone_heading: "Բոլորը"
+# [en] act_fdroid: "**[Install F-Droid](https://f-droid.org)** on every Android device you own. Alternative stores only survive if people actually use them."
+act_fdroid: "**[Տեղադրե՛ք F-Droid-ը](https://f-droid.org)** ձեր ունեցած Android սարքավորումներից յուրաքանչյուրի վրա։ Հավելվածների այլընտրանքային խանութները կարող են գոյատևել միայն այն դեպքում, եթե մարդիկ իրականում օգտվեն դրանցից։"
+# [en] act_regulators: "**[Contact your regulators.](/cta/#consumers)** Regulators worldwide are genuinely concerned about monopolies and the centralization of power in the tech sector, and want to hear directly from individuals who are affected and concerned."
+act_regulators: >- 
+  **[Կապ հաստատեք կարգավորող մարմինների հետ։](/cta/#consumers)** 
+  Ամբողջ աշխարհում կարգավորող մարմինները լրջորեն մտահոգված են տեխնոլոգիական ոլորտում առկա մենաշնորհներով և իշխանության կենտրոնացմամբ։ Նրանք ցանկանում են ուղղակիորեն լսել այն մարդկանց կարծիքը, ովքեր տուժում են այդ իրավիճակից կամ մտահոգված են դրանով։
+# [en] act_share: "**Share this page.** Link to [keepandroidopen.org](https://keepandroidopen.org) everywhere."
+act_share: "**Տեղեկացրեք ուրիշներին այս էջի մասին։** Տարածեք [keepandroidopen.org](https://keepandroidopen.org) կայքի հղումները ամենուր։"
+# [en] act_astroturf: "**Push back on astroturfers.** The \"well, actually...\" crowd is out in force. Don't let them set the narrative."
+act_astroturf: "**Հակազդե՛ք նրանց աջակցությանը։** Հավաքվել են մեծ թվով այնպիսի մարդիկ, ովքեր սիրում են ամեն ինչ ուղղել՝ ասելով․ «Դե, իրականում...»։ Թույլ մի՛ տվեք, որ նրանք թելադրեն իրադարձությունների ընթացքը։"
+# [en] act_petition: "**[Sign the change.org petition](https://www.change.org/p/stop-google-from-limiting-apk-file-usage/)** and join the over 100,000 signatories who have made their voices heard."
+act_petition: >-
+  **[Ստորագրե՛ք change.org-ի խնդրագիրը](https://www.change.org/p/stop-google-from-limiting-apk-file-usage/)** և միացե՛ք ավելի քան 100,000 ստորագրողների, ովքեր բարձրաձայնել են իրենց դիրքորոշումը։
+# [en] act_letter: "**[Read and share our open letter](/open-letter)**"
+act_letter: "**[Կարդացե՛ք և տարածե՛ք մեր բաց նամակը](/open-letter)**"
+# [en] act_survey: "**Tell Google what you think of this** through their own [developer verification survey](https://docs.google.com/forms/d/e/1FAIpQLSfN3UQeNspQsZCO2ITkdzMxv81rJDEGGjO-UIDDY28Rz_GEVA/viewform?pli=1) <small>(for all the good that will do)</small>."
+act_survey: >-
+  **Հայտնեք Google-ին ձեր կարծիքը**՝ օգտվելով նրանց [մշակողների հաստատման հարցումից](https://docs.google.com/forms/d/e/1FAIpQLSfN3UQeNspQsZCO2ITkdzMxv81rJDEGGjO-UIDDY28Rz_GEVA/viewform?pli=1) <small>(եթե դա, իհարկե, ընդհանրապես որևէ նշանակություն ունի)</small>
+# [en] act_dev_heading: "Developers"
+act_dev_heading: "Մշակողներ"
+# [en] act_dev_intro: "<strong style=\"text-transform: uppercase;\">Do not sign up.</strong> Don't join the program by signing up for the Android Developer Console and agreeing to their irrevocable Terms and Conditions. Don't verify your identity. *Don't play ball.*"
+act_dev_intro: >-
+  <strong style="text-transform: uppercase;">Մի՛ գրանցվեք։</strong> Մի՛ միացեք այս ծրագրին՝ գրանցվելով Android Developer Console-ում և համաձայնելով դրա անշրջելի պայմաններին։ Մի՛ հաստատեք ձեր ինքնությունը։
+# [en] act_dev_resist: "Google's plan only works if developers comply. Don't."
+act_dev_resist: "Google-ի ծրագիրն աշխատում է միայն այն դեպքում, եթե մշակողները հետևեն դրան։ Մի՛ արեք դա։"
+# [en] act_dev_talk: "Talk other developers and organizations out of signing up."
+act_dev_talk: "Համոզեք այլ մշակողներին և կազմակերպություններին չգրանցվել։"
+# [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
+act_dev_warn: "Ավելացրեք [FreeDroidWarn գրադարանը](https://github.com/woheller69/FreeDroidWarn)՝ ձեր հավելվածի օգտատերերին ծանուցելու համար։"
+# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
+act_dev_banner: "Ունե՞ք կայք։ [Ավելացրեք հետհաշվարկի պաստառը](/banner)"
+# [en] act_google_heading: "Google employees"
+act_google_heading: "Google-ի աշխատակիցներ"
+# [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
+act_google_text: >-
+  Եթե ​​որևէ բան գիտեք ծրագրի տեխնիկական իրականացման կամ դրա ներքին տրամաբանության մասին, կապ հաստատեք [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) հասցեով՝ *ոչ աշխատանքային համակարգչից* և *ոչ Gmail-ի հաշվից*։ Երաշխավորվում է խիստ գաղտնիություն։
+
+# Voices section
+# [en] voices_heading: "What they're saying"
+voices_heading: "Ինչ են ասում նրանք"
+# [en] voices_press: "Tech press"
+voices_press: "Տեխնոլոգիական մամուլ"
+# [en] voices_editorials: "Editorials & analysis"
+voices_editorials: "Խմբագրական և վերլուծական"
+# [en] voices_orgs: "Organizations & open letters"
+voices_orgs: "Կազմակերպություններ և բաց նամակներ"
+# [en] voices_creators: "YouTubers & creators"
+voices_creators: "Յութուբերներ և Բովանդակություն ստեղծողներ"
+# [en] voices_community: "Developers & community"
+voices_community: "Մշակողները և համայնքը"
+# [en] voices_petition: "Voices from the petition"
+voices_petition: "Ձայներ խնդրագրից"
+# [en] voices_more: "All references, editorials, press coverage, and videos"
+voices_more: "Բոլոր հղումները, հրատարակությունները, մամուլը և տեսանյութերը"
+
+# Signatories section
+# [en] signatories_heading: "All those opposed…"
+signatories_heading: "Բոլոր նրանք, ովքեր դեմ են…"
+# [en] signatories_count: "{count} organizations from {countries} countries have signed the"
+signatories_count: "{count} կազմակերպություն {countries} երկրից ստորագրել է"
+# [en] signatories_open_letter_link: "open letter"
+signatories_open_letter_link: "բաց նամակը"
+# [en] signatories_more: "Read the full open letter and thank the signatories"
+signatories_more: "Կարդացեք հրապարակային նամակը և շնորհակալություն հայտնեք նրանց, ովքեր ստորագրել են այն։"
+
+# Footer
+# [en] footer_get_involved: "Get involved"
+footer_get_involved: "Մասնակցե՛ք"
+# [en] footer_take_action: "Take action & resources"
+footer_take_action: "Գործողություններ և ռեսուրսներ"
+# [en] footer_open_letter: "Open letter"
+footer_open_letter: "Բաց նամակ"
+# [en] footer_add_banner: "Add countdown banner"
+footer_add_banner: "Ավելացրեք հետհաշվարկի պաստառ"
+# [en] footer_sign_petition: "Sign the petition"
+footer_sign_petition: "Ստորագրե՛ք խնդրագիրը"
+# [en] footer_contact: "Contact"
+footer_contact: "Կապվեք մեզ հետ"
+# [en] footer_report_issues: "Report site issues"
+footer_report_issues: "Հայտնել կայքի հետ կապված խնդիրների մասին"
+# [en] footer_translations: "Translations"
+footer_translations: "Թարգմանություններ"
+# [en] footer_languages: "English (+ 31 languages)"
+footer_languages: "Հայերեն (+ 31 languages)"
+# [en] footer_help_translate: "Help translate"
+footer_help_translate: "Օգնություն թարգմանության հարցում"
+
+# CTA banners
+# [en] cta_action_label: "Take Action"
+cta_action_label: "Ձեռնարկել միջոցներ"
+# [en] cta_action_desc: "Full resource list, regulator contacts, links for every country, and how to fight back"
+cta_action_desc: "Ռեսուրսների ամբողջական ցանկ, կարգավորող մարմինների կոնտակտային տվյալներ, հղումներ բոլոր երկրների համար և տեղեկատվություն այն մասին, թե ինչպես պայքարել"
+# [en] cta_letter_label: "Open Letter"
+cta_letter_label: "Բաց նամակ"
+# [en] cta_letter_desc: "Read the open letter signed by organizations opposing developer verification"
+cta_letter_desc: "Կարդացեք բաց նամակը, որը ստորագրվել է մշակողների ստուգմանը դեմ հանդես եկող կազմակերպությունների կողմից։"
+
+# Closing
+# [en] closing_line1: "You bought your phone."
+closing_line1: "Դուք գնել եք ձեր սմարթֆոնը։"
+# [en] closing_line2: "You should decide what runs on it."
+closing_line2: "Դուք պետք է որոշեք, թե ինչ է աշխատելու դրա վրա։"
+# [en] closing_detail: "That shouldn't require a 9-step process, a 24-hour wait, and Google's ongoing permission."
+closing_detail: "Սա չպետք է պահանջի 9 քայլից բաղկացած գործընթաց, 24-ժամյա սպասում և Google-ի թույլտվություն։"
+# [en] closing_cta: "Share this page. Don't sign up. Don't let them close Android."
+closing_cta: "Կիսվեք այս էջով։ Մի՛ գրանցվեք։ Թույլ մի՛ տվեք, որ նրանք սահմանափակեն Android-ը։"
+# [en] closing_share_heading: "Spread the word"
+closing_share_heading: "Տարածե՛ք լուրը"
+
+#
+# ============================================================================
+# TRANSLATABLE KEYS
+# Below are ALL keys from en.yaml, shown as comments.
+# To translate a key: uncomment it (remove the leading "# ") and replace
+# the English value with your translation. Leave keys you have not yet
+# translated as comments; they will automatically fall back to English.
+# ============================================================================
+
+# Social share messages (rotated randomly; {url} is replaced at build time)
+# [en] social_callout_x_1: "Starting September 2026, Google will block any Android app whose developer hasn't registered and provided government ID. This affects every Android device worldwide. Learn more: {url} @AlteredDeal #KeepAndroidOpen"
+social_callout_x_1: "2027 թվականին Google-ը կարգելափակի Android-ի բոլոր այն հավելվածները, որոնց մշակողները չեն գրանցվել և չեն ներկայացրել ինքնությունը հաստատող փաստաթղթեր։ Սա կազդի ամբողջ աշխարհում Android-ով աշխատող բոլոր սարքավորումների վրա։ Կարդացեք ավելին՝ {url} @AlteredDeal #KeepAndroidOpen"
+# [en] social_callout_x_2: "Google announced that all Android app developers must register centrally, pay a fee, and submit government ID, or their apps will be blocked on every device. over 67 organizations oppose this. {url} @AlteredDeal #KeepAndroidOpen"
+social_callout_x_2: "Google-ը հայտարարել է, որ Android-ի մշակողները պետք է գրանցվեն, վճարեն անդամավճար և տրամադրեն անձնագիր. հակառակ դեպքում՝ նրանց հավելվածները կարգելափակվեն բոլոր սարքերում։ Ավելի քան 67 կազմակերպություն հանդես է գալիս սրա դեմ։ {url} @AlteredDeal #KeepAndroidOpen"
+# [en] social_callout_x_3: "Android's openness distinguished it from iPhone for 17 years. Google is now requiring mandatory developer registration for all apps, including those distributed outside the Play Store. {url} #KeepAndroidOpen"
+social_callout_x_3: "Android-ի բաց լինելը 17 տարի շարունակ այն տարբերել է iPhone-ից։ Այժմ Google-ը պահանջում է, որ բոլոր հավելվածների մշակողները պարտադիր գրանցվեն՝ ներառյալ նրանք, ովքեր իրենց հավելվածները տարածում են Play Store-ից դուրս։ {url} #KeepAndroidOpen"
+# [en] social_callout_x_4: "F-Droid, the open-source Android app store, calls Google's developer verification an \"existential threat\" to alternative app distribution. The EFF warns it creates a pathway to censorship. {url} #KeepAndroidOpen"
+social_callout_x_4: "F-Droid-ը՝ Android-ի հավելվածների բաց կոդով խանութը, Google-ի կողմից մշակողների ստուգման գործընթացը որակում է որպես «գոյաբանական սպառնալիք» հավելվածների տարածման այլընտրանքային եղանակների համար։ EFF-ը զգուշացնում է, որ սա կհանգեցնի գրաքննության։ {url} #KeepAndroidOpen"
+# [en] social_callout_x_6: "Android was sold to us as an open platform. Now Google wants every developer to register and submit ID just to let you install their apps. Don't let them rug-pull 3 billion users. {url} @AlteredDeal #KeepAndroidOpen"
+social_callout_x_6: "Android-ը մեզ ներկայացվել էր որպես բաց հարթակ։ Այժմ Google-ը ցանկանում է, որ յուրաքանչյուր մշակող գրանցվի և ներկայացնի անձը հաստատող փաստաթուղթ՝ պարզապես թույլ տալու համար, որ դուք տեղադրեք նրանց հավելվածները։ Թույլ մի՛ տվեք, որ նրանք խաբեն 3 միլիարդ օգտատիրոջ։ {url} @AlteredDeal #KeepAndroidOpen"
+# [en] social_callout_x_7: "If you bought your phone, you should own it. Google's new 'developer verification' means they decide what software you're allowed to run on your own property. Join the 100k+ signers opposing this: {url} #KeepAndroidOpen"
+social_callout_x_7: "Եթե ​​դուք գնել եք ձեր հեռախոսը, ապա այն պետք է պատկանի ձեզ։ Google-ի նոր՝ «մշակողների ստուգման» (developer verification) համակարգը նշանակում է, որ նրանք են որոշում, թե ինչ ծրագրային ապահովում կարող եք գործարկել ձեր իսկ սեփականության վրա։ Միացե՛ք այս մոտեցման դեմ հանդես եկող ավելի քան 100 հազար ստորագրահավաքի մասնակիցներին՝ {url} #KeepAndroidOpen"
+# [en] social_callout_x_8: "Google is turning Android into a walled garden. Mandatory ID, registration fees, and a 9-step 'advanced flow' for sideloading? That's not security, it's a monopoly move. {url} @AlteredDeal #KeepAndroidOpen"
+social_callout_x_8: "Google-ը Android-ը վերածում է «փակ համակարգի» (walled garden)։ Պարտադիր նույնականացում, գրանցման վճարներ և 9 քայլից բաղկացած «բարդ ընթացակարգ»՝ կողմնակի աղբյուրներից հավելվածներ տեղադրելու համար։ Սա անվտանգություն չէ, սա մենաշնորհային քայլ է։ {url} @AlteredDeal #KeepAndroidOpen"
+# [en] social_callout_x_9: "What happens to the student's first app, or the privacy tool built by a volunteer? Google's mandatory registration blocks them all by default unless they play by Google's rules. {url} #KeepAndroidOpen"
+social_callout_x_9: "Ի՞նչ կլինի ուսանողի ստեղծած առաջին հավելվածի կամ կամավորի կողմից մշակված՝ գաղտնիությունը պաշտպանող գործիքի հետ։ Google-ում պարտադիր գրանցումը լռելյայն արգելափակում է դրանք բոլորը, եթե դրանք չեն համապատասխանում Google-ի կանոններին։ {url} #KeepAndroidOpen"
+# [en] social_callout_x_10: "17 years of Android openness are at risk. Google's plan to block unverified apps is a direct hit on F-Droid and independent software. Stop the lockdown: {url} @AlteredDeal #KeepAndroidOpen"
+social_callout_x_10: "Android-ի՝ բաց լինելու 17-ամյա ժառանգությունը վտանգված է։ Չստուգված հավելվածներն արգելափակելու Google-ի ծրագիրը ուղղակի հարված է F-Droid-ին և անկախ ծրագրային ապահովմանը։ Կանխե՛ք արգելափակումը՝ {url} @AlteredDeal #KeepAndroidOpen"
+# [en] social_callout_linkedin_1: "Starting September 2026, Google will require every Android app developer to register centrally and provide government-issued identification before their software can be installed on any device. This applies to all apps, not just those on the Play Store. over 67 organizations have signed an open letter opposing the policy. {url} #KeepAndroidOpen"
+social_callout_linkedin_1: "2027 թվականին Google-ը կպահանջի, որ Android հավելվածների բոլոր մշակողներն անցնեն կենտրոնացված գրանցում և տրամադրեն պետական ​​մարմնի կողմից տրված անձը հաստատող փաստաթուղթ՝ նախքան նրանց ծրագրային ապահովումը որևէ սարքի վրա տեղադրելու հնարավորությունը։ Սա վերաբերում է բոլոր հավելվածներին, այլ ոչ թե միայն Play Store-ում առկա հավելվածներին։ Ավելի քան 67 կազմակերպություններ ստորագրել են բաց նամակ՝ ընդդեմ այս քաղաքականության։ {url} #KeepAndroidOpen"
+# [en] social_callout_linkedin_2: "Android's openness has been its distinguishing feature for nearly two decades. Google is now mandating developer registration for all Android apps, including those distributed through alternative stores like F-Droid. The EFF, FSF, Tor Project, and dozens of other organizations are raising serious concerns. {url} #KeepAndroidOpen"
+social_callout_linkedin_2: "Գրեթե երկու տասնամյակ բաց լինելը եղել է Android-ի բնորոշ հատկանիշներից մեկը։ Այժմ Google-ը պահանջում է, որ բոլոր Android հավելվածների մշակողները գրանցվեն, այդ թվում՝ նրանք, որոնց հավելվածները տարածվում են այլընտրանքային հարթակների (օրինակ՝ F-Droid-ի) միջոցով։ EFF-ը, FSF-ը, Tor Project-ը և տասնյակ այլ կազմակերպություններ լուրջ մտահոգություն են հայտնել։ {url} #KeepAndroidOpen"
+# [en] social_callout_linkedin_3: "Google's developer verification program would give a single company the technical ability to block any app, from any developer, on any certified Android device worldwide. This affects independent developers, open-source projects, and the principle that you control the software on hardware you own. {url} #KeepAndroidOpen"
+social_callout_linkedin_3: "Google-ի՝ մշակողների ստուգման ծրագիրը մեկ ընկերության տեխնիկական հնարավորություն կտա արգելափակել ցանկացած մշակողի ցանկացած հավելված՝ աշխարհի ցանկացած սերտիֆիկացված Android սարքում։ Սա ազդում է անկախ մշակողների, բաց կոդով նախագծերի և այն հիմնարար սկզբունքի վրա, ըստ որի՝ դուք պետք է վերահսկողություն ունենաք ձեզ պատկանող սարքավորման վրա աշխատող ծրագրային ապահովման նկատմամբ։ {url} #KeepAndroidOpen"
+# [en] social_callout_linkedin_4: "F-Droid estimates 85% of its open-source apps could face distribution issues under Google's new developer verification rules. The requirement for government ID and signing keys creates barriers for anonymous contributors, developers in sanctioned countries, and volunteer-maintained projects. {url} #KeepAndroidOpen"
+social_callout_linkedin_4: "F-Droid-ի գնահատմամբ՝ իր հարթակում առկա բաց կոդով հավելվածների 85%-ը կարող է բախվել տարածման հետ կապված խնդիրների՝ Google-ի՝ մշակողների ստուգման նոր կանոնների պատճառով։ Անձը հաստատող փաստաթղթեր և ստորագրման բանալիներ ներկայացնելու պահանջը խոչընդոտներ է ստեղծում անանուն մասնակիցների, պատժամիջոցների տակ գտնվող երկրների մշակողների, ինչպես նաև կամավորների կողմից իրականացվող նախագծերի համար։ {url} #KeepAndroidOpen"
+# [en] social_callout_linkedin_6: "Digital sovereignty is at stake. Google's plan to mandate developer registration for all Android apps-even those distributed outside the Play Store-creates a central point of control and potential censorship for 3 billion devices. {url} #KeepAndroidOpen"
+social_callout_linkedin_6: "Թվային ինքնիշխանությունը վտանգված է։ Google-ի ծրագիրը՝ պարտադրել մշակողների գրանցումը Android-ի բոլոր հավելվածների համար (նույնիսկ նրանց, որոնք տարածվում են Play Store-ից դուրս), ստեղծում է վերահսկողության կենտրոնական կետ և գրաքննության հնարավորություն 3 միլիարդ սարքերի համար։ {url} #KeepAndroidOpen"
+# [en] social_callout_linkedin_7: "The 'Keep Android Open' campaign has gained support from over 67 global organizations. We are opposing Google's plan to block any application whose developer hasn't registered centrally and provided government ID. Read the open letter: {url} #KeepAndroidOpen"
+social_callout_linkedin_7: "«Keep Android Open» («Եկե՛ք Android-ը բաց պահենք») արշավն աշխարհի տարբեր երկրներից ավելի քան 67 կազմակերպությունների աջակցությունն է ստացել։ Մենք դեմ ենք Google-ի այն ծրագրին, որը նախատեսում է արգելափակել ցանկացած հավելված, եթե դրա մշակողը կենտրոնացված կարգով չի գրանցվել և չի ներկայացրել ինքնությունը հաստատող փաստաթղթեր։ Ծանոթացե՛ք բաց նամակին՝ {url} #KeepAndroidOpen"
+# [en] social_callout_linkedin_8: "Retroactively changing the rules for hardware people already own is a dangerous precedent. Google's mandatory developer verification strips users of their agency and forces them into a managed ecosystem. {url} #KeepAndroidOpen"
+social_callout_linkedin_8: "Արդեն իսկ մարդկանց սեփականությունը հանդիսացող սարքավորումների համար կանոնները հետադարձ ուժով փոխելը վտանգավոր նախադեպ է ստեղծում։ Google-ի կողմից պարտադիր ստուգումն ու հաստատումը զրկում են օգտատերերին իրենց իրավունքներից և նրանց փակում վերահսկվող էկոհամակարգում։ {url} #KeepAndroidOpen"
+# [en] social_callout_linkedin_9: "F-Droid and the EFF have raised the alarm: Google's developer verification program is an 'existential threat' to alternative app distribution. We must protect the open-source ecosystem that built Android. {url} #KeepAndroidOpen"
+social_callout_linkedin_9: "F-Droid-ը և EFF-ը ահազանգում են. Google-ի՝ մշակողների ստուգման ծրագիրը «գոյաբանական սպառնալիք» է ներկայացնում հավելվածների տարածման այլընտրանքային եղանակների համար։ Մենք պետք է պաշտպանենք բաց կոդով էկոհամակարգը, որի վրա կառուցված է Android-ը։ {url} #KeepAndroidOpen"
+# [en] social_callout_linkedin_10: "As Google moves to further entrench its gatekeeping status, the community is pushing back. Your device should be your property, not a leased terminal subject to retroactive restrictions. Join the movement: {url} #KeepAndroidOpen"
+social_callout_linkedin_10: "Մինչ Google-ը ձգտում է է՛լ ավելի ամրապնդել իր՝ որպես «դարպասապահի» (gatekeeper) կարգավիճակը, հանրությունը հակազդում է։ Ձեր սարքը պետք է լինի ձեր սեփականությունը, այլ ոչ թե վարձակալված տերմինալ, որի նկատմամբ կարող են հետադարձ ուժով սահմանափակումներ կիրառվել։ Միացե՛ք շարժմանը՝ {url} #KeepAndroidOpen"
+# [en] social_callout_bluesky_1: "Starting September 2026, Google will block any Android app whose developer hasn't registered and provided government ID. This affects all apps, not just Play Store apps. F-Droid calls it an \"existential threat.\" @keepandroidopen.bsky.social #KeepAndroidOpen {url}"
+social_callout_bluesky_1: "2027 թվականին Google-ը կարգելափակի Android-ի ցանկացած հավելված, որի մշակողը գրանցված չէ և չի տրամադրել ինքնությունը հաստատող տվյալներ։ Սա վերաբերում է բոլոր հավելվածներին, այլ ոչ միայն Play Store-ից ներբեռնվածներին։ F-Droid-ը սա որակում է որպես «գոյաբանական սպառնալիք»։ @keepandroidopen.bsky.social #KeepAndroidOpen {url}"
+# [en] social_callout_bluesky_2: "Google is requiring all Android developers to register centrally, pay a fee, and submit government ID. Apps from unregistered developers will be silently blocked. over 67 organizations oppose this. @keepandroidopen.bsky.social {url}"
+social_callout_bluesky_2: "Google-ը պահանջում է, որ Android-ի բոլոր մշակողները գրանցվեն, վճարեն անդամավճար և ներկայացնեն ինքնությունը հաստատող փաստաթղթեր։ Չգրանցված մշակողների հավելվածները կարգելափակվեն։ Ավելի քան 67 կազմակերպություն դեմ է սրան։ @keepandroidopen.bsky.social {url}"
+# [en] social_callout_bluesky_3: "After 17 years of marketing Android as an open platform, Google is mandating developer registration for all apps. Independent developers, open-source contributors, and alternative stores like F-Droid face an uncertain future. @keepandroidopen.bsky.social {url}"
+social_callout_bluesky_3: "17 տարի շարունակ Android-ը որպես բաց հարթակ դիրքավորելուց հետո՝ Google-ը ներդնում է պարտադիր գրանցում բոլորի համար։ Անկախ մշակողները, բաց կոդով նախագծերը և հավելվածների պահոցները, ինչպիսին F-Droid-ն է, այժմ հայտնվել են անորոշության առջև։ @keepandroidopen.bsky.social {url}"
+# [en] social_callout_bluesky_5: "The EFF warns that Google's developer verification creates \"a pathway to censorship.\" Developers in restrictive countries, anonymous open-source contributors, and privacy tool maintainers are among those most affected. @keepandroidopen.bsky.social {url}"
+social_callout_bluesky_5: "EFF-ը զգուշացնում է, որ Google-ի կողմից մշակողների ստուգման գործընթացը «ճանապարհ է բացում դեպի գրաքննություն»։ Ամենից շատ կտուժեն սահմանափակող վարչակարգեր ունեցող երկրների մշակողները, բաց կոդով ծրագրային ապահովման անանուն մասնակիցները, ինչպես նաև գաղտնիության պաշտպանության գործիքներ ստեղծողները։ @keepandroidopen.bsky.social {url}"
+# [en] social_callout_bluesky_6: "Google's plan to block unverified apps is a 'rug pull' on the 3 billion people who chose Android for its openness. Don't let them turn your phone into a walled garden. @keepandroidopen.bsky.social #KeepAndroidOpen {url}"
+social_callout_bluesky_6: "Չհաստատված հավելվածները արգելափակելու Google-ի ծրագիրը «դավաճանություն» է այն 3 միլիարդ մարդկանց հանդեպ, ովքեր ընտրել են Android-ը՝ հենց դրա բաց լինելու պատճառով։ Թույլ մի՛ տվեք, որ նրանք ձեր հեռախոսը վերածեն փակ համակարգի։ @keepandroidopen.bsky.social #KeepAndroidOpen {url}"
+# [en] social_callout_bluesky_7: "Ownership means control. If Google can block any app on your phone, you don't really own it. Join the 100,000+ people fighting to keep Android open. @keepandroidopen.bsky.social {url}"
+social_callout_bluesky_7: "Սեփականատեր լինելը նշանակում է վերահսկել։ Եթե Google-ը կարող է արգելափակել ձեր հեռախոսում եղած ցանկացած հավելված, ապա դուք այն իրականում չեք տնօրինում։ Միացե՛ք ավելի քան 100 000 մարդու, ովքեր պայքարում են հանուն բաց Android-ի։ @keepandroidopen.bsky.social {url}"
+# [en] social_callout_bluesky_8: "Mandatory ID registration for every app developer? This is a dream for censors and a nightmare for privacy. Protect the open web and open mobile. @keepandroidopen.bsky.social {url}"
+social_callout_bluesky_8: "Պարտադիր գրանցո՞ւմ՝ ինքնության հաստատմամբ, յուրաքանչյուր հավելված մշակողի համար։ Սա երազանք է գրաքննիչների և մղձավանջ՝ անձնական տվյալների գաղտնիության համար։ Եկե՛ք պաշտպանենք բաց համացանցն ու բաց շարժական ինտերնետը։ @keepandroidopen.bsky.social {url}"
+# [en] social_callout_bluesky_9: "Sideloading shouldn't require a 24-hour waiting period and a 9-step gauntlet. Google's 'advanced flow' is designed to fail. Keep Android Open! @keepandroidopen.bsky.social {url}"
+social_callout_bluesky_9: "Երրորդ կողմի աղբյուրներից հավելվածներ տեղադրելը չպետք է պահանջի 24-ժամյա սպասում և 9 քայլ։ Google-ի այս «ընդլայնված գործընթացը» նախատեսված է այնպես, որ մարդկանց հետ պահի դրանից օգտվելուց։ Եկե՛ք պահպանենք Android-ը բաց։ @keepandroidopen.bsky.social {url}"
+# [en] social_callout_bluesky_10: "From F-Droid to independent devs, the entire Android ecosystem is under threat from Google's new mandatory registration decree. See why 67+ orgs are saying no: {url}"
+social_callout_bluesky_10: F-Droid-ից մինչև անկախ մշակողներ՝ Android-ի ամբողջ էկոհամակարգը վտանգված է Google-ի՝ գրանցումը պարտադիր դարձնելու նոր որոշման պատճառով։ Տե՛ս, թե ինչու են ավելի քան 67 կազմակերպություններ դեմ արտահայտվում. {url}"
+# [en] social_callout_mastodon_1: "Starting September 2026, Google will require every Android app developer to register centrally, provide government ID, and submit signing keys. Apps from unregistered developers will be blocked on all certified devices worldwide. This threatens F-Droid, open-source distribution, and user autonomy. @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+social_callout_mastodon_1: "2026 թվականի սեպտեմբերից Google-ը կպահանջի Android-ի բոլոր հավելվածների մշակողներից գրանցվել կենտրոնացված կարգով, տրամադրել պետական ​​նույնականացման փաստաթուղթ և ներկայացնել ստորագրման բանալիները։ Չգրանցված մշակողների հավելվածները կարգելափակվեն ամբողջ աշխարհում՝ բոլոր սերտիֆիկացված սարքերում։ Սա վտանգում է F-Droid-ը, բաց կոդով ծրագրերի տարածումը և օգտատերերի ինքնավարությունը։ @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+# [en] social_callout_mastodon_2: "Google's Android Developer Verification program requires government ID, signing keys, and a fee for any developer who wants their software installable on Android. The EFF calls app gatekeeping \"a pathway to censorship.\" over 67 organizations have signed an open letter opposing it. @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+social_callout_mastodon_2: "Google-ի՝ Android-ի մշակողների ստուգման ծրագիրը պահանջում է պետական ​​նմուշի անձը հաստատող փաստաթուղթ, ստորագրման բանալիներ և վճար՝ ցանկացած մշակողից, ով ցանկանում է, որ իր ծրագրային ապահովումը հնարավոր լինի տեղադրել Android համակարգում։ EFF-ը (Electronic Frontier Foundation) հավելվածների նկատմամբ այսպիսի վերահսկողությունը որակում է որպես «գրաքննության տանող ճանապարհ»։ Ավելի քան 67 կազմակերպություններ ստորագրել են բաց նամակ՝ ընդդեմ այդ պահանջների։ @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+# [en] social_callout_mastodon_3: "F-Droid, home to thousands of free and open-source Android apps, calls Google's developer verification an \"existential threat.\" An estimated 85% of F-Droid apps could face distribution issues because their developers signed through F-Droid, not through Google. @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+social_callout_mastodon_3: "F-Droid-ը, որտեղ հասանելի են հազարավոր անվճար և բաց կոդով Android հավելվածներ, Google-ի կողմից մշակողների ստուգման գործընթացը որակում է որպես «գոյաբանական սպառնալիք»։ F-Droid-ում առկա հավելվածների մոտ 85%-ը կարող է բախվել տարածման հետ կապված խնդիրների, քանի որ դրանց մշակողները հավելվածները ստորագրել են F-Droid-ի, այլ ոչ թե Google-ի միջոցով։ @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+# [en] social_callout_mastodon_5: "The mandatory developer registration Google is imposing on Android raises concerns for developers in sanctioned countries, anonymous open-source contributors, and anyone building privacy or security tools. Google has a documented history of complying with government demands to remove apps. @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+social_callout_mastodon_5: "Google-ի կողմից Android-ի մշակողների համար սահմանված պարտադիր գրանցումը մտահոգություններ է առաջացնում պատժամիջոցների տակ գտնվող երկրների մշակողների, բաց կոդով ծրագրային ապահովման անանուն մասնակիցների, ինչպես նաև գաղտնիության կամ անվտանգության գործիքներ ստեղծող բոլոր անձանց շրջանում։ Google-ը հայտնի է նրանով, որ նախկինում կատարել է հավելվածները հեռացնելու վերաբերյալ կառավարությունների պահանջները։ @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+# [en] social_callout_mastodon_6: "Android's strength was its decentralized nature. Google's plan to mandate central registration for every single app developer destroys that. We must resist this centralization of power. @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+social_callout_mastodon_6: "Android-ի ուժը դրա ապակենտրոնացված բնույթի մեջ էր։ Google-ի ծրագիրը՝ պարտադրել կենտրոնացված գրանցման գործընթաց յուրաքանչյուր հավելված մշակողի համար, խաթարում է դա։ Մենք պետք է դիմադրենք իշխանության այս կենտրոնացմանը։ @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+# [en] social_callout_mastodon_7: "If you bought the hardware, you should have the final say on the software. Google's plan to block unverified apps is a direct attack on user sovereignty. {url} @keepandroidopen@techhub.social #KeepAndroidOpen"
+social_callout_mastodon_7: "Եթե ​​դուք գնել եք սարքավորում, ապա ծրագրային ապահովման ընտրության հարցում վերջին խոսքը պետք է մնա ձեզ։ Google-ի՝ չստուգված հավելվածները արգելափակելու ծրագիրը ուղղակի հարձակում է օգտատիրոջ ինքնիշխանության վրա։ {url} @keepandroidopen@techhub.social #KeepAndroidOpen"
+# [en] social_callout_mastodon_8: "Imagine a world where every small hobbyist or volunteer dev has to register with a global corporation just to share their work. That's the world Google is building for Android in 2026. {url} @keepandroidopen@techhub.social"
+social_callout_mastodon_8: "Պատկերացրեք մի աշխարհ, որտեղ յուրաքանչյուր էնտուզիաստ կամ կամավոր ծրագրավորող ստիպված է գրանցվել գլոբալ կորպորացիայում՝ պարզապես իր աշխատանքը կիսելու համար։ Հենց այդպիսի աշխարհ է Google-ը կառուցում Android-ի համար 2027 թվականին։ {url} @keepandroidopen@techhub.social"
+# [en] social_callout_mastodon_9: "Google's 'advanced flow' for sideloading is a deterrence mechanism, not an escape hatch. 9 steps and a 24-hour wait for software you own? No thanks. @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+social_callout_mastodon_9: "Երրորդ կողմի աղբյուրներից հավելվածներ տեղադրելու՝ Google-ի սահմանած «ընդլայնված գործընթացը» սահմանափակող մեխանիզմ է, այլ ոչ թե ազատ գործելու հնարավորություն։ 9 քայլ և 24-ժամյա սպասո՞ւմ՝ սեփական ծրագրային ապահովումը տեղադրելու համար։ Ոչ, շնորհակալություն։ @keepandroidopen@techhub.social #KeepAndroidOpen {url}"
+# [en] social_callout_mastodon_10: "Over 100,000 people and 67+ organizations are standing up to Google's attempt to lock down Android. Join the fight for a truly open mobile ecosystem. {url} @keepandroidopen@techhub.social #KeepAndroidOpen"
+social_callout_mastodon_10: "Ավելի քան 100,000 մարդ և 67-ից ավելի կազմակերպություններ դեմ են արտահայտվում Google-ի՝ Android-ը փակ համակարգի վերածելու փորձին։ Միացե՛ք իսկապես բաց բջջային էկոհամակարգի համար մղվող պայքարին։ {url} @keepandroidopen@techhub.social #KeepAndroidOpen"
+# [en] social_callout_facebook_1: "Starting September 2026, Google will require every Android app developer to register centrally and provide government-issued identification. Apps from unregistered developers will be blocked on all certified Android devices worldwide. This applies to all apps, not just those on the Play Store. Learn more: {url}"
+social_callout_facebook_1: "2026 թվականի սեպտեմբերից Google-ը կպահանջի, որ Android հավելվածների բոլոր մշակողները գրանցվեն կենտրոնացված կարգով և ներկայացնեն պետական ​​մարմինների կողմից տրված ինքնությունը հաստատող փաստաթուղթ։ Չգրանցված մշակողների հավելվածները կարգելափակվեն աշխարհի բոլոր սերտիֆիկացված Android սարքերում։ Սա վերաբերում է բոլոր հավելվածներին, այլ ոչ միայն նրանց, որոնք հասանելի են Play Store-ում։ Իմացեք ավելին՝ {url}"
+# [en] social_callout_facebook_2: "F-Droid, the open-source Android app store used by millions, calls Google's developer verification an \"existential threat\" to its continued operation. over 67 organizations including the EFF, FSF, and Tor Project have signed an open letter opposing the policy. Learn why this matters: {url}"
+social_callout_facebook_2: "F-Droid-ը՝ Android-ի հավելվածների բաց կոդով խանութը, որից օգտվում են միլիոնավոր մարդիկ, Google-ի կողմից մշակողների ստուգման գործընթացը որակում է որպես «գոյաբանական սպառնալիք» իր հետագա գործունեության համար։ Ավելի քան 67 կազմակերպություններ, այդ թվում՝ EFF-ը, FSF-ը և Tor Project-ը, ստորագրել են բաց նամակ՝ ընդդեմ այդ քաղաքականության։ Իմացեք, թե ինչու է սա կարևոր՝ {url}"
+# [en] social_callout_facebook_4: "Android's openness has been its defining characteristic for 17 years. Millions chose it over iPhone for exactly that reason. Google is now mandating developer registration for all apps, including those distributed outside the Play Store. Independent developers and open-source projects face the most impact. {url}"
+social_callout_facebook_4: "Android-ի բաց լինելը վերջին 17 տարիների ընթացքում դրա հիմնական բնորոշիչ հատկանիշն է եղել։ Միլիոնավոր մարդիկ հենց այդ պատճառով են այն նախընտրել iPhone-ից։ Այժմ Google-ը պահանջում է, որ բոլոր հավելվածների մշակողները գրանցվեն. սա վերաբերում է նաև այն հավելվածներին, որոնք տարածվում են Play Store-ից դուրս։ Այս փոփոխությունն ամենից շատ ազդում է անկախ մշակողների և բաց կոդով նախագծերի վրա։ {url}"
+# [en] social_callout_facebook_5: "The EFF calls app gatekeeping \"a pathway to censorship.\" Google's developer verification would give a single company the ability to block any app, from any developer, on any certified device worldwide. This sets a precedent that extends beyond Android to the future of personal computing. {url}"
+social_callout_facebook_5: "EFF-ը հավելվածների հսկողությունը անվանում է «գրաքննության ուղի»։ Google-ի կողմից մշակողի ստուգումը մեկ ընկերությանը հնարավորություն կտա արգելափակել ցանկացած հավելված, ցանկացած մշակողի, աշխարհի ցանկացած հավաստագրված սարքի վրա։ Սա նախադեպ է ստեղծում, որը տարածվում է Android-ից այն կողմ՝ մինչև անձնական համակարգիչների ապագան։ {url}"
+# [en] social_callout_facebook_6: "Your phone, your choice? Not if Google has its way. Starting in 2026, they plan to block any app whose developer hasn't registered and provided government ID. This affects everyone. {url}"
+social_callout_facebook_6: "Արդյոք ձեր հեռախոսն իսկապես ձեր սեփական ընտրությո՞ւնն է։ Ոչ, եթե Google-ը հասնի իր նպատակին։ 2027 թվականից սկսած՝ նրանք նախատեսում են արգելափակել ցանկացած հավելված, որի մշակողը չի գրանցվել և չի ներկայացրել ինքնությունը հաստատող ապացույց։ Սա վերաբերում է բոլորին։ {url}"
+# [en] social_callout_facebook_7: "Google is retroactively locking down billions of devices that were sold as open platforms. This 'rug pull' threatens independent developers and alternative app stores like F-Droid. {url}"
+social_callout_facebook_7: "Google-ը հետադարձ ուժով արգելափակում է միլիարդավոր սարքեր, որոնք վաճառվել են որպես բաց հարթակներ: Այս «խոչընդոտը» սպառնում է անկախ մշակողներին և այլընտրանքային հավելվածների խանութներին, ինչպիսին է F-Droid-ը: {url}"
+# [en] social_callout_facebook_8: "Is your phone really yours? If Google can decide which apps you're allowed to install, the answer is no. Join the 100,000+ people fighting to keep Android open. {url}"
+social_callout_facebook_8: "Ձեր հեռախոսն իսկապե՞ս ձերն է։ Եթե Google-ը կարող է որոշել, թե որ հավելվածները կարող եք տեղադրել, ապա պատասխանը՝ ոչ։ Միացե՛ք ավելի քան 100 հազար մարդու, ովքեր պայքարում են Android-ը բաց համակարգ պահպանելու համար։ {url}"
+# [en] social_callout_facebook_9: "Google's 9-step process for 'allowing' unverified apps is a trap. It's designed to be so difficult that nobody uses it, giving Google total control. {url}"
+social_callout_facebook_9: "Չհաստատված հավելվածները «թույլատրելու»՝ Google-ի 9-քայլանի գործընթացը թակարդ է։ Այն միտումնավոր այնքան բարդ է կազմված, որ ոչ ոք չի օգտվի դրանից՝ փաստացի ամբողջական վերահսկողությունը հանձնելով Google-ին։ {url}"
+# [en] social_callout_facebook_10: "From students building their first apps to volunteers creating privacy tools, Google's mandatory registration policy will freeze out innovation. Help us keep Android open! {url}"
+social_callout_facebook_10: "Սկսած իրենց առաջին հավելվածները ստեղծող ուսանողներից մինչև գաղտնիության պաշտպանության գործիքներ մշակող կամավորներ՝ Google-ի՝ գրանցումը պարտադիր դարձնելու քաղաքականությունը կխոչընդոտի նորարարությունը։ Օգնե՛ք մեզ պահպանել Android-ը բաց հարթակ։ {url}"
+
+# FAQ page
+footer_faq: "Հարց ու պատասխան"
+faq_title: "Հարց ու պատասխան"
+faq_description: "Հաճախակի տրվող հարցեր Google-ի՝ Android-ի մշակողների ստուգման ծրագրի և հավելվածների՝ առաջիկայում սպասվող արգելափակման վերաբերյալ։"
+faq_intro: "Պատասխաններ հաճախ տրվող հարցերին՝ կապված Google-ի՝ Android-ի մշակողների ստուգման ծրագրի և հավելվածների արգելափակման հետ։ Մենք կթարմացնենք այս էջը՝ իրավիճակի զարգացմանը զուգընթաց։"
+faq_q_datechange: "Ինչո՞ւ փոխվեց արգելափակման ամսաթիվը՝ 2026 թվականի սեպտեմբերից դառնալով 2027 թվականի հունվար։"
+faq_a_datechange: >-
+  Սկզբնապես հաղորդվում էր, որ արգելափակումը կսկսվի 2026 թվականի սեպտեմբերին՝ առաջին չորս երկրներում։ Այդ ծրագրերը հետագայում թարմացվել են. գործընթացի սկզբնական փուլը վերաբերում է միայն Android-ի հավելվածների որոշակի խանութների, որոնց ցանկում F-Droid-ը ներառված չէ։
+  Սա նշանակում է, որ սեպտեմբերին նախատեսված փոփոխությունները չեն ազդի ո՛չ բուն F-Droid-ի, ո՛չ էլ դրա միջոցով տեղադրված հավելվածների վրա։ Թե երբ արգելափակումը կարող է ազդել F-Droid-ի օգտատերերի վրա, դեռևս հայտնի չէ։
+  Մենք կթարմացնենք այս էջը՝ ժամկետների վերաբերյալ նոր տեղեկություններ ստանալուն պես։ Լրացուցիչ մանրամասների համար խնդրում ենք ծանոթանալ [Google-ի՝ մշակողների ստուգմանը վերաբերող հաճախ տրվող հարցերին (FAQ)](https://developer.android.com/developer-verification/guides/faq#general)։
