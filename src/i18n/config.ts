@@ -54,6 +54,9 @@ export const languages = {
 
   // Language isolate
   "eu": { label: "Euskara", path: "eu" },
+
+  //Conlang
+  "eo": { label: "Esperanto", path: "eo" },
   
 } as const;
 
