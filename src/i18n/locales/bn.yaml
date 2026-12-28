@@ -32,8 +32,8 @@
 
 # [en] title: "Keep Android Open"
 title: "অ্যান্ড্রয়েডকে উন্মুক্ত রাখুন"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "অ্যান্ড্রয়েডকে সবার জন্য একটি স্বাধীন ও উন্মুক্ত অ্যাপ তৈরির প্ল্যাটফর্ম হিসেবে বজায় রাখার দাবি।"
+# Machine translation (LLM). Needs native-speaker review.
+description: "অ্যান্ড্রয়েডে বিধিনিষেধ শুরু হয়েছে · ২০২৭ সালে বিশ্বজুড়ে যাচাই চালুর পরিকল্পনা করেছে Google"
 # [en] contact_header: "Contact"
 contact_header: "যোগাযোগ"
 # [en] contact_email: "Email"
@@ -54,17 +54,16 @@ site_copyright: "**কপিরাইট:** নেই। এই কাজটি 
 open_letter_cta: "অ্যান্ড্রয়েড ডেভেলপার ভেরিফিকেশন প্রোগ্রামের প্রতিবাদ জানিয়ে লেখা আমাদের খোলা চিঠিটি পড়ুন"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "আপনার ফোন আর আপনার থাকছে না।"
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "দিন বাকি লকডাউন হতে"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "2027 সালে অ্যান্ড্রয়েড একটি বদ্ধ প্ল্যাটফর্ম হয়ে যাবে"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "ব্যানার বন্ধ করুন"
 hero_sub: "২০২৭[*](FAQ_URL) সাল থেকে গুগল আপনার অনুমতি ছাড়াই একটি সাইলেন্ট আপডেট পুশ করবে, যা সেই **সব অ্যান্ড্রয়েড অ্যাপকে ব্লক করে দেবে** যাদের ডেভেলপার গুগলের কাছে রেজিস্টার করেনি, তাদের কন্ট্রাক্টে সাইন করেনি, টাকা দেয়নি এবং নিজের সরকারি আইডি জমা দেয়নি।"
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "বিশ্বের প্রতিটি অ্যাপ এবং ডিভাইসে এটি কার্যকর হবে, আর এর থেকে বের হওয়ার কোনো উপায় রাখা হয়নি।"
 # [en] what_heading: "What Google is doing"
 what_heading: "গুগল কী করছে?"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-    ২০২৫ সালের আগস্টে গুগল একটি নতুন নিয়ম [ঘোষণা করেছে ↗](https://developer.android.com/developer-verification): ২০২৭ সাল থেকে, যেকোনো ডিভাইসে সফটওয়্যার ইন্সটল করার আগে **প্রতিটি অ্যান্ড্রয়েড অ্যাপ ডেভেলপারকে গুগলের কাছে কেন্দ্রীয়ভাবে রেজিস্টার করতে হবে**। শুধু প্লে-স্টোরের অ্যাপ নয়, সব অ্যাপের জন্য এটি প্রযোজ্য। এমনকি বন্ধুদের মধ্যে শেয়ার করা অ্যাপ, [F-Droid ↗](https://f-droid.org) এর মাধ্যমে ডিস্ট্রিবিউট করা অ্যাপ, বা শখের বসে নিজের ব্যবহারের জন্য বানানো অ্যাপও এর আওতাভুক্ত। ফলে শৌখিন ডেভেলপার, চার্চ বা কমিউনিটি গ্রুপ—সবাই তাদের সফটওয়্যার তৈরি ও ডিস্ট্রিবিউশন করার ক্ষমতা হারিয়ে ফেলবে।
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "অ্যান্ড্রয়েড ডেভেলপার যাচাইকরণ (ADV) পরীক্ষা করে যে আপনি যে অ্যাপটি ইনস্টল করতে চান তা পরিচয় যাচাই করা কোনো ডেভেলপার নিবন্ধন করেছেন কি না।"
 # [en] what_registration: "Registration requires:"
 what_registration: "রেজিস্ট্রেশনের জন্য যা যা লাগবে:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -77,8 +76,8 @@ what_req_id: "আপনার সরকারি পরিচয়পত্র 
 what_req_signing: "আপনার ব্যক্তিগত সাইনিং কী (Private Signing Key)-এর প্রমাণ দেওয়া"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "বর্তমান এবং ভবিষ্যতের সব অ্যাপ আইডেন্টিফায়ারের তালিকা দেওয়া"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "যদি কোনো ডেভেলপার এই নিয়ম না মানে, তবে তাদের অ্যাপগুলো সারা বিশ্বের প্রতিটি অ্যান্ড্রয়েড ডিভাইসে সাইলেন্টলি ব্লক করে দেওয়া হবে।"
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "নিজের ফোনে কোন অ্যাপকে বিশ্বাস করবেন তা আপনারই ঠিক করা উচিত।"
 # [en] impact_heading: "Who this hurts"
 impact_heading: "ক্ষতিগ্রস্ত হবে কারা?"
 # [en] impact_you_heading: "You"
@@ -215,9 +214,6 @@ act_dev_talk: "অন্যান্য ডেভেলপার ও সংস�
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
     ব্যবহারকারীদের সতর্ক করতে আপনার অ্যাপে [FreeDroidWarn লাইব্রেরি ↗](https://github.com/woheller69/FreeDroidWarn) যুক্ত করুন।
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: >-
-    আপনার কি ওয়েবসাইট আছে? [আমাদের কাউন্টডাউন ব্যানারটি যুক্ত করুন।](/banner)
 # [en] act_google_heading: "Google employees"
 act_google_heading: "গুগল কর্মীদের জন্য"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -299,8 +295,8 @@ footer_get_involved: "যুক্ত হোন"
 footer_take_action: "পদক্ষেপ ও রিসোর্স"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "খোলা চিঠি"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "কাউন্টডাউন ব্যানার যুক্ত করুন"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "আপনার সাইটে ব্যানার যোগ করুন"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "পিটিশনে সই করুন"
 # [en] footer_contact: "Contact"
@@ -394,7 +390,50 @@ footer_help_translate: "অনুবাদে সাহায্য করুন
 # FAQ page
 footer_faq: "সাধারণ জিজ্ঞাসা"
 faq_title: "প্রায়শই জিজ্ঞাসিত প্রশ্ন"
-faq_description: "গুগলের অ্যান্ড্রয়েড ডেভেলপার ভেরিফিকেশন প্রোগ্রাম এবং আসন্ন অ্যাপ লকডাউন সম্পর্কে প্রায়শই জিজ্ঞাসিত প্রশ্নাবলি।"
-faq_intro: "গুগলের অ্যান্ড্রয়েড ডেভেলপার ভেরিফিকেশন প্রোগ্রাম এবং অ্যাপ লকডাউন সম্পর্কিত সাধারণ প্রশ্নের উত্তর। পরিস্থিতি যত এগোবে, আমরা এই পেজটি আরও সমৃদ্ধ করতে থাকব।"
-faq_q_datechange: "লকডাউনের তারিখ ২০২৬ সালের সেপ্টেম্বর থেকে বদলে ২০২৭ সালের জানুয়ারি করা হলো কেন?"
-faq_a_datechange: "প্রথমে বলা হয়েছিল যে লকডাউন ২০২৬ সালের সেপ্টেম্বরে চারটি প্রাথমিক দেশে শুরু হবে। এরপর এটি হালনাগাদ করে প্রাথমিক রোলআউটটি নির্দিষ্ট কিছু অ্যান্ড্রয়েড অ্যাপ স্টোরের একটি তালিকার মধ্যে সীমাবদ্ধ করা হয়েছে, যেগুলোর মধ্যে F-Droid নেই। এর মানে হলো, সেপ্টেম্বরে এটি কার্যকর হলেও তা F-Droid বা F-Droid-এর মাধ্যমে ইন্সটল করা কোনো অ্যাপকে প্রভাবিত করবে না। ঠিক কবে থেকে লকডাউন F-Droid ব্যবহারকারীদের প্রভাবিত করতে শুরু করবে, সেই তারিখ এখনো প্রকাশ করা হয়নি। নতুন কোনো সময়সূচি সম্পর্কে তথ্য পেলে আমরা এই পেজটি হালনাগাদ করতে থাকব। আরও বিস্তারিত জানতে দেখুন [গুগলের ডেভেলপার ভেরিফিকেশন সংক্রান্ত প্রশ্নোত্তর](https://developer.android.com/developer-verification/guides/faq#general)।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "সর্বশেষ পর্যালোচনা"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "তথ্যসূত্র"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "অ্যান্ড্রয়েড ডেভেলপার যাচাই কী?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "2025 সালের শেষ দিকে Google অ্যান্ড্রয়েড ডেভেলপার যাচাইয়ের (Android Developer Verification (ADV)) মাধ্যমে বিধিনিষেধ আরোপের ঘোষণা দেয়। এর উদ্দেশ্য হলো যেসব ডেভেলপার Google-এর কেন্দ্রীয় নিবন্ধন ব্যবস্থায় নিজেদের ও নিজেদের অ্যাপ নিবন্ধন করেননি, তাঁদের অ্যাপ অ্যান্ড্রয়েড সনদপ্রাপ্ত ডিভাইসে ইনস্টল করা ঠেকানো।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "ADV কবে থেকে আমাকে প্রভাবিত করবে?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "2026 সালের সেপ্টেম্বরে Google বাছাই করা কয়েকটি অ্যাপ স্টোর থেকে ইনস্টল করা অ্যাপের ওপর ADV কার্যকর করতে শুরু করে। তখন তা শুধু ব্রাজিল, ইন্দোনেশিয়া, সিঙ্গাপুর ও থাইল্যান্ডে প্রযোজ্য ছিল। Google 2027 সালে সারা বিশ্বে সব উৎসের সব অ্যাপের ওপর এই বিধিনিষেধ আরোপের হুমকি দিয়েছে, তবে এখনো নির্দিষ্ট তারিখ জানায়নি।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "অ্যান্ড্রয়েড সনদপ্রাপ্ত ডিভাইস কী?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "কোনো ফোন বা অন্য ডিভাইস Google-এর অ্যান্ড্রয়েড সনদ কর্মসূচির শর্ত পূরণ করলেই শুধু “Android™” নামটি ব্যবহার করতে পারে। Google Play Store এবং Google Mobile Services-এর মতো অন্যান্য পরিষেবা পেতে এই সনদ প্রয়োজন। আপনার ফোনে Google Play Store থাকলে সেটি সম্ভবত অ্যান্ড্রয়েড সনদপ্রাপ্ত। AOSP থেকে তৈরি অন্যান্য অপারেটিং সিস্টেম যেমন LineageOS, GrapheneOS ও /e/OS এই বিধিনিষেধের আওতায় পড়বে না।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "কোন কোন অ্যাপ স্টোরে ADV প্রযোজ্য?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "বর্তমানে Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store ও V-Appstore-এ ADV কার্যকর রয়েছে। Google 2027 সালের কোনো এক অনির্দিষ্ট তারিখ থেকে অন্যান্য স্টোরের অ্যাপও ব্লক করার হুমকি দিয়েছে। এর মধ্যে F-Droid-এর মতো স্বাধীন স্টোরও রয়েছে।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "সরাসরি ইনস্টল করা অ্যাপের ক্ষেত্রেও কি ADV প্রযোজ্য (“সাইডলোডিং”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "বর্তমানে ওয়েব বা অন্য উৎস থেকে সরাসরি ইনস্টল করা অ্যাপ ADV ব্লক করে না। এভাবে ইনস্টল করাকে সাধারণত “সাইডলোডিং” বলা হয়। তবে Google জানিয়েছে, 2027 সালে তারা সব উৎসের অ্যাপ ব্লক করতে শুরু করবে। সম্ভবত এর মধ্যে আপনার ডিভাইসে সরাসরি ইনস্টল করা অ্যাপও পড়বে।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "ডেভেলপার Google-এর কাছে নিবন্ধন না করলে আমার প্রিয় অ্যাপের কী হবে?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "কোনো ডেভেলপার Google-এর কাছে নিবন্ধন করতে না চাইলে বা না পারলে অ্যান্ড্রয়েডের সিস্টেম যাচাই পরিষেবাগুলো তাঁর সব অ্যাপ ব্লক করবে। সব অ্যান্ড্রয়েড সনদপ্রাপ্ত ডিভাইসে এই পরিষেবাগুলো ইতিমধ্যেই গোপনে ইনস্টল করা হয়েছে। আপনি ডিভাইসে অ্যাপটি ইনস্টল করতে পারবেন না। আগে থেকেই ইনস্টল করা থাকলে কোনো আপডেট ইনস্টল করতে পারবেন না, এমনকি নিরাপত্তার জন্য অত্যন্ত জরুরি আপডেটও নয়।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "আমার ডিভাইসে ADV বন্ধ করার কোনো উপায় আছে কি?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "অ্যান্ড্রয়েডের যাচাই পরিষেবা একবার চালু হলে তা বন্ধ বা আনইনস্টল করার কোনো উপায় জানা নেই।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "ADV এড়িয়ে অনিবন্ধিত ডেভেলপারদের অ্যাপ ইনস্টল করার কোনো উপায় আছে কি?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Google যে জটিল প্রক্রিয়াটিকে “Advanced Flow” বলে, তার মাধ্যমে হয়তো সীমিত সময়ের জন্য অনিবন্ধিত ডেভেলপারদের অ্যাপ ইনস্টল করতে পারবেন। অন্যান্য বাধার পাশাপাশি আপনাকে নিজেকে ডেভেলপার হিসেবে ঘোষণা করতে হবে এবং বাধ্যতামূলকভাবে 24 ঘণ্টা অপেক্ষা করতে হবে।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "আমি একজন ডেভেলপার। আমার কি Google-এর কাছে নিবন্ধন করা উচিত?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "আমরা ডেভেলপারদের নিবন্ধন না করার পরামর্শ দিই, কারণ নিবন্ধন করলে আপনি Google-এর ডেভেলপার কর্মসূচির শর্তাবলি মানতে স্থায়ীভাবে বাধ্য থাকবেন। Google সময়ের সঙ্গে ইচ্ছামতো এসব শর্ত বদলাতে পারে এবং বদলায়ও। ফি, পরিচয় যাচাইয়ের পদ্ধতি ও অ্যাপ নিবন্ধনের শর্তের ক্ষেত্রেও একই কথা প্রযোজ্য।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Google এখন কেন ডেভেলপার যাচাই বাধ্যতামূলক করছে?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Google-এর বক্তব্য, প্রতারকেরা মানুষকে চাপ দিয়ে এমন অ্যাপ ইনস্টল করায় যা টাকা বা ব্যক্তিগত তথ্য চুরি করে। একটি অ্যাপ সরিয়ে দিলে তারাই দ্রুত অন্য নামে আরেকটি অ্যাপ প্রকাশ করতে পারে। Google দাবি করে, যাচাই করা পরিচয়ের সঙ্গে অ্যাপ যুক্ত করলে বারবার অপরাধ করে এমন ব্যক্তিদের শনাক্ত ও ব্লক করা সহজ হবে।
+
+  মানুষ কীভাবে নিজেদের সফটওয়্যার ভাগ করে নেবে, তার ওপর কোনো একটি কোম্পানিকে এতটা নিয়ন্ত্রণ দেওয়ার বিরোধিতা করে Keep Android Open। ডেভেলপারের পরিচয় যাচাই করে জানা যায় না একটি অ্যাপ আপনার তথ্য নিয়ে কী করবে।

@@ -71,7 +71,7 @@ Hvis du er app-udvikler, så _**tilmeld dig ikke**_ early access-programmet, gen
 
 —— _Det er kun ved udviklernes underkastelse og kapitulation, at Googles overtagelsesplan måske kan lykkes._ ——
 
-Opfordr andre udviklere og organisationer til at afslå registrering. Brug fællesskabsfora, sociale medier og blogindlæg til at sprede budskabet. Tilføj [FreeDroidWarn-biblioteket](https://github.com/woheller69/FreeDroidWarn) til dit projekt for at informere dine brugere. Hvis du driver en hjemmeside, så overvej at [tilføje nedtællingsbanneret](/banner) til toppen af din side.
+Opfordr andre udviklere og organisationer til at afslå registrering. Brug fællesskabsfora, sociale medier og blogindlæg til at sprede budskabet. Tilføj [FreeDroidWarn-biblioteket](https://github.com/woheller69/FreeDroidWarn) til dit projekt for at informere dine brugere. Hvis du driver en hjemmeside, så overvej at [tilføje kampagnebanneret](/banner) til toppen af din side.
 
 Hvis du er ansat hos Google eller på anden måde er tilknyttet udviklerverificeringen med samvittigheden i behold, og du har yderligere indsigt i programmet – herunder planlagte tekniske implementeringsdetaljer eller anden relevant information – bedes du kontakte [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) fra en _ikke-arbejdscomputer_ og en _ikke-gmailkonto_. Dine oplysninger vil blive behandlet strengt fortroligt.
 
@@ -86,4 +86,4 @@ Hvis du er ansat hos Google eller på anden måde er tilknyttet udviklerverifice
 
 ### Hjemmeside-ejere: Vis din støtte {#webmasters}
 
-[Tilføj nedtællingsbanneret til din side](/banner) med et enkelt `<script>`-tag — uden eksterne afhængigheder, 20 indbyggede oversættelser samt masser af muligheder for tilpasning.
+[Tilføj kampagnebanneret til din side](/banner) med et enkelt `<script>`-tag — uden eksterne afhængigheder, 38 indbyggede oversættelser samt masser af muligheder for tilpasning.

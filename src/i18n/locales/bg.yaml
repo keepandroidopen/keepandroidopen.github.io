@@ -40,24 +40,24 @@
 
 # [en] title: "Keep Android Open"
 title: "Keep Android Open"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Предстои телефонът ви да спре да бъде ваш. През 2027 г. Google възнамерява да блокира всяко приложение за Android на разработчици, които не са регистрирани."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Ограниченията на Android вече влизат в сила · Google планира да въведе проверките по света през 2027 г."
 
 # Hero
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Предстои телефонът ви да спре да бъде ваш."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "дни до заключването"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "През 2027 г. Android ще стане затворена платформа"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Затваряне на банера"
 hero_sub: "През 2027[*](FAQ_URL) г. Google, без да иска съгласието на потребителите, публикува тихомълком актуализация, която ще **блокира всяко приложение за Android** на разработчици, които не са регистрирани в Google и не са подписали съответните договори, не са платили съответните суми и не са предоставили личен документ."
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Всяко приложение и всяко устройство по целия свят и без опция за отказ."
 
 # What Google is doing
 # [en] what_heading: "What Google is doing"
 what_heading: "Какво прави Google"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: "През август 2025 г. Google [обяви](https://developer.android.com/developer-verification) ново изискване: от 2027 г. **всеки разработчик на приложения за Android трябва да бъде централно регистриран в Google**, за да може софтуерът му да се инсталира на което и да е устройство. Не става въпрос само за приложения от Google Play Магазин, а за всички приложения. В това число влизат приложения, изпратени от приятели, разпространени през [F-Droid](https://f-droid.org), създадени от хоби разработчици за лична употреба. Всички независими разработчици, обществени и църковни групи и любители ще изгубят възможността да разработват и разпространяват софтуера си."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Проверката на разработчиците за Android (ADV) установява дали потвърден разработчик е регистрирал приложението, което искате да инсталирате."
 # [en] what_registration: "Registration requires:"
 what_registration: "За регистрация е необходимо следното:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -70,8 +70,8 @@ what_req_id: "Да се предоставят собствени официал
 what_req_signing: "Да се предостави доказателство за вашия частен ключ за разработчик"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Да се посочат всички текущи и бъдещи идентификатори на приложения"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "Ако разработчикът не се съгласи, приложенията му ще бъдат блокирани без известие на всяко устройство с Android навсякъде по света."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Вие трябва да решавате на кои приложения да се доверите на телефона си."
 
 # Кой страда от това
 # [en] impact_heading: "Who this hurts"
@@ -206,9 +206,6 @@ act_dev_talk: "Опитайте се да разубедите другите р
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
   Добавете [библиотеката FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) към приложенията си, за да предупредите потребителите.
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: >-
-  Имате уебсайт? [Добавете банера с обратно отброяване.](/banner)
 # [en] act_google_heading: "Google employees"
 act_google_heading: "За служители на Google"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -328,8 +325,8 @@ footer_get_involved: "Как да участвате"
 footer_take_action: "Възможни действия и ресурси"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Отворено писмо"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Добавяне на банер с обратно отброяване"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Добавете банера към сайта си"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Подписване на петицията"
 # [en] footer_contact: "Contact"
@@ -364,7 +361,50 @@ open_letter_cta: "Прочетете нашето отворено писмо с
 # FAQ page
 footer_faq: "Въпроси и отговори"
 faq_title: "Често задавани въпроси"
-faq_description: "Често задавани въпроси относно програмата на Google за проверка на разработчиците за Android и предстоящото заключване на приложенията."
-faq_intro: "Отговори на често задавани въпроси относно програмата на Google за проверка на разработчиците за Android и заключването на приложенията. Ще продължим да допълваме тази страница с развитието на ситуацията."
-faq_q_datechange: "Защо датата на заключването се промени от септември 2026 г. на януари 2027 г.?"
-faq_a_datechange: "Първоначално беше обявено, че заключването ще започне през септември 2026 г. в четири първоначални държави. Оттогава то беше актуализирано, така че първоначалното въвеждане да се ограничи до конкретен списък от магазини за приложения за Android, който не включва F-Droid. Това означава, че активирането през септември НЯМА да засегне самия F-Droid, нито приложенията, инсталирани чрез F-Droid. Датата, на която заключването ще започне да засяга потребителите на F-Droid, все още не е публикувана. Ще поддържаме тази страница актуална с всякакви нови подробности за графика, които ни бъдат предоставени. За повече подробности вижте [често задаваните въпроси на Google относно проверката на разработчиците](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Последна проверка"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Източници"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Какво представлява проверката на разработчиците за Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "В края на 2025 г. Google обяви блокирането на приложения чрез проверка на разработчиците за Android (Android Developer Verification (ADV)). Целта е да не могат да се инсталират приложения на сертифицирани устройства с Android, ако разработчиците не са регистрирали себе си и приложенията си в централния регистър на Google."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Кога ADV ще ме засегне?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "През септември 2026 г. Google започна да налага ADV за приложения, инсталирани от няколко избрани магазина, и то само в Бразилия, Индонезия, Сингапур и Тайланд. Google заплашва през 2027 г. да разшири блокирането в цял свят за всички приложения от всякакви източници, но още не е посочила точна дата."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Какво е сертифицирано устройство с Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Телефон или друго устройство може да носи името „Android™“ само ако отговаря на програмата на Google за сертифициране на Android. Това е условие за включването на Google Play Store и други услуги като Google Mobile Services. Ако телефонът ви има Google Play Store, вероятно е сертифициран. Блокирането няма да засегне други операционни системи на базата на AOSP като LineageOS, GrapheneOS и /e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Кои магазини за приложения засяга ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "В момента ADV се прилага за Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store и V-Appstore. Google заплашва на все още неуточнена дата през 2027 г. да блокира и приложения от други магазини, включително независими като F-Droid."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Засяга ли ADV приложенията, инсталирани директно („sideloading“)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Засега ADV не блокира приложения, инсталирани директно от интернет или други източници (т.нар. „sideloading“). Google обаче заяви, че през 2027 г. ще започне да блокира приложения от всички източници, което вероятно включва и тези, които инсталирате директно на устройството си."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Какво ще стане с любимото ми приложение, ако разработчикът не се регистрира в Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Ако разработчикът не иска или не може да се регистрира в Google, системните услуги за проверка на Android ще блокират всичките му приложения. Тези услуги вече са инсталирани тайно на всички сертифицирани устройства с Android. Няма да можете да инсталирате приложението, а ако вече го имате, няма да можете да инсталирате актуализации, дори критични за сигурността."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Мога ли да изключа ADV на устройството си?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Не е известен начин за изключване или деинсталиране на услугата за проверка на Android след активирането ѝ."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Мога ли да заобиколя ADV и да инсталирам приложения от нерегистрирани разработчици?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Сложна процедура, която Google нарича „Advanced Flow“, може да ви позволи да инсталирате приложения от нерегистрирани разработчици за ограничено време. Сред другите пречки е изискването да се обявите за разработчик и задължително да изчакате 24 часа."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Аз съм разработчик. Да се регистрирам ли в Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Не препоръчваме регистрация, защото тя ви обвързва неотменимо с условията на програмата на Google за разработчици. Google може да променя произволно тези условия с времето и го прави, както променя таксите си, начините за установяване на самоличност и изискванията за регистрация на приложения."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Защо Google налага проверка на разработчиците точно сега?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Според Google измамници притискат хората да инсталират приложения, които крадат пари или лични данни. Когато едно приложение бъде премахнато, същите хора могат бързо да пуснат друго под различно име. Google твърди, че свързването на приложения с потвърдени самоличности ще помогне да разпознава и блокира повторните нарушители.
+
+  Keep Android Open е против това една компания да има толкова голям контрол върху начина, по който хората споделят софтуера си. Проверката на самоличността на разработчика не ви казва какво ще направи приложението с данните ви.

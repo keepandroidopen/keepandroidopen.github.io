@@ -42,25 +42,24 @@
 # Meta
 # [en] title: "Keep Android Open"
 title: "اندروید را باز و آزاد نگه دارید"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "شما درحال سلب مالکیت از تلفن همراه خود هستید. در سال ۲۰۲۷، گوگل تمام برنامه‌های اندرویدی را که توسعه‌دهنده آن‌ها نام‌نویسی نکرده باشد، مسدود خواهد کرد."
+# Machine translation (LLM). Needs native-speaker review.
+description: "محدودسازی اندروید آغاز شده است · گوگل برای گسترش جهانی بررسی‌ها در سال ۲۰۲۷ برنامه دارد"
 # Hero
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "کنترل شما بر تلفن همراهتان در حال از دست رفتن است."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "روز مانده تا اعمال محدودیت "
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "اندروید در سال 2027 به یک پلتفرم بسته تبدیل خواهد شد"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "بستن بنر"
 hero_sub: >-
   از سال ۲۰۲۷[*](FAQ_URL)، یک به‌روزرسانی بی‌صدا که بدون رضایت شما توسط گوگل اعمال می‌شود، **تمام برنامه‌های اندرویدی** که توسعه‌دهنده آن‌ها در گوگل نام‌نویسی نکرده باشه، قرارداد را امضا نکرده باشد، هزینه اشتراک را پرداخت نکرده باشد و هویت واقعی خود را ارائه نداده باشد، **مسدود خواهد شد**.
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "تمام برنامه‌ها، تمام دستگاه‌ها، در سراسر جهان - بدون هیچ راهی برای غیرفعال کردن این سیاست."
 
 # What Google is doing
 # [en] what_heading: "What Google is doing"
 what_heading: "گوگل چه کاری انجام می‌دهد"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
- در ۳ شهریور ۱۴۰۴، گوگل [اعلام](https://developer.android.com/developer-verification) کرد که از سال ۲۰۲۷، **تمام توسعه‌دهندگان برنامه‌های اندروید باید به‌صورت متمرکز در گوگل** نام‌نویسی کنند تا برنامه‌های‌شان روی هر دستگاهی قابل نصب باشد. نه فقط برنامه‌های پلی‌استور—بلکه همه برنامه‌ها. این شامل برنامه‌هایی می‌شود که بین دوستان هم‌رسانی قرار است بشود، از طریق [اف‌دروید](https://f-droid.org) منتشر می‌شوند یا توسط افراد علاقه‌مند برای استفاده شخصی ساخته شده‌اند. در نتیجه، توسعه‌دهندگان مستقل، گروه‌های مذهبی و اجتماع‌ها و حتی توسعه‌دهندگان آماتور، عملا از امکان توسعه و انتشار برنامه‌های خود محروم خواهند شد.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "سامانهٔ تأیید هویت توسعه‌دهندگان اندروید (ADV) بررسی می‌کند که آیا برنامهٔ مورد نظر شما را توسعه‌دهنده‌ای با هویت تأییدشده ثبت کرده است یا خیر."
 # [en] what_registration: "Registration requires:"
 what_registration: "برای نام‌نویسی باید:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -73,8 +72,8 @@ what_req_id: "ارائه مدرک هویتی برای شناسایی که برا
 what_req_signing: "ارائه اطلاعاتی برای اثبات مالکیت کلید امضای برنامه که برای امضای برنامه‌ها استفاده می‌شود"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "ثبت تمام شناسه‌های برنامه‌های (فعلی و آینده)"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "اگر توسعه‌دهنده‌ای همکاری نکند، برنامه‌های او به‌صورت بی‌صدا روی تمام دستگاه‌های اندرویدی در جهان مسدود خواهند شد."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "انتخاب برنامه‌های قابل اعتماد روی گوشی‌تان باید با خودتان باشد."
 
 # Who this hurts
 # [en] impact_heading: "Who this hurts"
@@ -209,9 +208,6 @@ act_dev_talk: "سایر توسعه‌دهندگان و شرکت‌ها را از
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
   کتابخانه [FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) را به برنامه‌های خود اضافه کنید تا به کاربران هشدار دهید.
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: >-
-  وب‌سایت دارید؟ [بنر شمارش معکوس را اضافه کنید.](/banner)
 # [en] act_google_heading: "Google employees"
 act_google_heading: "کارمندان گوگل"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -339,8 +335,8 @@ footer_get_involved: "مشارکت کنید"
 footer_take_action: "اقدام و منابع"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "نامه سرگشاده"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "افزودن بنر شمارش معکوس"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "بنر را به وبگاه خود اضافه کنید"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "امضای دادخواست اینترنتی"
 # [en] footer_contact: "Contact"
@@ -375,7 +371,50 @@ open_letter_cta: "نامه سرگشاده ما در مخالفت با برنام
 # FAQ page
 footer_faq: "پرسش‌های متداول"
 faq_title: "پرسش‌های متداول"
-faq_description: "پرسش‌های متداول دربارهٔ برنامهٔ تأیید توسعه‌دهندگان اندرویدِ گوگل و قفل‌شدن پیش‌روی برنامه‌ها."
-faq_intro: "پاسخ به پرسش‌های رایج دربارهٔ برنامهٔ تأیید توسعه‌دهندگان اندرویدِ گوگل و قفل‌شدن برنامه‌ها. با پیشرفت اوضاع، این صفحه را همچنان گسترش خواهیم داد."
-faq_q_datechange: "چرا تاریخ قفل‌شدن از سپتامبر ۲۰۲۶ به ژانویه ۲۰۲۷ تغییر کرد؟"
-faq_a_datechange: "در ابتدا اعلام شده بود که قفل‌شدن از سپتامبر ۲۰۲۶ در چهار کشور نخست آغاز می‌شود. از آن زمان این موضوع به‌روزرسانی شده تا عرضهٔ اولیه به فهرست مشخصی از فروشگاه‌های برنامهٔ اندروید محدود شود که اف‌دروید در آن قرار ندارد. این یعنی فعال‌سازی در سپتامبر، خودِ اف‌دروید یا هیچ‌یک از برنامه‌های نصب‌شده از طریق اف‌دروید را تحت تأثیر قرار نخواهد داد. تاریخی که در آن قفل‌شدن، اثرگذاری خود بر کاربران اف‌دروید را آغاز می‌کند هنوز منتشر نشده است. با دریافت هر جزئیات تازه‌ای دربارهٔ زمان‌بندی، این صفحه را به‌روز نگه خواهیم داشت. برای جزئیات بیشتر، [پرسش‌های متداول تأیید توسعه‌دهندگان گوگل](https://developer.android.com/developer-verification/guides/faq#general) را ببینید."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "آخرین بررسی"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "منابع"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "تأیید هویت توسعه‌دهندگان اندروید چیست؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "گوگل در اواخر سال 2025 از طرح مسدودسازی برنامه‌ها با تأیید هویت توسعه‌دهندگان اندروید (Android Developer Verification (ADV)) خبر داد. هدف این طرح جلوگیری از نصب برنامه‌ها روی دستگاه‌های دارای گواهی اندروید است، اگر توسعه‌دهندگان خود و برنامه‌هایشان را در سامانهٔ مرکزی گوگل ثبت نکرده باشند."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "ADV از چه زمانی بر من اثر می‌گذارد؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "گوگل در سپتامبر 2026 اجرای ADV را برای برنامه‌های نصب‌شده از چند فروشگاه منتخب و فقط در برزیل، اندونزی، سنگاپور و تایلند آغاز کرد. گوگل تهدید کرده که در سال 2027 این محدودیت را به سراسر جهان و همهٔ برنامه‌ها از هر منبعی گسترش می‌دهد، اما هنوز تاریخ دقیقی اعلام نکرده است."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "دستگاه دارای گواهی اندروید چیست؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "گوشی یا دستگاه دیگری تنها در صورتی می‌تواند نام «Android™» را داشته باشد که شرایط برنامهٔ صدور گواهی اندروید گوگل را رعایت کند. این گواهی پیش‌نیاز داشتن فروشگاه گوگل پلی و خدمات دیگری مانند خدمات تلفن همراه گوگل است. اگر گوشی‌تان فروشگاه گوگل پلی دارد، احتمالاً دارای گواهی اندروید است. این محدودیت بر دیگر سیستم‌عامل‌های مبتنی بر AOSP مانند LineageOS،‏ GrapheneOS و ‎/e/OS اثری نخواهد داشت."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ADV بر کدام فروشگاه‌های برنامه اثر می‌گذارد؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "در حال حاضر ADV در فروشگاه‌های Galaxy Store،‏ HONOR App Market،‏ OPPO App Market،‏ GetApps،‏ Palm Store و V-Appstore اجرا می‌شود. گوگل تهدید کرده در تاریخی نامشخص در سال 2027 برنامه‌های فروشگاه‌های دیگر از جمله فروشگاه‌های مستقل مانند F-Droid را هم مسدود کند."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "آیا ADV بر برنامه‌هایی که مستقیم نصب می‌شوند («سایدلود») اثر می‌گذارد؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "فعلاً ADV برنامه‌هایی را که مستقیم از وب یا منابع دیگر نصب می‌کنید مسدود نمی‌کند. به این کار معمولاً «سایدلود» می‌گویند. اما گوگل اعلام کرده که در سال 2027 مسدودسازی برنامه‌ها از همهٔ منابع را آغاز می‌کند و احتمالاً برنامه‌هایی را هم که مستقیم روی دستگاهتان نصب می‌کنید در بر می‌گیرد."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "اگر توسعه‌دهنده در گوگل نام‌نویسی نکند، چه بر سر برنامهٔ مورد علاقه‌ام می‌آید؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "اگر توسعه‌دهنده نخواهد یا نتواند در گوگل نام‌نویسی کند، سرویس‌های سیستمی تأیید هویت اندروید همهٔ برنامه‌های او را مسدود می‌کنند. این سرویس‌ها از پیش مخفیانه روی همهٔ دستگاه‌های دارای گواهی اندروید نصب شده‌اند. دیگر نمی‌توانید برنامه را روی دستگاهتان نصب کنید و اگر قبلاً آن را نصب کرده‌اید، نمی‌توانید به‌روزرسانی‌هایش را نصب کنید، حتی به‌روزرسانی‌های امنیتی حیاتی را."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "آیا می‌توانم ADV را روی دستگاهم غیرفعال کنم؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "راه شناخته‌شده‌ای برای غیرفعال کردن یا حذف سرویس تأیید هویت اندروید پس از فعال شدن آن وجود ندارد."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "آیا می‌توانم ADV را دور بزنم و برنامه‌های توسعه‌دهندگان ثبت‌نام‌نکرده را نصب کنم؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "فرایند پیچیده‌ای که گوگل آن را «Advanced Flow» می‌نامد شاید به شما امکان دهد برای مدتی محدود برنامه‌های توسعه‌دهندگان ثبت‌نام‌نکرده را نصب کنید. در کنار موانع دیگر، باید خود را توسعه‌دهنده معرفی کنید و 24 ساعت منتظر بمانید."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "توسعه‌دهنده‌ام. آیا بهتر است در گوگل نام‌نویسی کنم؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "توصیه می‌کنیم نام‌نویسی نکنید، چون این کار شما را به‌طور برگشت‌ناپذیر به شرایط برنامهٔ توسعه‌دهندگان گوگل متعهد می‌کند. گوگل می‌تواند این شرایط را به دلخواه خود در طول زمان تغییر دهد و چنین هم می‌کند، همان‌طور که تعرفه‌ها، روش‌های احراز هویت و الزامات ثبت برنامه‌ها را تغییر می‌دهد."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "چرا گوگل اکنون تأیید هویت توسعه‌دهندگان را اجباری می‌کند؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  گوگل می‌گوید کلاهبرداران مردم را تحت فشار می‌گذارند تا برنامه‌هایی نصب کنند که پول یا اطلاعات شخصی‌شان را می‌دزدند. وقتی برنامه‌ای حذف می‌شود، همان افراد می‌توانند به‌سرعت برنامهٔ دیگری با نامی متفاوت منتشر کنند. گوگل مدعی است پیوند دادن برنامه‌ها به هویت‌های تأییدشده کمک می‌کند متخلفان سابقه‌دار را شناسایی و مسدود کند.
+
+  Keep Android Open مخالف این است که یک شرکت به‌تنهایی تا این حد بر شیوهٔ اشتراک‌گذاری نرم‌افزارهای مردم کنترل داشته باشد. از تأیید هویت توسعه‌دهنده نمی‌توان فهمید یک برنامه با داده‌های شما چه خواهد کرد.

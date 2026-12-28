@@ -62,7 +62,7 @@ Kung ikaw ay isang app developer, _**huwag mag-sign up**_ para sa early access p
 
 —— _Ang tagumpay ng Google ay sa pamamagitan lamang ng pagsang-ayon at pagsuko ng mga developer._ ——
 
-Pigilan ang mga kapwa app developer at organisasyon sa pag-sign up sa programa. Gumamit ng mga forum ng komunidad, social media, at mga blog post upang ikalat ang mensahe. Isama ang [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) sa iyong code upang ipaalam sa mga gumagamit ng iyong app. Kung ikaw ay namamahala ng isang website, isaalang-alang ang [pagdagdag ng countdown banner](/banner) sa itaas ng iyong pahina.
+Pigilan ang mga kapwa app developer at organisasyon sa pag-sign up sa programa. Gumamit ng mga forum ng komunidad, social media, at mga blog post upang ikalat ang mensahe. Isama ang [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) sa iyong code upang ipaalam sa mga gumagamit ng iyong app. Kung ikaw ay namamahala ng isang website, isaalang-alang ang [pagdagdag ng banner ng kampanya](/banner) sa itaas ng iyong pahina.
 
 Kung ikaw ay isang empleyado o contractor ng Google na may mabuting konsensiya at may karagdagang kaalaman tungkol sa programa, kabilang ang mga nakaplanong teknikal na detalye ng implementasyon o karagdagang mga dahilan para sa programa, makipag-ugnayan sa [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) mula sa isang _hindi-pangtrabaong_ laptop, phone, o computer at isang _hindi-gmail_ na account. Ang iyong impormasyon ay pananatilihing kumpidensyal.
 
@@ -78,4 +78,4 @@ Kung ikaw ay isang empleyado o contractor ng Google na may mabuting konsensiya a
 
 ### Web Site Owners: Ipakita ang iyong suporta {#webmasters}
 
-[Ilagay ang countdown banner sa iyong website](/banner) gamit ang isang `<script>` tag — walang dependencies, may 20 na built-in na lokalisasyon, at fully customizable.
+[Ilagay ang banner ng kampanya sa iyong website](/banner) gamit ang isang `<script>` tag — walang dependencies, may 38 na built-in na lokalisasyon, at fully customizable.

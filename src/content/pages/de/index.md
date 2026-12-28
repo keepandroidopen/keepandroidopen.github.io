@@ -74,4 +74,4 @@ Fügen Sie die [FreeDroidWarn Bibliothek](https://github.com/woheller69/FreeDroi
 
 ### Webseiten-Eigentümer: Zeigen Sie Ihre Unterstützung {#webmasters}
 
-Fügen Sie mit einem einzigen `<script>`-Tag [einen Countdown-Banner zu Ihrer Webseite hinzu](/banner) — ohne Abhängigkeiten, beinhaltet 20 Übersetzungen und ist vollständig anpassbar.
+Fügen Sie mit einem einzigen `<script>`-Tag [einen Kampagnenbanner zu Ihrer Webseite hinzu](/banner) — ohne Abhängigkeiten, beinhaltet 38 Übersetzungen und ist vollständig anpassbar.

@@ -49,30 +49,21 @@ site_copyright: "**कॉपीराइट:** कोई कॉपीराइ�
 open_letter_cta: "एंड्रॉइड डेवलपर सत्यापन कार्यक्रम के विरोध में हमारा खुला पत्र पढ़ें"
 # [en] title: "Keep Android Open"
 title: "एंड्रॉइड को एक खुला प्लेटफार्म रखें"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "आपका फ़ोन अब आपका नहीं रहेगा। 2027 में गूगल हर उस एंड्राइड ऐप पर प्रतिबन्ध लगा देगा जिनके डेवेलपर्स ने उनके साथ रजिस्ट्रेशन नहीं किया है।"
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android पर पाबंदियाँ लगनी शुरू हो गई हैं · Google की योजना 2027 में दुनिया भर में जाँच लागू करने की है"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "आपका फ़ोन अब आपका नहीं रहेगा।"
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "दिन बाकी हैं लॉकडाउन में"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "2027 में Android एक बंद प्लैटफ़ॉर्म बन जाएगा"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "बैनर बंद करें"
 hero_sub: >-
   2027[*](FAQ_URL) के शुरू होते ही, गूगल बड़े ही शान्ति से आपकी सहमति के बिना, **वे सारे एंड्राइड ऐप्स पर प्रतिबन्ध लगा देगा** जिनके डेवेलपर्स ने गूगल के साथ अपना रजिस्ट्रेशन नहीं किया है, उनके अनुबंधों पर हस्ताक्षर नहीं किया, उन्हें पैसे नहीं दिए, **या फिर अपनी सरकारी पहचान पत्र (आधार कार्ड, पैन कार्ड आदि) न सौंपी हो।**
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "हर ऐप और हर डिवाइस, दुनियाभर में, बिना किसी विकल्प के।"
 # [en] what_heading: "What Google is doing"
 what_heading: "गूगल क्या कर रहा है?"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-  अगस्त 2025 में, गूगल ने एंड्राइड पर डेवेलप करने के लिए नई आवश्यकताओं की
-  [घोषणा की](https://developer.android.com/developer-verification)
-  जिसके अनुसार: 2027 के शुरू होते ही, **हर एंड्राइड ऐप डेवलपर को केंद्रीय रूप से गूगल के साथ रजिस्टर होना होगा**
-  इससे पहले कि उनके द्वारा बनाये गए सॉफ्टवेयर किसी भी डिवाइस पर इनस्टॉल हो सकें। सिर्फ प्लेस्टोर वाले ही ऐप्स नहीं, सभी ऐप्स।
-  इसमें दोस्तों के बीच शेयर किये गए ऐप्स भी आते हैं, और
-  [F-Droid](https://f-droid.org)
-  जैसे प्लेटफार्म भी, जो शौक़ीन तथा टेक प्रेमियों द्वारा निजी उपयोग के लिए बनाया गया है।
-  गूगल के इस कदम से स्वतंत्र डेवेलपर्स, मंदिर-मस्जिद-गुरुद्वारे जैसी धार्मिक संस्थाएं और सामुदायिक समूह,
-  और टेक-प्रेमी, ये सभी अपना सॉफ्टवेयर बनाने और वितरित करने के अधिकार से वंचित हो जाएंगे।
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Android डेवलपर वेरिफ़िकेशन (ADV) में यह जाँचा जाता है कि आप जो ऐप इंस्टॉल करना चाहते हैं, उसे किसी सत्यापित डेवलपर ने रजिस्टर किया है या नहीं।"
 # [en] what_registration: "Registration requires:"
 what_registration: "रजिस्ट्रेशन करने के लिए आपको नीचे दिए गए कदम अपनाने होंगे:-"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -85,8 +76,8 @@ what_req_id: "सरकारी पहचान पत्र सौंपना
 what_req_signing: "सबूत के तौर पर अपनी private signing key दिखाना"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "सभी वर्तमान तथा भविष्य के application identifiers को सूचीबद्ध करना"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "यदि कोई डेवलपर इन शर्तों का पालन नहीं करता है, तो उनके ऐप्स पूरी दुनिया में शांतिपूर्ण ढंग से हर एंड्राइड डिवाइस पर ब्लॉक कर दिए जाएंगे।"
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "अपने फ़ोन पर किन ऐप्स पर भरोसा करना है, यह फ़ैसला आपका होना चाहिए।"
 # [en] impact_heading: "Who this hurts"
 impact_heading: "यह किसे नुक्सान पहुंचा रहा है"
 # [en] impact_you_heading: "You"
@@ -263,8 +254,6 @@ act_dev_talk: "वे डेवेलपर्स और संस्थान �
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
   इस [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) को अपने users को सावधान करने के लिए अपने ऐप में जोड़ें।
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: "अगर आप एक वेबसाइट चलाते हैं तो इस [countdown banner](/banner) को अवश्य जोड़ें।"
 # [en] act_google_heading: "Google employees"
 act_google_heading: "गूगल कर्मचारियों के लिए"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -293,8 +282,8 @@ closing_cta: "इस पेज को शेयर करें। sign up न �
 footer_get_involved: "शामिल हों"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "खुला पत्र"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "countdown banner लगाएं"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "अपनी साइट पर बैनर लगाएँ"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "याचिका पर हस्ताक्षर करें"
 # [en] footer_contact: "Contact"
@@ -415,7 +404,50 @@ footer_languages: "हिन्दी (+ 30 भाषाएँ)"
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "अक्सर पूछे जाने वाले प्रश्न"
-faq_description: "गूगल के एंड्रॉइड डेवलपर सत्यापन कार्यक्रम और आने वाली ऐप तालाबंदी के बारे में अक्सर पूछे जाने वाले प्रश्न।"
-faq_intro: "गूगल के एंड्रॉइड डेवलपर सत्यापन कार्यक्रम और ऐप तालाबंदी से जुड़े आम सवालों के जवाब। जैसे-जैसे स्थिति आगे बढ़ेगी, हम इस पेज को बढ़ाते रहेंगे।"
-faq_q_datechange: "तालाबंदी की तारीख सितंबर 2026 से बदलकर जनवरी 2027 क्यों की गई?"
-faq_a_datechange: "तालाबंदी को शुरू में चार शुरुआती देशों में सितंबर 2026 से लागू होने की बात कही गई थी। तब से इसे अपडेट कर दिया गया है ताकि शुरुआती रोलआउट को एंड्रॉइड ऐप स्टोर्स की एक विशिष्ट सूची तक सीमित रखा जाए, जिसमें F-Droid शामिल नहीं है। इसका मतलब है कि सितंबर में इसका सक्रिय होना न तो स्वयं F-Droid को और न ही F-Droid के माध्यम से इंस्टॉल किए गए किसी ऐप को प्रभावित करेगा। जिस तारीख से तालाबंदी F-Droid उपयोगकर्ताओं को प्रभावित करना शुरू करेगी, वह अभी प्रकाशित नहीं हुई है। हमें जो भी नई समय-सीमा संबंधी जानकारी मिलेगी, हम इस पेज को उसके साथ अपडेट करते रहेंगे। अधिक जानकारी के लिए, [गूगल का डेवलपर सत्यापन FAQ](https://developer.android.com/developer-verification/guides/faq#general) देखें।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "पिछली समीक्षा"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "संदर्भ"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Android डेवलपर वेरिफ़िकेशन क्या है?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "2025 के आखिर में Google ने Android डेवलपर वेरिफ़िकेशन (Android Developer Verification (ADV)) के ज़रिए पाबंदी लगाने का ऐलान किया। इसका मकसद Android से सर्टिफ़ाई किए गए डिवाइसों पर उन डेवलपर के ऐप्लिकेशन इंस्टॉल होने से रोकना है जिन्होंने Google की केंद्रीय रजिस्ट्री में अपना और अपने ऐप्लिकेशन का रजिस्ट्रेशन नहीं कराया है।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "ADV का असर मुझ पर कब पड़ेगा?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "सितंबर 2026 में Google ने कुछ चुनिंदा ऐप स्टोर से इंस्टॉल होने वाले ऐप्लिकेशन पर ADV लागू करना शुरू किया। यह सिर्फ़ ब्राज़ील, इंडोनेशिया, सिंगापुर और थाईलैंड में लागू हुआ। Google ने 2027 में दुनिया भर में हर स्रोत के सभी ऐप्लिकेशन पर यह पाबंदी लगाने की धमकी दी है, लेकिन अभी तक इसकी सटीक तारीख नहीं बताई है।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Android से सर्टिफ़ाई किया गया डिवाइस क्या है?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "किसी फ़ोन या अन्य डिवाइस को “Android™” तभी कहा जा सकता है जब वह Google के Android सर्टिफ़िकेशन प्रोग्राम की शर्तें पूरी करता हो। Google Play Store और Google Mobile Services जैसी दूसरी सेवाओं के लिए यह ज़रूरी है। अगर आपके फ़ोन पर Google Play Store है, तो मुमकिन है कि उसे Android का सर्टिफ़िकेशन मिला हो। AOSP पर आधारित दूसरे ऑपरेटिंग सिस्टम, जैसे LineageOS, GrapheneOS और /e/OS, पर इस पाबंदी का असर नहीं पड़ेगा।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ADV का असर किन ऐप स्टोर पर पड़ता है?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "फ़िलहाल Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store और V-Appstore पर ADV लागू है। Google ने 2027 में किसी अनिश्चित तारीख से दूसरे स्टोर के ऐप्लिकेशन भी ब्लॉक करने की धमकी दी है। इनमें F-Droid जैसे स्वतंत्र स्टोर भी शामिल हैं।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "क्या ADV का असर सीधे इंस्टॉल किए गए ऐप्लिकेशन पर भी पड़ता है (“साइडलोडिंग”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "फ़िलहाल ADV वेब या दूसरे स्रोतों से सीधे इंस्टॉल किए गए ऐप्लिकेशन को ब्लॉक नहीं करता। इसे आम तौर पर “साइडलोडिंग” कहते हैं। लेकिन Google ने कहा है कि वह 2027 में सभी स्रोतों के ऐप्लिकेशन ब्लॉक करना शुरू करेगा। संभवतः इसमें वे ऐप्लिकेशन भी शामिल हैं जिन्हें आप सीधे अपने डिवाइस पर इंस्टॉल करते हैं।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "अगर डेवलपर Google के पास रजिस्ट्रेशन नहीं कराता, तो मेरे पसंदीदा ऐप्लिकेशन का क्या होगा?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "अगर कोई डेवलपर Google के पास रजिस्ट्रेशन नहीं कराना चाहता या नहीं करा सकता, तो Android की वेरिफ़िकेशन सिस्टम सेवाएँ उसके सभी ऐप्लिकेशन ब्लॉक कर देंगी। ये सेवाएँ Android से सर्टिफ़ाई किए गए सभी डिवाइसों पर पहले ही चोरी-छिपे इंस्टॉल की जा चुकी हैं। आप अपने डिवाइस पर ऐप्लिकेशन इंस्टॉल नहीं कर पाएँगे। अगर वह पहले से इंस्टॉल है, तो आप उसके अपडेट भी इंस्टॉल नहीं कर पाएँगे, यहाँ तक कि बेहद ज़रूरी सुरक्षा अपडेट भी नहीं।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "क्या मैं अपने डिवाइस पर ADV बंद कर सकता हूँ?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Android की वेरिफ़िकेशन सेवा चालू होने के बाद उसे बंद या अनइंस्टॉल करने का कोई ज्ञात तरीका नहीं है।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "क्या ADV को दरकिनार करके बिना रजिस्ट्रेशन वाले डेवलपर के ऐप्लिकेशन इंस्टॉल किए जा सकते हैं?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "एक जटिल प्रक्रिया है जिसे Google “Advanced Flow” कहता है। इससे आप सीमित समय के लिए बिना रजिस्ट्रेशन वाले डेवलपर के ऐप्लिकेशन इंस्टॉल कर सकेंगे, ऐसी संभावना है। दूसरी अड़चनों के अलावा आपको खुद को डेवलपर घोषित करना होगा और 24 घंटे इंतज़ार करना अनिवार्य होगा।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "मैं डेवलपर हूँ। क्या मुझे Google के पास रजिस्ट्रेशन कराना चाहिए?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "हम डेवलपर को रजिस्ट्रेशन न कराने की सलाह देते हैं क्योंकि इससे आप Google के डेवलपर प्रोग्राम के नियमों और शर्तों से स्थायी रूप से बँध जाते हैं। Google समय के साथ मनमाने ढंग से इन शर्तों को बदल सकता है और बदलता भी है। यही बात उसकी फ़ीस, पहचान की पुष्टि के तरीकों और ऐप्लिकेशन के रजिस्ट्रेशन की ज़रूरतों पर भी लागू होती है।"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Google अभी डेवलपर वेरिफ़िकेशन क्यों थोप रहा है?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Google का कहना है कि ठग लोगों पर ऐसे ऐप्लिकेशन इंस्टॉल करने का दबाव डालते हैं जो पैसे या निजी जानकारी चुराते हैं। एक ऐप्लिकेशन हटाए जाने पर वही लोग तुरंत दूसरे नाम से दूसरा ऐप्लिकेशन जारी कर सकते हैं। Google का दावा है कि ऐप्लिकेशन को सत्यापित पहचान से जोड़ने पर उसे बार-बार धोखाधड़ी करने वालों को पहचानने और ब्लॉक करने में मदद मिलेगी।
+
+  Keep Android Open इस बात का विरोध करता है कि लोग अपने सॉफ़्टवेयर कैसे साझा करें, इस पर किसी एक कंपनी को इतना नियंत्रण मिले। डेवलपर की पहचान की पुष्टि करने से यह पता नहीं चलता कि ऐप्लिकेशन आपके डेटा का क्या करेगा।

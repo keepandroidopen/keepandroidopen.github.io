@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "保持 Android 开放"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "你的手机，将不再属于你。Google 计划于 2027 年封禁所有由未注册开发者所开发的软件。"
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android 已开始限制应用安装 · Google 计划于 2027 年在全球推行验证"
 # [en] contact_header: "Contact"
 contact_header: "联系方式"
 # [en] contact_email: "Email"
@@ -53,17 +53,16 @@ site_copyright: "**版权**：放弃所有版权并置于公有领域。本站�
 open_letter_cta: "阅读我们反对 Android 开发者验证计划的公开信"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "你的手机，将不再属于你。"
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "天后被封锁"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Android 将在 2027 年成为封闭平台"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "关闭横幅"
 hero_sub: "自 2027 年[*](FAQ_URL)起，Google 将强制推送静默更新，若开发者未在 Google 进行注册、未签署协议、付款或上传官方身份证件，其开发的应用就会被封禁。"
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "全世界所有应用、所有设备都不例外。"
 # [en] what_heading: "What Google is doing"
 what_heading: "Google 在做什么？"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-   2025 年 8 月，Google [宣布](https://developer.android.com/developer-verification)了一条新规：自 2027 年起，**所有 Android 开发者都必须集中向 Google 注册**，否则开发的软件就无法安装到任何设备上。所有应用均会受影响，包括在小圈子间互传的应用、在 [F-Droid](https://f-droid.org) 上发布的应用以及由爱好者开发、个人使用的软件，而不仅限于 Play Store 中的应用。独立开发者、社区组织、爱好者等都将被挡在软件开发与分发的大门之外。
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Android 开发者验证（ADV）会检查您要安装的应用是否由已通过身份验证的开发者注册。"
 # [en] what_registration: "Registration requires:"
 what_registration: "而为了注册，开发者们需要："
 # [en] what_req_fee: "Paying a fee to Google"
@@ -76,8 +75,8 @@ what_req_id: "提交政府签发的身份证件"
 what_req_signing: "证明自己拥有私有签名密钥"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "列出现在和将来所有要使用的应用 ID"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "若开发者不服从规定，则全球所有 Android 设备会悄然屏蔽他开发的应用。"
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "自己的手机上该信任哪些应用，应该由您决定。"
 # [en] impact_heading: "Who this hurts"
 impact_heading: "谁会受害？"
 # [en] impact_you_heading: "You"
@@ -202,8 +201,6 @@ act_dev_talk: "劝说其他开发者和组织不要注册。"
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
   将 [FreeDroidWarn 库](https://github.com/woheller69/FreeDroidWarn)集成到你的应用中，提醒用户。
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: "你在运营网站吗？[可以在你运营的网站添加一条倒计时横幅。](/banner)"
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Google 员工"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -245,8 +242,8 @@ footer_get_involved: "加入我们"
 footer_take_action: "行动和资源"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "公开信"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "加倒计时横幅"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "将横幅添加到您的网站"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "签署请愿"
 # [en] footer_contact: "Contact"
@@ -420,7 +417,50 @@ spread_label_facebook: "发表到 Facebook"
 # FAQ page
 footer_faq: "常见问题"
 faq_title: "常见问题解答"
-faq_description: "关于 Google 的 Android 开发者验证计划以及即将到来的应用封锁的常见问题。"
-faq_intro: "关于 Google 的 Android 开发者验证计划和应用封锁的常见问题解答。随着事态发展，我们会持续扩充本页面的内容。"
-faq_q_datechange: "封锁日期为什么从 2026 年 9 月改到了 2027 年 1 月？"
-faq_a_datechange: "封锁最初宣布将于 2026 年 9 月在首批的四个国家生效。此后该计划发生变动，将首批推行范围限定于特定的 Android 应用商店名单，其中并不包括 F-Droid。这意味着 9 月的封锁不会影响 F-Droid 本身，也不会影响通过 F-Droid 安装的任何应用。封锁开始影响 F-Droid 用户的具体日期尚未公布。一旦我们获取到任何新的时间信息，都会及时更新本页面。更多详情，请参阅 [Google 的开发者验证常见问题](https://developer.android.google.cn/developer-verification/guides/faq?hl=zh-cn#general)。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "最近核对"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "参考资料"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "什么是 Android 开发者验证？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Google 于 2025 年底宣布通过 Android 开发者验证（Android Developer Verification (ADV)）实施封锁。其目的是，如果开发者没有在 Google 的集中登记系统中注册本人及其应用，就阻止用户在通过 Android 认证的设备上安装这些应用。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "ADV 何时会影响我？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Google 从 2026 年 9 月开始强制执行 ADV，起初仅限巴西、印度尼西亚、新加坡和泰国，也只针对通过少数指定应用商店安装的应用。Google 威胁要在 2027 年将封锁扩大到全球，涵盖所有来源的所有应用，但尚未公布具体日期。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "什么是通过 Android 认证的设备？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "手机或其他设备只有符合 Google 的 Android 认证计划要求，才能使用“Android™”这一名称。这也是配备 Google Play 商店及 Google 移动服务等其他服务的先决条件。如果你的手机上有 Google Play 商店，它很可能已通过 Android 认证。其他基于 AOSP 的操作系统，如 LineageOS、GrapheneOS 和 /e/OS，不会受到封锁的影响。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ADV 会影响哪些应用商店？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "目前强制执行 ADV 的商店有 Galaxy Store、HONOR App Market、OPPO App Market、GetApps、Palm Store 和 V-Appstore。Google 威胁要在 2027 年的某个时间将封锁扩大到其他商店的应用，包括 F-Droid 等独立商店，具体日期尚未公布。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "ADV 会影响直接安装（“侧载”）的应用吗？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "目前，ADV 不会拦截直接从网站或其他来源安装的应用（俗称“侧载”）。不过，Google 已表示将在 2027 年开始拦截所有来源的应用，推测也包括你直接在设备上安装的应用。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "如果开发者不向 Google 注册，我最喜欢的应用会怎样？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "如果开发者不愿或无法向 Google 注册，Android 验证系统服务将拦截该开发者的所有应用。这些服务已被秘密安装到所有通过 Android 认证的设备上。你将无法在设备上安装该应用。如果已经安装，也将无法安装任何更新，包括关键安全更新。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "有没有办法在我的设备上停用 ADV？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "目前尚无已知方法能在 Android 验证服务激活后将其停用或卸载。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "有没有办法绕过 ADV，安装未注册开发者的应用？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Google 有一套称为“Advanced Flow”的复杂流程，或许能让你在有限的时间内安装未注册开发者的应用。除了其他障碍，你还得声明自己是开发者，并强制等待 24 小时。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "我是开发者。应该向 Google 注册吗？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "我们建议开发者不要注册，因为注册后你就必须遵守 Google 开发者计划的条款和条件，且无法撤回承诺。Google 可以随时任意更改这些条款，而且确实会这样做。收费标准、个人身份验证方式和应用注册要求也一样。"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "为什么 Google 现在要强制验证开发者身份？"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Google 表示，诈骗者会向人们施压，迫使他们安装窃取钱财或个人信息的应用。一款应用被下架后，同一批人很快就能换个名字发布另一款应用。Google 声称，将应用与经过验证的身份关联起来有助于识别和拦截惯犯。
+
+  Keep Android Open 反对让任何一家公司拥有如此大的权力来控制人们分享软件的方式。验证开发者的身份并不能告诉你应用会如何处理你的数据。

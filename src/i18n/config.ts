@@ -53,7 +53,7 @@ export const languages = {
   "ko": { label: "한국어", path: "/ko/" },
 
   // Language isolate
-  "eu": { label: "Euskara", path: "eu" },
+  "eu": { label: "Euskara", path: "/eu/" },
   
 } as const;
 
@@ -81,6 +81,11 @@ marked.use({
     }
   }
 });
+
+/** FAQ answers can include paragraphs and numbered instructions. */
+export function renderAnswer(text: string): string {
+  return marked.parse(text, { async: false });
+}
 
 /** Render a markdown string to inline HTML (no wrapping <p> tags). */
 export function markdownify(text: string): string {

@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "משאירים את אנדרואיד פתוחה"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "קידום אנדרואיד כפלטפורמה חופשית ופתוחה שכולם יכולים לפתח עליה."
+# Machine translation (LLM). Needs native-speaker review.
+description: "הנעילה של אנדרואיד כבר החלה · גוגל מתכננת להרחיב את הבדיקות לכל העולם ב־2027"
 # [en] contact_header: "Contact"
 contact_header: "יצירת קשר"
 # [en] contact_email: "Email"
@@ -71,8 +71,10 @@ closing_line1: "קנית את הטלפון מכספך."
 closing_line2: "אמורה להיות לך הזכות להחליט מה להפעיל בו."
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "הטלפון שלך עומד להפסיק להיות שלך."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "ימים עד להיסגרות"
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "אנדרואיד תהפוך לפלטפורמה סגורה בשנת 2027"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "סגירת הבאנר"
 # [en] what_registration: "Registration requires:"
 what_registration: "ההרשמה דורשת:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -122,8 +124,8 @@ voices_creators: "יוצרי תוכן וערוצי YouTube"
 closing_cta: "נא לשתף את העמוד הזה, לא להירשם. לא ניתן להם להפוך את אנדרואיד לסגורה."
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "עצומה פתוחה"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "הוספת באנר ספירה לאחור"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "הוסיפו את הבאנר לאתר שלכם"
 
 #
 # ============================================================================
@@ -141,10 +143,12 @@ hero_sub: "החל מ־2027[*](FAQ_URL), עדכון שקט, ש־Google תדחוף
 hero_kicker: "כל היישומים בכל המכשירים, בכל רחבי העולם, מבלי אפשרות לבטל את החסימה."
 
 # What Google is doing
-# what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "מנגנון אימות המפתחים של אנדרואיד (ADV) בודק אם מפתח שזהותו אומתה רשם את האפליקציה שברצונכם להתקין."
 what_req_signing: "סיפוק הוכחה לבעלותך על מפתח החתימה הפרטי שלך"
 what_req_appids: "פירוט של כל מזהי היישומים הנוכחיים והעתידיים שלך"
-what_pullquote: "אם מפתח מסוים לא נענה להנחיות, היישומים שלו ייחסמו בחשאי בכל מכשירי האנדרואיד בכל רחבי העולם."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "אתם צריכים להחליט באילו אפליקציות לתת אמון בטלפון שלכם."
 
 # Who this hurts
 impact_you_p1: "קנית טלפון עם אנדרואיד בגלל ש־Google הבטיחה לך מערכת פתוחה בתמורה. יכולת להתקין כל מה שעולה על הדעת, וזו הייתה העסקה."
@@ -196,7 +200,6 @@ act_fdroid: "**[אפשר להתקין את F-Droid](https://f-droid.org)** על 
 act_dev_resist: "התוכנית של Google תצליח רק אם המפתחים ישתפו פעולה. אל תעשו זאת."
 act_dev_talk: "אפשר לנסות לשכנע מפתחים אחרים וארגונים לא להירשםTalk other developers and organizations out of signing up."
 act_dev_warn: "אפשר להוסיף את [הספרייה FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) ליישומים שלך כדי להתריע על כך למשתמשים."
-act_dev_banner: "יש לך אתר? [אפשר להוסיף את באנר הספירה לאחור.](/banner)"
 # act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
 
 # Voices section
@@ -283,7 +286,50 @@ footer_take_action: "נקיטת פעולה ומשאבים"
 # FAQ page
 footer_faq: "שאלות נפוצות"
 faq_title: "שאלות נפוצות"
-faq_description: "שאלות נפוצות על תוכנית אימות המפתחים של Google לאנדרואיד ועל נעילת היישומים המתקרבת."
-faq_intro: "תשובות לשאלות נפוצות על תוכנית אימות המפתחים של Google לאנדרואיד ועל נעילת היישומים. נמשיך להרחיב את העמוד הזה ככל שהמצב יתפתח."
-faq_q_datechange: "מדוע מועד הנעילה שונה מספטמבר 2026 לינואר 2027?"
-faq_a_datechange: "בתחילה נמסר כי הנעילה תיכנס לתוקף בספטמבר 2026 בארבע מדינות ראשונות. מאז הדבר עודכן, וההשקה הראשונית הוגבלה לרשימה מסוימת של חנויות יישומים לאנדרואיד, שאינה כוללת את F-Droid. משמעות הדבר היא שההפעלה בספטמבר לא תשפיע על F-Droid עצמו ולא על יישומים כלשהם שהותקנו דרכו. המועד שבו הנעילה תתחיל להשפיע על משתמשי F-Droid טרם פורסם. נמשיך לעדכן את העמוד הזה בכל פרט חדש על לוח הזמנים שיימסר לנו. לפרטים נוספים, ראו את [דף השאלות הנפוצות של Google בנושא אימות המפתחים](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "בדיקה אחרונה"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "מקורות"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "מהו אימות המפתחים של אנדרואיד?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "בסוף 2025 הכריזה Google על חסימת אפליקציות באמצעות אימות המפתחים של אנדרואיד (Android Developer Verification (ADV)). המטרה היא למנוע התקנת אפליקציות במכשירי אנדרואיד מאושרים אם המפתחים לא רשמו את עצמם ואת האפליקציות שלהם במרשם המרכזי של Google."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "מתי ADV ישפיע עליי?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "בספטמבר 2026 החלה Google לאכוף את ADV על אפליקציות שהותקנו דרך מספר מצומצם של חנויות נבחרות, ורק בברזיל, באינדונזיה, בסינגפור ובתאילנד. Google מאיימת להרחיב את החסימה ב־2027 לכל העולם ולכל האפליקציות מכל המקורות, אך טרם מסרה תאריך מדויק."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "מהו מכשיר אנדרואיד מאושר?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "טלפון או מכשיר אחר רשאי לשאת את השם „Android™‎” רק אם הוא עומד בדרישות תוכנית ההסמכה של Google לאנדרואיד. זהו תנאי להכללת חנות Google Play ושירותים נוספים כמו Google Mobile Services. אם חנות Google Play מותקנת בטלפון שלך, סביר שהוא מכשיר אנדרואיד מאושר. החסימה לא תשפיע על מערכות הפעלה אחרות המבוססות על AOSP, כמו LineageOS, GrapheneOS ו־‎/e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "על אילו חנויות אפליקציות משפיע ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "כיום ADV נאכף בחנויות Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store ו־V-Appstore. Google מאיימת להרחיב את החסימה לאפליקציות מחנויות אחרות, כולל חנויות עצמאיות כמו F-Droid, במועד שטרם נקבע בשנת 2027."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "האם ADV משפיע על אפליקציות שמותקנות ישירות („sideloading”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "כיום ADV לא חוסם אפליקציות שמותקנות ישירות מהאינטרנט או ממקורות אחרים (מה שמכונה „sideloading”). אולם Google הודיעה שבשנת 2027 תתחיל לחסום אפליקציות מכל המקורות, וככל הנראה גם אפליקציות שמותקנות ישירות במכשיר שלך."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "מה יקרה לאפליקציה האהובה עליי אם המפתח לא יירשם אצל Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "אם המפתח לא ירצה או לא יוכל להירשם אצל Google, שירותי האימות של מערכת אנדרואיד יחסמו את כל האפליקציות שלו. השירותים האלה כבר הותקנו בחשאי בכל מכשירי אנדרואיד המאושרים. לא תהיה לך אפשרות להתקין את האפליקציה במכשיר, ואם היא כבר מותקנת, לא תהיה לך אפשרות להתקין עדכונים, אפילו עדכוני אבטחה קריטיים."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "האם אפשר להשבית את ADV במכשיר שלי?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "לא ידועה דרך להשבית את שירות האימות של אנדרואיד או להסיר אותו לאחר הפעלתו."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "האם אפשר לעקוף את ADV ולהתקין אפליקציות של מפתחים שאינם רשומים?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "תהליך מורכב ש־Google מכנה „Advanced Flow” עשוי לאפשר לך להתקין אפליקציות של מפתחים שאינם רשומים לפרק זמן מוגבל. בין שאר המכשולים חובה להצהיר על עצמך כמפתח ולהמתין 24 שעות."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "אני מפתח. האם כדאי לי להירשם אצל Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "אנחנו ממליצים למפתחים שלא להירשם, כי ההרשמה מחייבת אותך באופן בלתי הפיך לתנאים של תוכנית המפתחים של Google. החברה יכולה לשנות את התנאים כרצונה עם הזמן, וכך היא אכן עושה, כמו גם את התעריפים, אמצעי הזיהוי האישי ודרישות הרישום של אפליקציות."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "למה Google כופה אימות מפתחים דווקא עכשיו?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  לטענת Google, נוכלים לוחצים על אנשים להתקין אפליקציות שגונבות כסף או מידע אישי. כשאפליקציה מוסרת, אותם אנשים יכולים לפרסם במהירות אפליקציה אחרת בשם שונה. Google טוענת שקישור אפליקציות לזהויות מאומתות יעזור לה לזהות ולחסום עבריינים חוזרים.
+
+  יוזמת Keep Android Open מתנגדת למתן שליטה רבה כל כך לחברה אחת על הדרך שבה אנשים משתפים את התוכנות שלהם. אימות זהותו של מפתח לא יכול לומר לך מה אפליקציה תעשה בנתונים שלך.

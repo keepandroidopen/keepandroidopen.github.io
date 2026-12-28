@@ -33,23 +33,21 @@
 
 # [en] title: "Keep Android Open"
 title: "Mbani Android të Hapur"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: >-
-  Telefoni yt është duke pushuar së qeni yt. Në vitin 2027, Google do të bllokojë çdo aplikacion Android që zhvilluesi i tij nuk është regjistruar pranë tyre.
+# Machine translation (LLM). Needs native-speaker review.
+description: "Mbyllja e Android-it ka nisur · Google planifikon shtrirjen në gjithë botën në vitin 2027"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Telefoni yt është duke pushuar së qeni yt."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "ditë deri në bllokim"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Në vitin 2027, Android do të bëhet një platformë e mbyllur"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Mbyll banderolën"
 hero_sub: >-
   Duke filluar nga viti 2027[*](FAQ_URL), një përditësim i heshtur, i shtyrë nga Google pa pëlqimin tënd, do të **bllokojë çdo aplikacion Android** që zhvilluesi i tij nuk është regjistruar pranë Google, nuk ka nënshkruar kontratën e tyre, nuk ka paguar dhe nuk ka dorëzuar dokument identifikimi qeveritar.
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Çdo aplikacion dhe çdo pajisje, në mbarë botën, pa mundësi zgjedhjeje."
 # [en] what_heading: "What Google is doing"
 what_heading: "Çfarë po bën Google"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-  Në gusht 2025, Google [njoftoi](https://developer.android.com/developer-verification) një kërkesë të re: duke filluar nga viti 2027, **çdo zhvillues aplikacionesh Android duhet të regjistrohet qendroisht pranë Google** para se softueri i tyre të mund të instalohet në çdo pajisje. Jo vetëm aplikacionet e Play Store: të gjitha aplikacionet. Kjo përfshin aplikacionet e ndara mes miqsh, të shpërndara përmes [F-Droid](https://f-droid.org), të ndërtuara nga amatorë për përdorim personal. Zhvilluesit e pavarur, grupet fetare dhe komunitare, dhe amatorët do të jenë të gjithë të përjashtuar nga mundësia për të zhvilluar dhe shpërndarë softuerin e tyre.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Verifikimi i zhvilluesve të Android-it (ADV) kontrollon nëse një zhvillues i verifikuar ka regjistruar aplikacionin që doni të instaloni."
 # [en] what_registration: "Registration requires:"
 what_registration: "Regjistrimi kërkon:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -62,9 +60,8 @@ what_req_id: "Dorëzimin e dokumentit tënd të identifikimit të lëshuar nga q
 what_req_signing: "Dorëzimin e provës së çelësit tënd privat të nënshkrimit"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Listimin e të gjitha identifikuesve aktualë dhe të ardhshëm të aplikacioneve"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: >-
-  Nëse një zhvillues nuk pajtohet, aplikacionet e tij bllokohen heshtazi në çdo pajisje Android në mbarë botën.
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Ju duhet të vendosni vetë se cilave aplikacione u besoni në telefonin tuaj."
 # [en] impact_heading: "Who this hurts"
 impact_heading: "Kush dëmtohet prej kësaj"
 # [en] impact_you_heading: "You"
@@ -197,8 +194,6 @@ act_dev_talk: "Bindni zhvilluesit dhe organizatat e tjera të mos regjistrohen."
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
   Shtoni librarinë [FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) në aplikacionet tuaja për të paralajmëruar përdoruesit.
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: "Keni një faqe interneti? [Shtoni banderolën me numërues.](/banner)"
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Punonjësit e Google"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -243,8 +238,8 @@ footer_get_involved: "Përfshihuni"
 footer_take_action: "Merrni veprim dhe burime"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Letra e hapur"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Shtoni banderolën me numërues"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Shtoni banderolën në faqen tuaj"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Nënshkruani peticionin"
 # [en] footer_contact: "Contact"
@@ -374,7 +369,50 @@ open_letter_cta: "Lexoni letërën tonë të hapur që kundërshton programin e 
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Pyetjet e Bëra Shpesh"
-faq_description: "Pyetje të bëra shpesh rreth programit të Google për verifikimin e zhvilluesve të Android dhe bllokimit të ardhshëm të aplikacioneve."
-faq_intro: "Përgjigje për pyetjet e zakonshme rreth programit të Google për verifikimin e zhvilluesve të Android dhe bllokimit të aplikacioneve. Ne do të vazhdojmë ta zgjerojmë këtë faqe ndërsa situata zhvillohet."
-faq_q_datechange: "Pse ndryshoi data e bllokimit nga shtatori 2026 në janarin 2027?"
-faq_a_datechange: "Fillimisht u deklarua se bllokimi do të fillonte në shtator 2026 në katër vende fillestare. Që atëherë, ai është përditësuar për të kufizuar shtrirjen fillestare në një listë specifike dyqanesh aplikacionesh Android, e cila nuk përfshin F-Droid. Kjo do të thotë se aktivizimi në shtator NUK do të prekë vetë F-Droid-in ose ndonjë aplikacion të instaluar përmes F-Droid. Data në të cilën bllokimi do të fillojë të prekë përdoruesit e F-Droid nuk është publikuar ende. Ne do ta mbajmë këtë faqe të përditësuar me çdo detaj të ri të afatit kohor që na jepet. Për më shumë detaje, shihni [FAQ-në e Google për verifikimin e zhvilluesve](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Kontrolluar më"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Burimet"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Çfarë është verifikimi i zhvilluesve të Android-it?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Në fund të vitit 2025, Google njoftoi bllokimin përmes verifikimit të zhvilluesve të Android-it (Android Developer Verification (ADV)). Synimi është të pengohet instalimi në pajisjet e certifikuara Android i aplikacioneve të zhvilluesve që nuk kanë regjistruar veten dhe aplikacionet e tyre në regjistrin qendror të Google."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Kur do të më prekë ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Në shtator 2026, Google nisi të zbatonte ADV për aplikacionet e instaluara nga disa dyqane të përzgjedhura dhe vetëm në Brazil, Indonezi, Singapor dhe Tajlandë. Google kërcënon ta shtrijë bllokimin në mbarë botën në vitin 2027 për të gjitha aplikacionet nga çdo burim, por ende nuk ka dhënë një datë të saktë."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Çfarë është një pajisje e certifikuar Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Një telefon ose pajisje tjetër mund të mbajë emrin “Android™” vetëm nëse plotëson kushtet e programit të certifikimit të Android-it nga Google. Ky është parakusht për të pasur Google Play Store dhe shërbime të tjera si Google Mobile Services. Nëse telefoni juaj ka Google Play Store, ka të ngjarë të jetë i certifikuar. Bllokimi nuk do të prekë sisteme të tjera operative të bazuara në AOSP, si LineageOS, GrapheneOS dhe /e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Cilat dyqane aplikacionesh prek ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Aktualisht ADV zbatohet për Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store dhe V-Appstore. Google kërcënon t’i bllokojë edhe aplikacionet nga dyqane të tjera, përfshirë dyqane të pavarura si F-Droid, në një datë ende të papërcaktuar të vitit 2027."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "A i prek ADV aplikacionet e instaluara drejtpërdrejt (“sideloading”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Tani për tani ADV nuk bllokon aplikacionet e instaluara drejtpërdrejt nga interneti ose burime të tjera (çka zakonisht quhet “sideloading”). Por Google ka deklaruar se në vitin 2027 do të nisë të bllokojë aplikacione nga të gjitha burimet, gjë që me sa duket përfshin edhe ato të instaluara drejtpërdrejt në pajisjen tuaj."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Ç’do të ndodhë me aplikacionin tim të preferuar nëse zhvilluesi nuk regjistrohet te Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Nëse një zhvillues nuk dëshiron ose nuk mund të regjistrohet te Google, shërbimet e verifikimit të sistemit Android do t’i bllokojnë të gjitha aplikacionet e tij. Këto shërbime janë instaluar tashmë fshehurazi në të gjitha pajisjet e certifikuara Android. Nuk do të mund ta instaloni aplikacionin dhe, nëse e keni tashmë, nuk do të mund të instaloni përditësime, as ato kritike të sigurisë."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "A mund ta çaktivizoj ADV në pajisjen time?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Nuk njihet ndonjë mënyrë për të çaktivizuar ose çinstaluar shërbimin e verifikimit të Android-it pasi është aktivizuar."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "A mund ta anashkaloj ADV dhe të instaloj aplikacione nga zhvillues të paregjistruar?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Një proces i ndërlikuar që Google e quan “Advanced Flow” mund t’ju lejojë të instaloni aplikacione nga zhvillues të paregjistruar për një kohë të kufizuar. Ndër pengesat e tjera, duhet të deklaroheni si zhvillues dhe të prisni detyrimisht 24 orë."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Jam zhvillues. A duhet të regjistrohem te Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Nuk e rekomandojmë regjistrimin sepse ju lidh në mënyrë të pakthyeshme me kushtet e programit të Google për zhvilluesit. Google mund t’i ndryshojë ato sipas dëshirës me kalimin e kohës dhe e bën këtë, ashtu siç ndryshon tarifat, mënyrat e identifikimit personal dhe kërkesat për regjistrimin e aplikacioneve."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Pse po e imponon Google verifikimin e zhvilluesve tani?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Sipas Google, mashtruesit u bëjnë presion njerëzve që të instalojnë aplikacione që vjedhin para ose të dhëna personale. Kur hiqet një aplikacion, të njëjtët njerëz mund të nxjerrin shpejt një tjetër me emër të ndryshëm. Google pretendon se lidhja e aplikacioneve me identitete të verifikuara do ta ndihmojë të dallojë dhe të bllokojë shkelësit e përsëritur.
+
+  Keep Android Open kundërshton që një kompani e vetme të ketë kaq shumë kontroll mbi mënyrën se si njerëzit ndajnë programet e tyre. Verifikimi i identitetit të zhvilluesit nuk ju tregon se çfarë do të bëjë një aplikacion me të dhënat tuaja.

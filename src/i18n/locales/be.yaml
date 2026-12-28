@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Захаваем Android адкрытым"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Захаваем Android яе бясплатную адкрытую платформу, на якой кожны зможа ствараць праграмы."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Абмежаванні Android ужо дзейнічаюць · Google плануе ўвесці праверкі ва ўсім свеце ў 2027 годзе"
 # [en] contact_header: "Contact"
 contact_header: "Кантакты"
 # [en] contact_email: "Email"
@@ -54,16 +54,17 @@ site_copyright: "**Аўтарскае права:** Няма. Гэты матэ�
 open_letter_cta: "Прачытайце нашы адкрыты ліст супраць праграмы верыфікацыі Android распрацоўшчыкаў"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Ваш тэлефон хутка перастане быць вашым."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "дзён да закрыцця"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
-hero_sub: "Пачынаючы з 2027[*](FAQ_URL) года, a silent update, nonconsensually pushed by Google, будзе **блакіраваць кожную праграму Android** распрацоўшчык якой не зарэгістрыраваўся ў Google, не падпісаў кантракт, не заплаціў Google і не прадставіў свае дакументы"
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "У 2027 годзе Android стане закрытай платформай"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Закрыць банер"
+# Machine translation (LLM). Needs native-speaker review.
+hero_sub: "Пачынаючы з 2027[*](FAQ_URL) года, ціхае абнаўленне, якое Google распаўсюдзіць без згоды карыстальнікаў, будзе **блакіраваць кожную праграму Android**, распрацоўшчык якой не зарэгістраваўся ў Google, не падпісаў дамову з кампаніяй, не заплаціў унёсак і не перадаў выдадзены дзяржавай дакумент, які сведчыць асобу."
 hero_kicker: "Кожная праграма і прылада, па ўсяму свету, без магчымасці адмовіцца."
 # [en] what_heading: "What Google is doing"
 what_heading: "Што робіць Google"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: "У жніўні 2025, Google [анасаваў](https://developer.android.com/developer-verification) нвоае патрабаванне: пачынаючы з 2027 года, **кожны распрацоўшчык праграм Android павінен рэгістрыравацца ў Google** перад тым, як ягоны софт зможа быць усталяваны. Не толькі праграмы Play Store: усе. Гэта ўключае праграмы, распаўсюджаныя паміж сябрамі, распаўсюджаныя з дапамогай [F-Droid](https://f-droid.org), створаныя для асобнага карыстання. Незалежныя распрацоўшчыкі, цэрквы, супольнасці і энтузіясты, верагодна, страцяць магчымасць распрацоўваць свае праграмы."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Падчас праверкі распрацоўшчыкаў Android (ADV) сістэма высвятляе, ці зарэгістраваў пацверджаны распрацоўшчык праграму, якую вы хочаце ўсталяваць."
 # [en] what_registration: "Registration requires:"
 what_registration: "Рэгістрацыя патрабуе:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -76,8 +77,8 @@ what_req_id: "Прадастаўленне дакументаў дзяржана
 what_req_signing: "Прадстаўленне доказаў уладання прыватным ключом распрацоўшчыка"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Пералічэнне ўсіх дзейных і будучых ідэнтыфікатараў праграмы"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "А калі распрацоўшчык не пагадзіцца, іх праграма будзе сусветна ціха заблакіравана на кожнай прыладзе Android."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Вам вырашаць, якім праграмам давяраць на сваім тэлефоне."
 # [en] impact_heading: "Who this hurts"
 impact_heading: "Каму гэта шкодзіць?"
 # [en] impact_you_heading: "You"
@@ -187,8 +188,6 @@ act_dev_resist: "План Google спрацуе, калі распрацоўшч
 act_dev_talk: "Кажыце іншым распрацоўшчыкам і арганізўацыям не рэгістрыравацца."
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: "Дадайце [бібліятэку FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) у вашу праграму, каб папярэджваць карыстальнікаў."
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: "У вас ёсць сайт? [Дадайце банер з таймерам.](/banner)"
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Працаўнікі Google"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -251,8 +250,8 @@ footer_get_involved: "Прыняць удзел"
 footer_take_action: "Take action & resources"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Адкрыты ліст"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Дадаць банер з таймерам"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Дадаць банер на свой сайт"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Падпсіаць петыцыю"
 # [en] footer_contact: "Contact"
@@ -355,7 +354,50 @@ footer_help_translate: "Дапамагчы перакласці"
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Часта задаваныя пытанні"
-faq_description: "Часта задаваныя пытанні пра праграму верыфікацыі распрацоўшчыкаў Android ад Google і будучую блакіроўку праграм."
-faq_intro: "Адказы на распаўсюджаныя пытанні пра праграму верыфікацыі распрацоўшчыкаў Android ад Google і блакіроўку праграм. Мы будзем працягваць пашыраць гэтую старонку па меры развіцця сітуацыі."
-faq_q_datechange: "Чаму дата блакіроўкі змянілася з верасня 2026 на студзень 2027?"
-faq_a_datechange: "Спачатку паведамлялася, што блакіроўка пачнецца ў верасні 2026 у чатырох першапачатковых краінах. З таго часу яе абнавілі, каб абмежаваць першапачатковае разгортванне пэўным спісам крам праграм Android, які не ўключае F-Droid. Гэта азначае, што актывацыя ў верасні НЕ закране сам F-Droid ці якія-небудзь праграмы, усталяваныя праз F-Droid. Дата, калі блакіроўка пачне ўплываць на карыстальнікаў F-Droid, пакуль не апублікаваная. Мы будзем абнаўляць гэтую старонку любымі новымі падрабязнасцямі аб тэрмінах, якія нам паведамяць. Больш падрабязна глядзіце [FAQ Google па верыфікацыі распрацоўшчыкаў](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Праверана"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Крыніцы"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Што такое праверка распрацоўшчыкаў Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "У канцы 2025 года Google абвясціла пра блакаванне праграм у межах праверкі распрацоўшчыкаў Android (Android Developer Verification (ADV)). Мэта — забараніць усталяванне праграм на сертыфікаваных прыладах Android, калі распрацоўшчыкі не зарэгістравалі сябе і свае праграмы ў адзіным рэестры Google."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Калі ADV закране мяне?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "У верасні 2026 года Google пачала прымяняць ADV да праграм з некалькіх выбраных крам і толькі ў Бразіліі, Інданезіі, Сінгапуры і Тайландзе. Google пагражае ў 2027 годзе пашырыць блакаванне на ўвесь свет і на ўсе праграмы з любых крыніц, але дакладнай даты яшчэ не назвала."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Што такое сертыфікаваная прылада Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Тэлефон ці іншая прылада можа насіць назву «Android™», толькі калі адпавядае патрабаванням праграмы сертыфікацыі Android ад Google. Гэта абавязковая ўмова для ўсталявання крамы Google Play і іншых сэрвісаў, такіх як Google Mobile Services. Калі на тэлефоне ёсць крама Google Play, ён, хутчэй за ўсё, сертыфікаваны. Блакаванне не закране іншыя аперацыйныя сістэмы на аснове AOSP, такія як LineageOS, GrapheneOS і /e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Якія крамы праграм закранае ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Цяпер ADV дзейнічае ў крамах Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store і V-Appstore. Google пагражае ў пакуль не вызначаны дзень 2027 года заблакаваць і праграмы з іншых крам, у тым ліку незалежных, такіх як F-Droid."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Ці закранае ADV праграмы, усталяваныя наўпрост («sideloading»)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Цяпер ADV не блакуе праграмы, якія вы ўсталёўваеце наўпрост з інтэрнэту ці іншых крыніц (так званы «sideloading»). Аднак Google заявіла, што ў 2027 годзе пачне блакаваць праграмы з усіх крыніц. Відаць, гэта датычыцца і праграм, якія вы ўсталёўваеце непасрэдна на прыладу."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Што будзе з маёй улюбёнай праграмай, калі распрацоўшчык не зарэгіструецца ў Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Калі распрацоўшчык не захоча ці не зможа зарэгістравацца ў Google, сістэмныя службы праверкі Android заблакуюць усе яго праграмы. Гэтыя службы ўжо ўпотай усталяваныя на ўсіх сертыфікаваных прыладах Android. Вы не зможаце ўсталяваць праграму на сваю прыладу, а калі ўжо ўсталявалі, не зможаце ўсталёўваць абнаўленні, нават крытычна важныя абнаўленні бяспекі."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Ці можна адключыць ADV на маёй прыладзе?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Пакуль невядома, як адключыць ці выдаліць службу праверкі Android пасля яе актывацыі."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Ці можна абысці ADV і ўсталяваць праграмы незарэгістраваных распрацоўшчыкаў?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Складаная працэдура, якую Google называе «Advanced Flow», можа дазволіць вам на абмежаваны час усталёўваць праграмы незарэгістраваных распрацоўшчыкаў. Апроч іншых перашкод, вам давядзецца назваць сябе распрацоўшчыкам і абавязкова пачакаць 24 гадзіны."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Я распрацоўваю праграмы. Ці варта мне рэгістравацца ў Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Мы не раім рэгістравацца, бо гэтым вы незваротна прымаеце ўмовы праграмы Google для распрацоўшчыкаў. Google можа адвольна змяняць гэтыя ўмовы з часам і робіць гэта, як і ў выпадку з тарыфамі, спосабамі пацвярджэння асобы і патрабаваннямі да рэгістрацыі праграм."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Чаму Google уводзіць абавязковую праверку распрацоўшчыкаў менавіта цяпер?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Паводле Google, махляры ціснуць на людзей, прымушаючы іх усталёўваць праграмы, якія крадуць грошы ці асабістыя звесткі. Як толькі адну праграму выдаляюць, тыя ж людзі могуць хутка выпусціць іншую пад новай назвай. Google сцвярджае, што прывязка праграм да пацверджаных асоб дапаможа выяўляць і блакаваць паўторных парушальнікаў.
+
+  Keep Android Open супраць таго, каб адна кампанія настолькі кантралявала, як людзі дзеляцца сваімі праграмамі. Праверка асобы распрацоўшчыка не скажа вам, што праграма зробіць з вашымі данымі.

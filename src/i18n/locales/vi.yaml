@@ -1,5 +1,6 @@
 title: "Giữ Android mở"
-description: "Điện thoại của bạn sắp không còn thật sự là của bạn. Từ năm 2027, Google sẽ chặn mọi ứng dụng Android nếu nhà phát triển chưa đăng ký với họ."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android đã bắt đầu bị hạn chế · Google dự kiến triển khai toàn cầu trong năm 2027"
 
 contact_header: "Liên hệ"
 contact_email: "Email"
@@ -14,21 +15,25 @@ open_letter_cta: "Đọc thư ngỏ phản đối chương trình Xác minh nhà
 
 
 hero_lede: "Điện thoại của bạn sắp không còn là của bạn."
-hero_countdown_label: "ngày"
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Android sẽ trở thành một nền tảng đóng vào năm 2027"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Đóng biểu ngữ"
 hero_sub: >-
   Từ năm 2027[*](FAQ_URL), một bản cập nhật âm thầm do Google triển khai, không cần sự đồng ý của người dùng, sẽ **chặn các ứng dụng Android** nếu nhà phát triển chưa đăng ký với Google, chưa ký điều khoản, chưa trả phí và chưa nộp giấy tờ tùy thân do nhà nước cấp.
 hero_kicker: "Mọi ứng dụng. Mọi thiết bị. Trên toàn thế giới. Không có lựa chọn từ chối."
 
 what_heading: "Google đang làm gì?"
-what_intro: >-
-  Tháng 8 năm 2025, Google [công bố](https://developer.android.com/developer-verification) một yêu cầu mới: từ năm 2027, **mọi nhà phát triển ứng dụng Android đều phải đăng ký với Google** trước khi phần mềm của họ có thể được cài trên bất kỳ thiết bị nào. Không chỉ ứng dụng trên Play Store, mà tất cả ứng dụng đều bị áp dụng. Điều này bao gồm cả ứng dụng chia sẻ giữa bạn bè, phân phối qua [F-Droid](https://f-droid.org), hoặc do người dùng tự viết cho nhu cầu cá nhân. Nhà phát triển độc lập, nhóm nhà thờ, tổ chức cộng đồng và người làm ứng dụng vì sở thích đều sẽ bị chặn khỏi việc phát triển và phân phối phần mềm của chính họ.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Quy trình xác minh nhà phát triển Android (ADV) kiểm tra xem ứng dụng bạn muốn cài đặt đã được một nhà phát triển đã xác minh danh tính đăng ký hay chưa."
 what_registration: "Trong quá trình đăng ký, nhà phát triển sẽ phải:"
 what_req_fee: "Trả phí cho Google"
 what_req_terms: "Chấp nhận điều khoản và điều kiện của Google"
 what_req_id: "Cung cấp giấy tờ tùy thân do nhà nước cấp"
 what_req_signing: "Cung cấp bằng chứng bạn sở hữu khóa ký riêng"
 what_req_appids: "Liệt kê toàn bộ mã định danh ứng dụng hiện có và sẽ có trong tương lai"
-what_pullquote: "Nếu nhà phát triển không tuân thủ, mọi ứng dụng của họ sẽ bị âm thầm chặn trên mọi thiết bị Android trên thế giới."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Bạn phải được tự quyết định tin tưởng ứng dụng nào trên điện thoại của mình."
 
 # Who this hurts
 impact_heading: "Ai bị ảnh hưởng?"
@@ -105,7 +110,6 @@ act_dev_intro: "**ĐỪNG ĐĂNG KÝ.** Đừng tham gia chương trình bằng 
 act_dev_resist: "Kế hoạch của Google chỉ thành công nếu nhà phát triển chịu tuân theo. Đừng làm vậy."
 act_dev_talk: "Thuyết phục các nhà phát triển và tổ chức khác đừng đăng ký."
 act_dev_warn: "Thêm thư viện [FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) vào ứng dụng của bạn để cảnh báo người dùng."
-act_dev_banner: "Có website? [Thêm banner đếm ngược.](/banner)"
 act_google_heading: "Nhân viên Google"
 act_google_text: "Nếu bạn biết thông tin về cách chương trình này được triển khai về mặt kỹ thuật hoặc lý do nội bộ đứng sau nó, hãy liên hệ [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) từ một máy *không dùng cho công việc* và một tài khoản *không phải Gmail*. Chúng tôi cam kết bảo mật tuyệt đối."
 
@@ -193,7 +197,8 @@ spread_label_facebook: "Đăng lên Facebook"
 footer_get_involved: "Tham gia"
 footer_take_action: "Hành động & tài nguyên"
 footer_open_letter: "Thư ngỏ"
-footer_add_banner: "Thêm banner đếm ngược"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Thêm biểu ngữ vào trang web của bạn"
 footer_sign_petition: "Ký kiến nghị"
 footer_contact: "Liên hệ"
 footer_report_issues: "Báo lỗi trang này"
@@ -204,7 +209,50 @@ footer_help_translate: "Giúp chúng tôi dịch trang này"
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Câu hỏi thường gặp"
-faq_description: "Các câu hỏi thường gặp về chương trình xác minh nhà phát triển Android của Google và đợt phong tỏa ứng dụng sắp tới."
-faq_intro: "Giải đáp những câu hỏi thường gặp về chương trình xác minh nhà phát triển Android của Google và đợt phong tỏa ứng dụng. Chúng tôi sẽ tiếp tục cập nhật trang này khi tình hình có thêm diễn biến."
-faq_q_datechange: "Vì sao ngày phong tỏa lại thay đổi từ tháng 9 năm 2026 sang tháng 1 năm 2027?"
-faq_a_datechange: "Ban đầu, đợt phong tỏa được cho là sẽ bắt đầu vào tháng 9 năm 2026 tại bốn quốc gia đầu tiên. Sau đó, thông tin đã được cập nhật để giới hạn đợt triển khai ban đầu chỉ trong một danh sách cụ thể các chợ ứng dụng Android, không bao gồm F-Droid. Điều này có nghĩa là việc kích hoạt vào tháng 9 sẽ KHÔNG ảnh hưởng đến bản thân F-Droid hay bất kỳ ứng dụng nào được cài đặt qua F-Droid. Ngày mà đợt phong tỏa bắt đầu tác động đến người dùng F-Droid vẫn chưa được công bố. Chúng tôi sẽ tiếp tục cập nhật trang này với mọi thông tin mới về lộ trình mà chúng tôi nhận được. Để biết thêm chi tiết, xem [Câu hỏi thường gặp về xác minh nhà phát triển của Google](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Kiểm tra lần cuối"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Tài liệu tham khảo"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Xác minh nhà phát triển Android là gì?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Cuối năm 2025, Google công bố biện pháp chặn ứng dụng thông qua việc xác minh nhà phát triển Android (Android Developer Verification (ADV)). Mục đích là ngăn cài đặt ứng dụng trên thiết bị được chứng nhận Android nếu nhà phát triển chưa đăng ký bản thân và ứng dụng của mình trong hệ thống tập trung của Google."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Khi nào ADV sẽ ảnh hưởng đến tôi?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Tháng 9 năm 2026, Google bắt đầu bắt buộc áp dụng ADV cho ứng dụng cài đặt từ một số ít cửa hàng được chọn và chỉ tại Brazil, Indonesia, Singapore và Thái Lan. Google đe dọa sẽ mở rộng việc chặn ra toàn cầu với mọi ứng dụng từ mọi nguồn trong năm 2027, nhưng chưa công bố ngày cụ thể."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Thiết bị được chứng nhận Android là gì?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Điện thoại hay thiết bị khác chỉ được mang tên “Android™” nếu đáp ứng chương trình chứng nhận Android của Google. Đây là điều kiện để có Cửa hàng Google Play và các dịch vụ khác như Google Mobile Services. Nếu điện thoại có Cửa hàng Google Play thì nhiều khả năng máy đã được chứng nhận Android. Các hệ điều hành khác phát triển từ AOSP như LineageOS, GrapheneOS và /e/OS sẽ không bị ảnh hưởng."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ADV ảnh hưởng đến những cửa hàng ứng dụng nào?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Hiện Google bắt buộc áp dụng ADV với Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store và V-Appstore. Google đe dọa sẽ chặn cả ứng dụng từ các cửa hàng khác, kể cả những cửa hàng độc lập như F-Droid, vào một ngày chưa xác định trong năm 2027."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "ADV có ảnh hưởng đến ứng dụng được cài trực tiếp (“sideloading”) không?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Hiện ADV không chặn ứng dụng cài trực tiếp từ web hoặc các nguồn khác (thường gọi là “sideloading”). Tuy nhiên, Google cho biết sẽ bắt đầu chặn ứng dụng từ mọi nguồn trong năm 2027, có lẽ bao gồm cả ứng dụng bạn cài trực tiếp trên thiết bị."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Điều gì sẽ xảy ra với ứng dụng yêu thích của tôi nếu nhà phát triển không đăng ký với Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Nếu nhà phát triển không muốn hoặc không thể đăng ký với Google, các dịch vụ xác minh của hệ thống Android sẽ chặn mọi ứng dụng của họ. Các dịch vụ này đã được bí mật cài trên mọi thiết bị được chứng nhận Android. Bạn sẽ không thể cài ứng dụng trên thiết bị. Nếu đã cài, bạn sẽ không thể cài các bản cập nhật, kể cả các bản cập nhật bảo mật tối quan trọng."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Tôi có thể tắt ADV trên thiết bị của mình không?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Hiện chưa có cách nào được biết đến để tắt hoặc gỡ dịch vụ xác minh Android sau khi dịch vụ này được kích hoạt."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Tôi có thể vượt qua ADV để cài ứng dụng của nhà phát triển chưa đăng ký không?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Có một quy trình phức tạp mà Google gọi là “Advanced Flow” có thể cho phép bạn cài ứng dụng của nhà phát triển chưa đăng ký trong thời gian giới hạn. Ngoài những trở ngại khác, bạn phải tự khai mình là nhà phát triển và bắt buộc chờ 24 giờ."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Tôi là nhà phát triển. Tôi có nên đăng ký với Google không?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Chúng tôi khuyên bạn không nên đăng ký vì việc này ràng buộc bạn với các điều khoản và điều kiện của chương trình nhà phát triển Google mà không thể rút lại. Google có thể tùy ý thay đổi các điều khoản đó theo thời gian và thực tế vẫn làm vậy, cũng như với biểu phí, phương thức xác minh danh tính cá nhân và yêu cầu đăng ký ứng dụng."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Vì sao Google lại ép buộc xác minh nhà phát triển vào lúc này?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Google cho biết kẻ lừa đảo gây sức ép buộc mọi người cài ứng dụng đánh cắp tiền hoặc thông tin cá nhân. Khi một ứng dụng bị gỡ, chính những người đó có thể nhanh chóng phát hành ứng dụng khác với tên mới. Google cho rằng việc gắn ứng dụng với danh tính đã xác minh sẽ giúp họ nhận diện và chặn những kẻ tái phạm.
+
+  Keep Android Open phản đối việc trao cho một công ty duy nhất quyền kiểm soát lớn đến thế đối với cách mọi người chia sẻ phần mềm của mình. Xác minh danh tính nhà phát triển không cho bạn biết ứng dụng sẽ làm gì với dữ liệu của bạn.

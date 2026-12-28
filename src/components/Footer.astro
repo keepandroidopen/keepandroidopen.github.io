@@ -13,25 +13,20 @@ interface Props {
   site_copyright?: string;
 }
 
-const {
-  lang = "en",
-  contact_header = "Contact",
-  contact_email = "Email",
-  site_problems_header = "Problems",
-  site_report_issues = "Report Site Issues",
-  site_disclaimer = "**Disclaimer:** This website is a community-driven noncommercial undertaking. It is operated solely for informational and educational purposes.",
-  site_privacy = "**Privacy:** This site uses no cookies and performs no user tracking or logging.",
-  site_copyright = "**Copyright:** None. This work is marked",
-} = Astro.props;
-
-// Localized FAQ link (falls back to English label/path)
+const lang = Astro.props.lang ?? 'en';
 const t = getLandingStrings(lang);
-const faqLabel = t.footer_faq || "FAQ";
+const {
+  contact_header = t.contact_header,
+  contact_email = t.contact_email,
+  site_problems_header = t.site_problems_header,
+  site_report_issues = t.site_report_issues,
+} = Astro.props;
+const faqLabel = t.footer_faq;
 const faqHref = lang === "en" ? "/faq/" : `/${lang}/faq/`;
 ---
 <footer>
   <div style="display: flex; flex-wrap: wrap; justify-content: space-between; padding-top: 2em; margin-left: auto; margin-right: auto;">
-    <div style="flex: 1; min-width: 22em; margin: 20px;">
+    <div style="flex: 1; min-width: min(22em, 100% - 40px); overflow-wrap: anywhere; margin: 20px;">
       <h4 style="margin-top: 0; margin-bottom: 10px; font-size: 16px;">
         {contact_header}
       </h4>
@@ -43,14 +38,14 @@ const faqHref = lang === "en" ? "/faq/" : `/${lang}/faq/`;
         <li style="list-style: none; margin-bottom: 5px;">LinkedIn: <a target="_blank" href="https://linkedin.com/company/keepandroidopen" style="text-decoration: none;">keepandroidopen</a></li>
         <li style="list-style: none; margin-bottom: 5px;">{site_problems_header}: <a target="_blank" href="https://github.com/keepandroidopen/keepandroidopen.github.io/issues" style="text-decoration: none;">{site_report_issues}</a></li>
         <li style="list-style: none; margin-bottom: 5px;"><a href={faqHref} style="text-decoration: none;"><Fragment set:html={faqLabel} /></a></li>
-        <li style="list-style: none; margin-bottom: 5px;"><a href="/banner" style="text-decoration: none;">Add countdown banner to your site</a></li>
+        <li style="list-style: none; margin-bottom: 5px;"><a href="/banner" style="text-decoration: none;">{t.footer_add_banner}</a></li>
       </ul>
     </div>
-    <div style="flex: 3; min-width: 280px; margin: 20px;">
-      <p><Fragment set:html={markdownify(site_disclaimer)} /></p>
-      <p><Fragment set:html={markdownify(site_privacy)} /></p>
+    <div style="flex: 3; min-width: min(280px, 100% - 40px); overflow-wrap: anywhere; margin: 20px;">
+      <p><Fragment set:html={Astro.props.site_disclaimer ? markdownify(Astro.props.site_disclaimer) : t.site_disclaimer} /></p>
+      <p><Fragment set:html={Astro.props.site_privacy ? markdownify(Astro.props.site_privacy) : t.site_privacy} /></p>
       <p>
-        <Fragment set:html={markdownify(site_copyright)} /> <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a><img src="/img/cc.svg" alt="CC0 logo" style="max-width: 1em; max-height: 1em; margin-left: .2em;"><img src="/img/zero.svg" alt="CC0 zero logo" style="max-width: 1em; max-height: 1em; margin-left: .2em;">
+        <Fragment set:html={Astro.props.site_copyright ? markdownify(Astro.props.site_copyright) : t.site_copyright} /> <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a><img src="/img/cc.svg" alt="CC0 logo" style="max-width: 1em; max-height: 1em; margin-left: .2em;"><img src="/img/zero.svg" alt="CC0 zero logo" style="max-width: 1em; max-height: 1em; margin-left: .2em;">
       </p>
     </div>
     <div style="flex: 1; min-width: 200px; margin: 20px; text-align: center; justify-content: center; align-items: center;">

@@ -1,14 +1,14 @@
 ---
-title: "Add the Countdown Banner to Your Site"
-description: "Embed the Keep Android Open countdown banner on your own website with a single script tag."
+title: "Add the campaign banner to your site"
+description: "Show visitors how Google’s plans for Android affect the apps they can install."
 lang: en
 ---
 
-Add the Keep Android Open countdown banner to your website with a single `<script>` tag. The banner is self-contained with no external dependencies — all styling and 20 localizations are built in. It auto-detects the visitor's browser language and displays a live countdown to the 2027 lockdown date.
+The Keep Android Open banner shows [when Google plans to expand developer verification](/faq/#datechange) and links to the campaign. It uses the language of your page. If you haven’t set a language, it uses the visitor’s browser language.
 
-## Basic usage
+## Add the banner
 
-Inserts a full-width banner at the top of the page:
+Add this script after the opening `body` tag to display the banner across the top of your page. When we update the message, visitors see the change the next time their browser loads the updated script.
 
 ```html
 <script src="https://keepandroidopen.org/banner.js"></script>
@@ -17,20 +17,20 @@ Inserts a full-width banner at the top of the page:
 
 ## Query parameters
 
-Customize the banner by appending query parameters to the script URL:
+To customize the banner, add query parameters to the script URL.
 
 | Parameter | Values | Default | Description |
 |-----------|--------|---------|-------------|
-| `lang` | `en`, `fr`, `de`, `es`, … | Browser language | Override the display language |
-| `id` | Any element id | _(prepend to body)_ | Insert the banner inside the element with this id |
-| `size` | `normal`, `mini`, `minimal` | `normal` | Banner size variant |
-| `link` | Any URL, or `none` | `https://keepandroidopen.org` | Make the banner text a clickable link; set to `none` to disable |
-| `hidebutton` | `on`, `off` | `on` | Show or hide the X close button (dismissed state is remembered per-site via localStorage) |
-| `animation` | `on`, `off` | `on` | Enable or disable the banner's pulsing animation |
+| `lang` | `en`, `fr`, `de`, `es`, … | Page or browser language | Set the banner language. |
+| `id` | An element ID | Start of `<body>` | Place the banner inside the element with this ID. |
+| `size` | `normal`, `mini`, `minimal` | `normal` | Use `mini` or `minimal` for a compact banner. |
+| `link` | Any URL, or `none` | `https://keepandroidopen.org` | Choose where the link goes. Use `none` to remove the link. |
+| `hidebutton` | `on`, `off` | `on` | Show or hide the close button. When visitors close the banner, their browser hides it on your site for 30 days. |
+| `animation` | `on`, `off` | `on` | Turn the pulsing border on or off. |
 
 ## Examples
 
-French, mini size, inserted into a specific element:
+### Show a small banner in French
 
 ```html
 <div id="my-banner"></div>
@@ -42,7 +42,7 @@ French, mini size, inserted into a specific element:
 
 ---
 
-Link to a custom page, no close button:
+### Link to your own page and hide the close button
 
 ```html
 <script src="https://keepandroidopen.org/banner.js?link=https://example.com/android&hidebutton=off"></script>
@@ -53,7 +53,7 @@ Link to a custom page, no close button:
 
 ---
 
-Minimal size without animations.
+### Use the minimal banner without animation
 
 ```html
 <script src="https://keepandroidopen.org/banner.js?size=minimal&animation=off"></script>
@@ -63,4 +63,4 @@ Minimal size without animations.
 
 ## Source
 
-The source for the banner can be found at [https://github.com/keepandroidopen/keepandroidopen.github.io/blob/main/public/banner.js](https://github.com/keepandroidopen/keepandroidopen.github.io/blob/main/public/banner.js). Suggestions for improvement are welcome!
+View the [banner source code on GitHub](https://github.com/keepandroidopen/keepandroidopen.github.io/blob/main/public/banner.js).

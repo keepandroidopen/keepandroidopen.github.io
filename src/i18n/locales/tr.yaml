@@ -32,26 +32,25 @@
 
 # [en] title: "Keep Android Open"
 title: "Android Açık Kalsın"
-# [en] description: "Your phone is about to stop being yours. In 2027, Google will block every Android app whose developer hasn't registered with them."
-description: "Telefonun senin olmaktan çıkmak üzere. 2027'de Google, kendisine kayıt olmayan geliştiricilerin tüm Android uygulamalarını engelleyecek."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android’de kısıtlamalar başladı · Google 2027’de denetimleri dünya geneline yaymayı planlıyor"
 
 # Hero
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Telefonun senin olmaktan çıkmak üzere."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "kilitlenmeye kalan gün"
-# [en] hero_sub: "Starting in 2027[*](FAQ_URL), a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Android 2027’de kapalı bir platforma dönüşecek"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Afişi kapat"
 hero_sub: >-
   2027'den itibaren[*](FAQ_URL) Google, kullanıcıya sormadan göndereceği sessiz bir güncellemeyle, kendisine kayıt olmayan, sözleşmesini imzalamayan, ücretini ödemeyen ve resmî kimliğini teslim etmeyen geliştiricilerin **tüm Android uygulamalarını engelleyecek**.
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "İstisnasız: dünyadaki tüm cihazlar ve tüm uygulamalar."
 
 # What Google is doing
 # [en] what_heading: "What Google is doing"
 what_heading: "Google ne yapıyor?"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-  Google, Ağustos 2025'te [yeni planını duyurdu](https://developer.android.com/developer-verification): 2027'den itibaren **her Android uygulama geliştiricisi, yaptığı uygulama herhangi bir cihaza kurulmadan önce Google'a kayıt olmak zorunda**. Yalnızca Play Store uygulamaları değil, tüm uygulamalar. Buna arkadaşlar arasında paylaşılan uygulamalar, [F-Droid](https://f-droid.org) üzerinden dağıtılanlar ve hobi amaçlı kişisel projeler de dahil. Bağımsız geliştiriciler, kilise ve topluluk grupları, hobiciler... hepsi uygulama geliştirme ve dağıtım sürecinin dışına itilecek.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Android geliştirici doğrulaması (ADV), yüklemek istediğiniz uygulamayı doğrulanmış bir geliştiricinin kaydettirip kaydettirmediğini denetler."
 # [en] what_registration: "Registration requires:"
 what_registration: "Kayıt için gerekenler:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -64,8 +63,8 @@ what_req_id: "Resmî kimlik belgeni teslim etmek"
 what_req_signing: "Özel imzalama anahtarına sahip olduğunu kanıtlamak"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Mevcut ve gelecekteki tüm uygulama kimliklerini listelemek"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "Bir geliştirici bu şartlara uymazsa, uygulamaları dünya genelindeki tüm Android cihazlarda sessiz sedasız engellenecek."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Telefonunuzda hangi uygulamalara güveneceğinize siz karar vermelisiniz."
 
 # Who this hurts
 # [en] impact_heading: "Who this hurts"
@@ -196,8 +195,6 @@ act_dev_resist: "Google'ın planı ancak geliştiriciler buna uyarsa işe yarar.
 act_dev_talk: "Diğer geliştiricileri ve kuruluşları da kayıt olmamaya ikna et."
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: "Kullanıcılarını uyarmak için uygulamalarına [FreeDroidWarn kütüphanesini](https://github.com/woheller69/FreeDroidWarn) ekle."
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: "Bir web siten mi var? [Geri sayım banner'ını ekle.](/banner)"
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Google çalışanları"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -364,8 +361,8 @@ footer_get_involved: "Katıl"
 footer_take_action: "Harekete geç & kaynaklar"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Açık mektup"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Geri sayım banner'ı ekle"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Afişi sitenize ekleyin"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Kampanyayı imzala"
 # [en] footer_contact: "Contact"
@@ -410,20 +407,15 @@ open_letter_cta: "Android Geliştirici Doğrulama programına karşı açık mek
 
 # Hero
 # hero_lede: "Your phone is about to stop being yours."
-# hero_countdown_label: "days until lockdown"
-# hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
-# hero_kicker: "Every app and every device, worldwide, with no opt-out."
 
 # What Google is doing
 # what_heading: "What Google is doing"
-# what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
 # what_registration: "Registration requires:"
 # what_req_fee: "Paying a fee to Google"
 # what_req_terms: "Agreeing to Google's Terms and Conditions"
 # what_req_id: "Surrendering your government-issued identification"
 # what_req_signing: "Providing evidence of your private signing key"
 # what_req_appids: "Listing all current and all future application identifiers"
-# what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
 
 # Who this hurts
 # impact_heading: "Who this hurts"
@@ -487,7 +479,6 @@ open_letter_cta: "Android Geliştirici Doğrulama programına karşı açık mek
 # act_dev_resist: "Google's plan only works if developers comply. Don't."
 # act_dev_talk: "Talk other developers and organizations out of signing up."
 # act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
-# act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
 # act_google_heading: "Google employees"
 # act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
 
@@ -578,7 +569,6 @@ open_letter_cta: "Android Geliştirici Doğrulama programına karşı açık mek
 # footer_get_involved: "Get involved"
 # footer_take_action: "Take action & resources"
 # footer_open_letter: "Open letter"
-# footer_add_banner: "Add countdown banner"
 # footer_sign_petition: "Sign the petition"
 # footer_contact: "Contact"
 # footer_report_issues: "Report site issues"
@@ -591,7 +581,50 @@ open_letter_cta: "Android Geliştirici Doğrulama programına karşı açık mek
 # FAQ page
 footer_faq: "SSS"
 faq_title: "Sıkça Sorulan Sorular"
-faq_description: "Google'ın Android geliştirici doğrulama programı ve yaklaşan uygulama kilitlemesi hakkında sıkça sorulan sorular."
-faq_intro: "Google'ın Android geliştirici doğrulama programı ve uygulama kilitlemesi hakkında sık sorulan soruların yanıtları. Durum geliştikçe bu sayfayı genişletmeye devam edeceğiz."
-faq_q_datechange: "Kilitleme tarihi neden Eylül 2026'dan Ocak 2027'ye değişti?"
-faq_a_datechange: "Kilitlemenin başlangıçta dört ülkede Eylül 2026'da başlayacağı açıklanmıştı. O tarihten bu yana ilk aşama, F-Droid'in yer almadığı belirli bir Android uygulama mağazaları listesiyle sınırlandırıldı. Bu, eylüldeki etkinleştirmenin F-Droid'in kendisini veya F-Droid üzerinden yüklenen hiçbir uygulamayı ETKİLEMEYECEĞİ anlamına geliyor. Kilitlemenin F-Droid kullanıcılarını etkilemeye başlayacağı tarih henüz açıklanmadı. Yeni bir takvim bilgisi aldıkça bu sayfayı güncel tutacağız. Daha fazla ayrıntı için [Google'ın geliştirici doğrulama SSS'sine](https://developer.android.com/developer-verification/guides/faq#general) bak."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Son kontrol"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Kaynaklar"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Android geliştirici doğrulaması nedir?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Google, Android geliştirici doğrulaması (Android Developer Verification (ADV)) kapsamındaki engellemeyi 2025 sonlarında duyurdu. Amaç, kendilerini ve uygulamalarını Google’ın merkezi kayıt sistemine kaydettirmeyen geliştiricilerin uygulamalarının Android sertifikalı cihazlara yüklenmesini engellemek."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "ADV beni ne zaman etkileyecek?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Google, Eylül 2026’da yalnızca Brezilya, Endonezya, Singapur ve Tayland’da, seçili birkaç mağazadan yüklenen uygulamalarda ADV’yi zorunlu tutmaya başladı. Google, 2027’de engellemeyi dünya genelinde her kaynaktan gelen tüm uygulamalara yaymakla tehdit ediyor ancak henüz kesin bir tarih vermedi."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Android sertifikalı cihaz nedir?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Bir telefon veya başka bir cihaz yalnızca Google’ın Android sertifika programına uyuyorsa “Android™” adını kullanabilir. Bu, Google Play Store ve Google Mobile Services gibi diğer hizmetleri sunabilmenin ön koşuludur. Telefonunuzda Google Play Store varsa büyük olasılıkla Android sertifikalıdır. LineageOS, GrapheneOS ve /e/OS gibi AOSP tabanlı diğer işletim sistemleri engellemeden etkilenmeyecek."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ADV hangi uygulama mağazalarını etkiliyor?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Şu anda Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store ve V-Appstore’da ADV zorunlu. Google, 2027’de henüz belirtilmeyen bir tarihte F-Droid gibi bağımsız mağazalar da dahil olmak üzere diğer mağazalardan gelen uygulamaları da engellemekle tehdit ediyor."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "ADV doğrudan yüklenen uygulamaları da etkiliyor mu (“sideloading”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "ADV şu anda web’den veya başka kaynaklardan doğrudan yüklenen uygulamaları engellemiyor. Bu işleme yaygın olarak “sideloading” deniyor. Ancak Google 2027’de tüm kaynaklardan gelen uygulamaları engellemeye başlayacağını açıkladı. Buna muhtemelen cihazınıza doğrudan yüklediğiniz uygulamalar da dahil."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Geliştiricisi Google’a kaydolmazsa en sevdiğim uygulamaya ne olacak?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Bir geliştirici Google’a kaydolmak istemezse veya kaydolamazsa Android’in doğrulama sistem hizmetleri o geliştiricinin tüm uygulamalarını engelleyecek. Bu hizmetler tüm Android sertifikalı cihazlara gizlice yüklendi bile. Uygulamayı cihazınıza yükleyemeyeceksiniz. Zaten yüklüyse kritik güvenlik güncellemeleri dahil hiçbir güncellemeyi yükleyemeyeceksiniz."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Cihazımda ADV’yi devre dışı bırakabilir miyim?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Android doğrulama hizmeti etkinleştirildikten sonra hizmeti devre dışı bırakmanın veya kaldırmanın bilinen bir yolu yok."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "ADV’yi aşıp kayıtlı olmayan geliştiricilerin uygulamalarını yükleyebilir miyim?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Google’ın “Advanced Flow” adını verdiği karmaşık bir işlem, kayıtlı olmayan geliştiricilerin uygulamalarını sınırlı bir süre için yüklemenize izin verebilir. Diğer zorlukların yanı sıra geliştirici olduğunuzu beyan etmeniz ve zorunlu olarak 24 saat beklemeniz gerekiyor."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Geliştiriciyim. Google’a kaydolmalı mıyım?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Kaydolmanızı önermiyoruz. Kayıt sizi Google’ın geliştirici programının hüküm ve koşullarına geri dönülmez biçimde bağlıyor. Google bunları da ücret tarifesini, kimlik doğrulama yöntemlerini ve uygulama kayıt şartlarını da zaman içinde keyfî olarak değiştirebilir ve değiştiriyor."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Google geliştirici doğrulamasını neden şimdi zorunlu kılıyor?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Google, dolandırıcıların insanlara para veya kişisel bilgi çalan uygulamalar yüklemeleri için baskı yaptığını, bir uygulama kaldırıldığında aynı kişilerin hızla başka bir adla yeni bir uygulama yayımlayabildiğini söylüyor. Google, uygulamaları doğrulanmış kimliklerle ilişkilendirmenin aynı suçu tekrarlayanları tanıyıp engellemesine yardımcı olacağını iddia ediyor.
+
+  Keep Android Open, insanların yazılımlarını nasıl paylaştığı konusunda tek bir şirkete bu kadar denetim yetkisi verilmesine karşı. Geliştiricinin kimliğini doğrulamak, bir uygulamanın verilerinizle ne yapacağını size söylemez.
