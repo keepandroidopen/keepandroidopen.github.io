@@ -33,20 +33,16 @@
 
 # [en] title: "Keep Android Open"
 title: "Keep Android Open"
-# Machine translation (LLM). Needs native-speaker review.
-description: "Android のインストール制限が始まりました · Google は2027年に世界展開を予定しています"
+description: "2027年、GoogleはAndroid開発者認証の対象範囲を世界規模に拡大しようとしています。この制度がアプリのインストールやアップデートにどんな影響を及ぼすのかかご説明します。"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "そのスマートフォンは<br>「あなたのもの」<br>ではなくなります。"
-# Machine translation (LLM). Needs native-speaker review.
-rollout_status: "2027年、Android は閉鎖的なプラットフォームになります"
-# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "2027年、Androidは自由のないOSになります"
 banner_close: "バナーを閉じる"
 hero_sub: "2027年[*](FAQ_URL)より、Googleによるサイレントアップデートが強制的に実施されます。これにより「Googleへの開発者登録、契約の締結、手数料の支払い、および政府発行の身分証明書の提出」をしていない開発者の**すべての Android アプリがブロック** されます。"
 hero_kicker: "全てのアプリ、全てのデバイスが、世界中で、しかもオプトアウトなしで。"
 # [en] what_heading: "What Google is doing"
 what_heading: "Googleがやっていること"
-# Machine translation (LLM). Needs native-speaker review.
-what_intro: "Android デベロッパー確認（ADV）では、インストールするアプリを、本人確認を済ませた開発者が登録しているかどうかを調べます。"
+what_intro: "アプリをインストールしたりアップデートしたりする時、あなたのスマートフォンは、そのアプリの開発者がGoogleに登録済みかどうかを確認できます。"
 # [en] what_registration: "Registration requires:"
 what_registration: "開発者登録に必要なもの:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -60,7 +56,7 @@ what_req_signing: "署名用秘密鍵の所有証明の提出"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "現在および将来のすべてのアプリケーション識別子のリスト"
 # Machine translation (LLM). Needs native-speaker review.
-what_pullquote: "自分のスマートフォンでどのアプリを信頼するかは、自分で決めるべきです。"
+what_pullquote: "自分のスマホで、自分がどのアプリを信頼するかは、自分で決められるべきです。"
 # [en] impact_heading: "Who this hurts"
 impact_heading: "これに影響される人"
 # [en] impact_you_heading: "You"
@@ -158,7 +154,7 @@ act_survey: "**この件についてのあなたの意見を、** Googleに[開�
 # [en] act_dev_heading: "Developers"
 act_dev_heading: "開発者"
 # [en] act_dev_intro: "<strong style=\"text-transform: uppercase;\">Do not sign up.</strong> Don't join the program by signing up for the Android Developer Console and agreeing to their irrevocable Terms and Conditions. Don't verify your identity. *Don't play ball.*"
-act_dev_intro: "<strong style=\"text-transform: uppercase;\">サインアップしないでください。</strong> 撤回不可能な利用規約に同意し、このプログラムに参加してはなりません。絶対に本人確認も行わないでください。**土俵に立たないでください。**"
+act_dev_intro: "<strong style=\"text-transform: uppercase;\">サインアップしないでください。</strong> Android Developer Consoleに登録し、撤回できない利用規約への同意をし、この計画に参加してはなりません。絶対に本人確認も行わないでください。**土俵に立たないでください。**"
 # [en] act_dev_resist: "Google's plan only works if developers comply. Don't."
 act_dev_resist: "Googleの計画は開発者たちが従わない限り成功しません。 言いなりにならないでください。"
 # [en] act_dev_talk: "Talk other developers and organizations out of signing up."
@@ -208,7 +204,7 @@ closing_line2: "端末で何を動かすかを決めるのもあなたです。"
 # [en] closing_detail: "That shouldn't require a 9-step process, a 24-hour wait, and Google's ongoing permission."
 closing_detail: "そのために、9つもの手順や、24時間の待機、そして Googleの継続的な許可など必要ないはずです。"
 # [en] closing_cta: "Share this page. Don't sign up. Don't let them close Android."
-closing_cta: "このページを共有してください。サインアップしないでください。Googleに、Androidを閉じさせないでください。"
+closing_cta: "このページを共有してください。登録しないでください。GoogleにAndroidの自由を奪わせないでください。"
 # [en] closing_share_heading: "Spread the word"
 closing_share_heading: "この言葉を拡散する"
 # [en] spread_label_x: "Post on X"
@@ -227,7 +223,6 @@ footer_get_involved: "参加する"
 footer_take_action: "行動を取る方法とリソース"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "公開書簡"
-# Machine translation (LLM). Needs native-speaker review.
 footer_add_banner: "サイトにバナーを追加する"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "請願書に署名する"
@@ -356,50 +351,28 @@ social_callout_facebook_10: "初めてアプリを作る学生からプライバ
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "よくあるご質問"
-# Machine translation (LLM). Needs native-speaker review.
 faq_reviewed: "最終確認日"
-# Machine translation (LLM). Needs native-speaker review.
 faq_references: "参考資料"
-# Machine translation (LLM). Needs native-speaker review.
-faq_q_verification: "Android デベロッパー確認とは何ですか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_verification: "Google は 2025 年末に、Android デベロッパー確認（Android Developer Verification (ADV)）による締め付けを発表しました。開発者が自身とアプリを Google の一元的な登録システムに登録していない場合に、Android 認定端末へのそのアプリのインストールを阻止するのが目的です。"
-# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Android デベロッパー認証とは何ですか？"
+faq_a_verification: "Google は 2025 年の後半に、Android デベロッパー認証（Android Developer Verification (ADV)）を用いた制限制度を発表しました。これはGoogleが管理する名簿リストのようなものに、開発者が個人情報と開発しているアプリの情報のリストを提出しないと、そのアプリをAndroid認定端末にインストールしようとした時に警告を表示したり、あるいはインストール自体をブロックできるようにする、という制度です。"
 faq_q_datechange: "ADV はいつから私に影響しますか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_datechange: "Google は 2026 年 9 月に ADV の適用を開始しました。対象はブラジル、インドネシア、シンガポール、タイの 4 か国で、指定された少数のストアからインストールするアプリに限られていました。Google は 2027 年にこの制限を全世界のあらゆる入手元の全アプリに広げると警告していますが、具体的な日付はまだ示していません。"
-# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "当初ロックダウンは、特定の4か国において全アプリを対象に2026年9月に開始されるとされていました。その後、初期の展開では、制限の対象が特定のAndroidアプリストアに登録されているアプリのみに限定され、F-Droidは制限の対象として指名されませんでした。つまり、9月の運用開始は、F-Droid自体やF-Droidを通じてインストールされたアプリ、アプリストアに登録されてない野良のアプリのインストールには影響しません。<br>ロックダウンがF-Droidのユーザーに影響を及ぼし始める日付は、未だ公表されていません。新たなスケジュールの詳細が判明し次第、ページを更新します。詳細については、[Googleの開発者認証に関するFAQ](https://developer.android.com/developer-verification/guides/faq#general)を参照してください。"
 faq_q_certification: "Android 認定端末とは何ですか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_certification: "スマートフォンなどの端末が「Android™」を名乗れるのは、Google の Android 認定プログラムの要件を満たす場合に限られます。これは Google Play ストアや Google モバイル サービスなどを搭載するための前提条件です。Google Play ストアが入っていれば、Android 認定端末である可能性が高いでしょう。LineageOS、GrapheneOS、/e/OS など、AOSP から派生した他の OS は制限の影響を受けません。"
-# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "スマホなどの端末が「Android™搭載」と表示できるのは、Google が定めたAndroid 認定プログラムの要件を満たす場合に限られます。これは Google PlayストアやGoogle製のアプリなどを動かすための前提条件であり、認定を得られない場合これらを入れた状態で販売はできません。Playストアが入っていれば、ほぼほぼAndroid 認定端末です。LineageOS、GrapheneOS、/e/OS など、AOSP から派生した他の OS は認定されていないので制限の影響を受けません。(訳注:日本語では「Google Play プロテクト認定済みデバイス」が公式名称です)"
 faq_q_stores: "ADV の対象になるアプリストアはどれですか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_stores: "現在 ADV が適用されているのは Galaxy Store、HONOR App Market、OPPO App Market、GetApps、Palm Store、V-Appstore です。Google は 2027 年中に、F-Droid などの独立系ストアを含む他のストアのアプリもブロックすると警告していますが、日付は未定です。"
-# Machine translation (LLM). Needs native-speaker review.
-faq_q_sideloading: "直接インストールしたアプリ（「サイドローディング」）も ADV の対象ですか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_sideloading: "現在、ウェブなどからアプリを直接インストールする、いわゆる「サイドローディング」を ADV がブロックすることはありません。しかし Google は 2027 年にあらゆる入手元のアプリをブロックし始めると表明しています。端末に直接インストールするアプリも含まれると考えられます。"
-# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "現在 ADV が適用されているのは Galaxy Store、HONOR App Market、OPPO App Market、GetApps、Palm Store、V-Appstore です。Google は 2027 年中に、F-Droid などの独立系ストアを含む他のストアのアプリでもブロックすると警告していますが、日付は未定です。"
+faq_q_sideloading: "野良APKのインストール（「サイドローディング」）も ADV の対象ですか？"
+faq_a_sideloading: "現在、ウェブなどからapkをダウンロードしインストールする、「サイドローディング」を ADV がブロックすることはありません。しかし Google は 2027 年中にあらゆる入手元のアプリをブロックすると発表しています。これはおそらく野良APKのインストールも対象になります。"
 faq_q_updates: "開発者が Google に登録しなかったら、お気に入りのアプリはどうなりますか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_updates: "開発者が Google への登録を望まない場合や登録できない場合、その開発者のすべてのアプリが Android の確認用システムサービスによってブロックされます。このサービスはすでにすべての Android 認定端末にひそかにインストールされています。アプリを端末にインストールできなくなり、すでにインストール済みでも、重大な脆弱性を修正するセキュリティ更新を含め、アップデートを適用できなくなります。"
-# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "開発者が Google への登録を望まない場合や登録できない場合、その開発者のすべてのアプリが Android のシステムサービスによってブロックされてしまいます。この仕組みは既にすべての Android 認定端末にひそかにインストール済みです。アプリを端末にインストールできなくなり、すでにインストールしたアプリも、アップデートができなくなります。仮にアップデート内容が重大な脆弱性修正であっても。"
 faq_q_disable: "端末で ADV を無効にできますか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_disable: "一度有効になった Android の確認サービスを無効にしたり、アンインストールしたりする方法は知られていません。"
-# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "一度有効化されたAndroid 検証サービスを無効化したりアンインストールしたりする方法はまだ見つかっていません。"
 faq_q_bypass: "ADV を回避して未登録の開発者のアプリをインストールできますか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_bypass: "Google が「Advanced Flow」と呼ぶ複雑な手続きを踏めば、期間限定で未登録の開発者のアプリをインストールできる可能性があります。いくつものハードルがあり、自分が開発者だと申告し、必ず 24 時間待つ必要があります。"
-# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Google が「Advanced Flow」と呼称している複雑なステップを踏めば、一時的に未登録の開発者のアプリをインストールできます。いくつものハードルがあり、まず自分が開発者ですと宣言し、その上で24 時間待機しなければなりません。"
 faq_q_developers: "私は開発者です。Google に登録すべきですか？"
-# Machine translation (LLM). Needs native-speaker review.
-faq_a_developers: "登録はお勧めしません。一度登録すると、Google の開発者プログラムの利用規約に取り消しのきかない形で拘束されます。Google はこの規約をいつでも一方的に変更でき、実際に変更しています。料金体系、本人確認の方法、アプリの登録要件についても同様です。"
-# Machine translation (LLM). Needs native-speaker review.
-faq_q_why: "なぜ Google は今、開発者の確認を義務付けるのですか？"
-# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "登録しないでください。一度登録すると、Googleの利用規約に一生拘束されます。利用規約への同意は撤回できません。Google はこの規約をいつでも一方的に変更でき、そして実際に変更しています。料金体系、本人確認の方法、アプリの登録要件についても同様に変更される可能性があります。"
+faq_q_why: "なぜ Google は今、開発者認証を義務付けるのですか？"
 faq_a_why: |-
-  Google によると、詐欺師は人々に圧力をかけ、金銭や個人情報を盗むアプリをインストールさせます。アプリが削除されても、同じ人物がすぐに別の名前で他のアプリを公開できます。Google は、アプリと確認済みの身元を結び付けることで、違反を繰り返す人物を特定し、ブロックしやすくなると主張しています。
+  Google は「詐欺師は人々に金銭や個人情報を盗むアプリを無理やりインストールさせており、現在はアプリを削除しても、同じ人物がすぐに別の名前で登録しアプリを公開できてしまうため、アプリと開発者の身元を結び付けることで、違反を繰り返す開発者のアプリを特定し、ブロックしやすくなる」と主張しています。
 
-  Keep Android Open は、人々が自分のソフトウェアをどう共有するかについて、一企業にこれほどの支配力を与えることに反対します。開発者の身元を確認しても、アプリがあなたのデータをどう扱うかはわかりません。
+  Keep Android Openは、人々がアプリを配布/共有する方法について、特定の1社が制限をかけ、支配力を持ってしまうことに反対しています。仮に開発者の身元をGoogleが知っていたとして、そのアプリが安全である保証はどこにもなく、それを強制するメリットはあまりないからです。
