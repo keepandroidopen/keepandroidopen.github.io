@@ -34,7 +34,7 @@
 # [en] title: "Keep Android Open"
 title: "Keep Android Open"
 # [en] description: "Google plans to expand Android developer verification worldwide in 2027. Find out how the checks affect the apps you install and update."
-description: "2027年、GoogleはAndroid開発者認証の対象範囲を世界規模に拡大しようとしています。この制度がアプリのインストールやアップデートにどんな影響を及ぼすのかかご説明します。"
+description: "2027年、GoogleはAndroid開発者認証の対象範囲を世界規模に拡大しようとしています。この制度がアプリのインストールやアップデートにどんな影響を及ぼすのかご説明します。"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "そのスマートフォンは<br>「あなたのもの」<br>ではなくなります。"
 # [en] rollout_status: "Android will become a locked-down platform in 2027"
