@@ -47,7 +47,7 @@
     "hu": {"status": "Az Android 2027-ben z\u00e1rt platformm\u00e1 v\u00e1lik", "close": "Szalag bez\u00e1r\u00e1sa"},
     "id": {"status": "Android akan menjadi platform tertutup pada 2027", "close": "Tutup spanduk"},
     "it": {"status": "Android diventer\u00e0 una piattaforma chiusa nel 2027", "close": "Chiudi il banner"},
-    "ja": {"status": "2027\u5e74\u3001Android \u306f\u9589\u9396\u7684\u306a\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0\u306b\u306a\u308a\u307e\u3059", "close": "\u30d0\u30ca\u30fc\u3092\u9589\u3058\u308b"},
+    "ja": {"status": "2027\u5e74\u3001Android\u306f\u81ea\u7531\u306e\u306a\u3044OS\u306b\u306a\u308a\u307e\u3059", "close": "\u30d0\u30ca\u30fc\u3092\u9589\u3058\u308b"},
     "kk": {"status": "2027 \u0436\u044b\u043b\u044b Android \u0436\u0430\u0431\u044b\u049b \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0430\u0493\u0430 \u0430\u0439\u043d\u0430\u043b\u0430\u0434\u044b", "close": "\u0411\u0430\u043d\u043d\u0435\u0440\u0434\u0456 \u0436\u0430\u0431\u0443"},
     "ko": {"status": "2027\ub144\uc5d0 Android\uac00 \ud3d0\uc1c4\ud615 \ud50c\ub7ab\ud3fc\uc73c\ub85c \ubc14\ub01d\ub2c8\ub2e4", "close": "\ubc30\ub108 \ub2eb\uae30"},
     "nl": {"status": "Android wordt in 2027 een gesloten platform", "close": "Banner sluiten"},
