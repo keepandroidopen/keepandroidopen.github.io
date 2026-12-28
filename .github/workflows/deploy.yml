@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   pull_request:
   schedule:
-    # Rebuild twice daily to refresh randomized quote ordering and countdown
+    # Rebuild twice daily to refresh randomized quote ordering
     - cron: '0 6,18 * * *'
 
 permissions:
@@ -35,6 +35,9 @@ jobs:
 
       - name: Lint YAML files
         run: python lint_yaml.py
+
+      - name: Check banner translations
+        run: python generate_banner.py --check
 
       - name: Install, build, and upload site
         uses: withastro/action@v6

@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Jaga Android Tetap Terbuka"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Ponsel Anda akan segera berhenti menjadi milik Anda sepenuhnya. Pada 2027, Google akan memblokir seluruh aplikasi Android yang pengembangnya belum terdaftar pada sistem mereka"
+# Machine translation (LLM). Needs native-speaker review.
+description: "Pembatasan Android sudah dimulai · Google merencanakan penerapan global pada 2027"
 # [en] contact_header: "Contact"
 contact_header: "Kontak"
 # [en] contact_email: "Email"
@@ -55,18 +55,17 @@ site_copyright: "**Hak Cipta:** Tidak ada. Karya ini ditandai"
 open_letter_cta: "Baca surat terbuka kami yang menentang program verifikasi pengembang Android"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Ponsel Anda akan segera berhenti menjadi milik Anda sepenuhnya."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "hari menjelang penguncian total"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Android akan menjadi platform tertutup pada 2027"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Tutup spanduk"
 hero_sub: >-
   Mulai 2027[*](FAQ_URL), sebuah pembaruan senyap yang diterapkan oleh Google tanpa persetujuan pengguna akan memblokir setiap aplikasi Android yang pengembangnya belum terdaftar di Google, menandatangani kontrak, melakukan pembayaran, serta menyerahkan identitas resmi pemerintah.
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Berlaku bagi setiap aplikasi dan setiap perangkat di seluruh dunia, tanpa opsi untuk menolak."
 # [en] what_heading: "What Google is doing"
 what_heading: "Apa yang dilakukan Google"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-  Pada Agustus 2025, Google [mengumumkan](https://developer.android.com/developer-verification) persyaratan baru: mulai 2027, **setiap pengembang aplikasi Android harus mendaftar secara terpusat ke Google** sebelum perangkat lunak mereka dapat diinstal di perangkat apa pun. Bukan hanya aplikasi Play Store: semua aplikasi. Ini termasuk aplikasi yang dibagikan antar teman, didistribusikan melalui [F-Droid](https://f-droid.org), yang dibuat oleh para penggemar untuk penggunaan pribadi. Pengembang independen, kelompok keagamaan dan komunitas, serta para pehobi, semuanya akan terhalang untuk dapat mengembangkan dan mendistribusikan perangkat lunak mereka.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Verifikasi developer Android (ADV) memeriksa apakah aplikasi yang ingin Anda pasang telah didaftarkan oleh developer terverifikasi."
 # [en] what_registration: "Registration requires:"
 what_registration: "Pendaftaran memerlukan:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -79,8 +78,8 @@ what_req_id: "Menyerahkan identitas resmi Anda yang dikeluarkan pemerintah"
 what_req_signing: "Memberikan bukti kunci penandatanganan (signing key) pribadi Anda"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Mencantumkan semua identitas aplikasi saat ini dan masa depan"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "Jika pengembang tidak patuh, aplikasi mereka akan diblokir secara diam-diam di setiap perangkat Android di seluruh dunia."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Anda sendiri yang seharusnya menentukan aplikasi mana yang Anda percaya di ponsel Anda."
 # [en] impact_heading: "Who this hurts"
 impact_heading: "Siapa yang dirugikan"
 # [en] impact_you_heading: "You"
@@ -208,9 +207,6 @@ act_dev_talk: "Ajak pengembang dan organisasi lain untuk tidak mendaftar."
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
   Tambahkan [pustaka FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) ke aplikasi Anda untuk memperingatkan pengguna.
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: >-
-  Mengelola situs web? [Tambahkan spanduk hitung mundur.](/banner)
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Karyawan Google"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -364,8 +360,8 @@ footer_get_involved: "Turut Berpartisipasi"
 footer_take_action: "Langkah Tindakan & Sumber Daya"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Surat Terbuka"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Pasang Spanduk Hitung Mundur"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Tambahkan spanduk ke situs Anda"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Tanda Tangani Petisi"
 # [en] footer_contact: "Contact"
@@ -423,7 +419,50 @@ footer_help_translate: "Bantu Menerjemahkan"
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Pertanyaan yang Sering Diajukan"
-faq_description: "Pertanyaan yang sering diajukan tentang program verifikasi pengembang Android dari Google dan penguncian aplikasi yang akan datang."
-faq_intro: "Jawaban atas pertanyaan-pertanyaan umum tentang program verifikasi pengembang Android dari Google dan penguncian aplikasi. Kami akan terus memperluas halaman ini seiring perkembangan situasi."
-faq_q_datechange: "Mengapa tanggal penguncian berubah dari September 2026 menjadi Januari 2027?"
-faq_a_datechange: "Penguncian awalnya dinyatakan akan dimulai pada September 2026 di empat negara pertama. Sejak saat itu, kebijakan tersebut telah diperbarui untuk membatasi peluncuran awal hanya pada sejumlah toko aplikasi Android tertentu, yang tidak mencakup F-Droid. Ini berarti bahwa pengaktifan pada bulan September TIDAK akan memengaruhi F-Droid itu sendiri maupun aplikasi apa pun yang dipasang melalui F-Droid. Tanggal ketika penguncian mulai berdampak pada pengguna F-Droid belum diumumkan. Kami akan terus memperbarui halaman ini dengan setiap rincian jadwal baru yang kami terima. Untuk informasi lebih lanjut, lihat [FAQ verifikasi pengembang Google](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Terakhir ditinjau"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Referensi"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Apa itu verifikasi developer Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Pada akhir 2025, Google mengumumkan pemblokiran melalui verifikasi developer Android (Android Developer Verification (ADV)). Tujuannya untuk mencegah pemasangan aplikasi di perangkat bersertifikasi Android jika developernya belum mendaftarkan diri dan aplikasinya secara terpusat di Google."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Kapan ADV akan berdampak pada saya?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Pada September 2026, Google mulai memberlakukan ADV untuk aplikasi yang dipasang melalui beberapa toko pilihan dan hanya di Brasil, Indonesia, Singapura, dan Thailand. Google mengancam akan memperluas pemblokiran ke seluruh dunia untuk semua aplikasi dari segala sumber pada 2027, tetapi belum memberikan tanggal pasti."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Apa itu perangkat bersertifikasi Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Ponsel atau perangkat lain hanya boleh menyandang nama “Android™” jika memenuhi ketentuan program sertifikasi Android dari Google. Sertifikasi ini merupakan syarat untuk menyertakan Google Play Store dan layanan lain seperti Google Mobile Services. Jika ponsel Anda memiliki Google Play Store, kemungkinan besar ponsel itu bersertifikasi Android. Sistem operasi lain turunan AOSP, seperti LineageOS, GrapheneOS, dan /e/OS, tidak akan terkena pemblokiran."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Toko aplikasi mana saja yang terkena dampak ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Saat ini ADV berlaku di Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store, dan V-Appstore. Google mengancam akan memblokir juga aplikasi dari toko lain, termasuk toko independen seperti F-Droid, pada tanggal yang belum ditentukan pada 2027."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Apakah ADV berdampak pada aplikasi yang dipasang langsung (“sideloading”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Saat ini ADV tidak memblokir aplikasi yang dipasang langsung dari web atau sumber lain (biasa disebut “sideloading”). Namun, Google menyatakan akan mulai memblokir aplikasi dari semua sumber pada 2027, yang kemungkinan juga mencakup aplikasi yang Anda pasang langsung di perangkat."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Apa yang terjadi pada aplikasi favorit saya jika developernya tidak mendaftar ke Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Jika developer tidak mau atau tidak bisa mendaftar ke Google, layanan sistem verifikasi Android akan memblokir semua aplikasinya. Layanan ini sudah dipasang diam-diam di semua perangkat bersertifikasi Android. Anda tidak akan bisa memasang aplikasi tersebut di perangkat Anda. Jika sudah terpasang, Anda tidak akan bisa memasang pembaruannya, termasuk pembaruan keamanan yang sangat penting."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Bisakah saya menonaktifkan ADV di perangkat saya?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Sejauh ini belum diketahui cara menonaktifkan atau menghapus layanan verifikasi Android setelah diaktifkan."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Bisakah saya melewati ADV dan memasang aplikasi dari developer yang tidak terdaftar?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Proses rumit yang disebut Google sebagai “Advanced Flow” mungkin memungkinkan Anda memasang aplikasi dari developer yang tidak terdaftar untuk waktu terbatas. Di antara berbagai hambatan lainnya, Anda harus menyatakan diri sebagai developer dan wajib menunggu 24 jam."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Saya developer. Sebaiknya saya mendaftar ke Google atau tidak?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Kami menyarankan agar Anda tidak mendaftar karena pendaftaran mengikat Anda pada syarat dan ketentuan program developer Google tanpa bisa ditarik kembali. Google bisa mengubah ketentuan itu sesuka hati dari waktu ke waktu dan memang melakukannya, begitu pula dengan tarif, mekanisme identifikasi pribadi, dan persyaratan pendaftaran aplikasi."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Mengapa Google memaksakan verifikasi developer sekarang?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Menurut Google, penipu mendesak orang memasang aplikasi yang mencuri uang atau informasi pribadi. Begitu suatu aplikasi dihapus, orang yang sama dapat segera merilis aplikasi lain dengan nama berbeda. Google mengklaim bahwa mengaitkan aplikasi dengan identitas terverifikasi akan membantunya mengenali dan memblokir pelanggar berulang.
+
+  Keep Android Open menentang pemberian kendali sebesar itu kepada satu perusahaan atas cara orang membagikan perangkat lunak mereka. Memverifikasi identitas developer tidak memberi tahu Anda apa yang akan dilakukan aplikasi terhadap data Anda.

@@ -1,13 +1,4 @@
 ---
-/**
- * Shared FAQ page layout used by both /faq/ and /{locale}/faq/.
- *
- * The FAQ is data-driven: `faqSlugs` lists the questions in display order,
- * and each slug maps to a `faq_q_<slug>` / `faq_a_<slug>` pair in the locale
- * YAML files (src/i18n/locales/*.yaml). To add a new question, add a slug
- * here and define the two keys in en.yaml (plus any translations). Missing
- * keys fall back to English automatically.
- */
 import Base from './Base.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import LanguagePicker from '../components/LanguagePicker.astro';
@@ -23,13 +14,28 @@ interface Props {
 const { locale } = Astro.props;
 const t = getLandingStrings(locale);
 
-// Ordered list of FAQ entries. Add a slug to grow the FAQ.
-const faqSlugs = ['datechange'];
-const faqItems = faqSlugs
-  .map((slug) => ({ slug, q: t[`faq_q_${slug}`], a: t[`faq_a_${slug}`] }))
-  .filter((item) => item.q && item.a);
+const reviewed = '2026-12-27';
+const sources = [
+  { href: 'https://developer.android.com/developer-verification', label: 'Android Developers' },
+  { href: 'https://developer.android.com/developer-verification/guides/faq', label: 'Android Developers · ' + t.footer_faq },
+  { href: 'https://developer.android.com/blog/posts/android-developer-verification-2027', label: 'Android Developers Blog' },
+  { href: 'https://support.google.com/android/answer/17065026', label: 'Android Developer Verifier' },
+  { href: 'https://support.google.com/googleplay/answer/7165974', label: 'Google Play Protect' },
+  { href: 'https://support.google.com/android/answer/17588095', label: 'Android Help' },
+];
+
+const reviewDate = new Intl.DateTimeFormat(locale, {
+  calendar: 'gregory', timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric',
+}).format(new Date(reviewed));
+
+const faqItems = [
+  'verification', 'datechange', 'certification', 'stores', 'sideloading',
+  'updates', 'disable', 'bypass', 'developers', 'why',
+].map(slug => ({
+  slug, question: t[`faq_q_${slug}`], answer: t[`faq_a_${slug}`],
+}));
 ---
-<Base title={t.faq_title} lang={locale} description={t.faq_description}>
+<Base title={t.faq_title} lang={locale} description={t.what_intro}>
   <nav class="topbar">
     <div class="topbar-left">
       <BackArrow />
@@ -39,54 +45,68 @@ const faqItems = faqSlugs
   </nav>
   <main>
     <h1 set:html={t.faq_title} />
-    {t.faq_intro && <p class="faq-intro" set:html={t.faq_intro} />}
+    <p class="reviewed"><Fragment set:html={t.faq_reviewed} /> · <time datetime={reviewed}>{reviewDate}</time></p>
     <div class="faq-list">
-      {faqItems.map((item) => (
-        <section class="faq-item" id={item.slug}>
-          <h2 class="faq-question" set:html={item.q} />
-          <div class="faq-answer" set:html={item.a} />
+      {faqItems.map(({slug, question, answer}) => (
+        <section class="faq-item" id={slug}>
+          <h2><a href={'#' + slug}>{question}</a></h2>
+          <div class="answer" set:html={answer} />
         </section>
       ))}
+      <section class="references" id="references">
+        <h2>{t.faq_references}</h2>
+        <ul>
+          {sources.map(({ href, label }) => (
+            <li><a href={href}><bdi>{label}</bdi> ↗</a></li>
+          ))}
+        </ul>
+      </section>
     </div>
   </main>
   <Footer lang={locale} />
 </Base>
 
 <style>
-  .faq-intro {
-    max-width: 48rem;
-    margin: 0 auto 2.5rem;
-    text-align: center;
-    opacity: 0.85;
-  }
   .faq-list {
     max-width: 48rem;
     margin: 0 auto;
+    overflow-wrap: anywhere;
   }
-  .faq-item {
+  .reviewed {
+    font-size: 0.85rem;
+    margin: 0.5rem 0 0;
+    text-align: center;
+    color: var(--pico-muted-color);
+  }
+  .faq-item, .references {
+    margin: 0;
     padding: 1.5rem 0;
-    border-top: 1px solid var(--pico-muted-border-color, #dee2e6);
-  }
-  .faq-item:first-child {
-    border-top: none;
-  }
-  .faq-question {
-    font-size: 1.35rem;
-    margin: 0 0 0.75rem;
     scroll-margin-top: 1rem;
   }
-  /* Neutralize the decorative rules the Base stylesheet adds to headings */
-  .faq-question::before,
-  .faq-question::after {
+  .faq-list > section + section {
+    border-top: 1px solid var(--pico-muted-border-color);
+  }
+  .faq-list h2 {
+    font-size: 1.35rem;
+    margin: 0 0 0.75rem;
+    padding: 0;
+    border: none;
+    text-wrap: balance;
+  }
+  .faq-list h2::before, .faq-list h2::after {
     content: none;
   }
-  .faq-answer {
-    line-height: 1.65;
+  .faq-item h2 a {
+    color: inherit;
+    text-decoration: none;
   }
-  .faq-answer :global(p) {
-    margin: 0 0 1rem;
+  .faq-item h2 a:hover { text-decoration: underline; }
+  .answer :global(p), .answer :global(ol) { line-height: 1.65; margin: 0 0 0.75rem; }
+  .references ul {
+    margin: 0;
+    padding-inline-start: 1.25rem;
+    font-size: 0.9rem;
   }
-  .faq-answer :global(p:last-child) {
-    margin-bottom: 0;
-  }
+  .references li { margin-bottom: 0.4rem; }
+  .answer :global(p:last-child) { margin-bottom: 0; }
 </style>

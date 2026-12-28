@@ -73,7 +73,7 @@ Als je een app-ontwikkelaar bent, _**meld je dan niet aan**_ voor het early acce
 
 —— _Alleen door instemming en capitulatie van ontwikkelaars kan hun overnameplan mogelijk slagen._ ——
 
-Ontmoedig collega-appontwikkelaars en organisaties om zich aan te melden voor het programma. Gebruik communityforums, sociale media en blogposts om de boodschap te verspreiden. Neem de [FreeDroidWarn-bibliotheek](https://github.com/woheller69/FreeDroidWarn) op in je code om je appgebruikers te informeren. Als je een website beheert, overweeg dan om [de aftelbanner](/banner) bovenaan je pagina toe te voegen.
+Ontmoedig collega-appontwikkelaars en organisaties om zich aan te melden voor het programma. Gebruik communityforums, sociale media en blogposts om de boodschap te verspreiden. Neem de [FreeDroidWarn-bibliotheek](https://github.com/woheller69/FreeDroidWarn) op in je code om je appgebruikers te informeren. Als je een website beheert, overweeg dan om [de campagnebanner](/banner) bovenaan je pagina toe te voegen.
 
 Als je een Google-medewerker of -contractor met een goed geweten bent en je hebt aanvullende inzichten over het programma, waaronder geplande technische implementatiedetails of aanvullende rationale voor het programma, neem dan contact op met [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) vanaf een _niet-werk_ machine en een _niet-gmail_ account. Je informatie zal strikt vertrouwelijk worden behandeld.
 
@@ -88,4 +88,4 @@ Als je een Google-medewerker of -contractor met een goed geweten bent en je hebt
 
 ### Website-eigenaren: Toon je steun {#webmasters}
 
-[Voeg de aftelbanner toe aan je site](/banner) met één enkele `<script>`-tag — geen afhankelijkheden, 20 ingebouwde lokalisaties, volledig aanpasbaar.
+[Voeg de campagnebanner toe aan je site](/banner) met één enkele `<script>`-tag — geen afhankelijkheden, 38 ingebouwde lokalisaties, volledig aanpasbaar.

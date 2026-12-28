@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Udržme Android otvorený"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Tvoj telefón sa čoskoro prestane správať ako tvoj. V roku 2027 začne Google blokovať každú Android aplikáciu, ktorej vývojár sa u nich nezaregistroval."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Uzamykanie Androidu sa už začalo · Google plánuje celosvetové zavedenie v roku 2027"
 # [en] contact_header: "Contact"
 contact_header: "Kontakt"
 # [en] contact_email: "Email"
@@ -67,20 +67,25 @@ open_letter_cta: "Prečítajte si náš otvorený list proti programu overovania
 
 # Hero
 hero_lede: "Tvoj telefón sa čoskoro prestane správať ako tvoj."
-hero_countdown_label: "dní do obmedzenia"
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "V roku 2027 sa Android stane uzavretou platformou"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Zavrieť banner"
 hero_sub: "Od roku 2027[*](FAQ_URL) začne Google prostredníctvom tichej aktualizácie, bez súhlasu používateľa, **blokovať všetky Android aplikácie**, ktorých vývojár nie je registrovaný, neodsúhlasil podmienky, nezaplatil poplatok a neidentifikoval sa oficiálnymi dokladmi."
 hero_kicker: "Každá aplikácia a každé zariadenie, globálne, bez možnosti odmietnuť."
 
 # What Google is doing
 what_heading: "Čo Google pripravuje"
-what_intro: "V auguste 2025 Google [oznámil](https://developer.android.com/developer-verification) novú požiadavku: od roku 2027 bude musieť byť **každý vývojár Android aplikácií centrálne registrovaný u Googlu**, aby bolo možné jeho softvér nainštalovať na zariadenie. Netýka sa to len aplikácií v Play Store, ale všetkých aplikácií. Vrátane aplikácií zdieľaných medzi známymi, distribuovaných cez [F-Droid](https://f-droid.org) alebo vytvorených pre vlastné použitie. Nezávislí vývojári, komunitné projekty aj hobby tvorcovia tak môžu stratiť možnosť svoje aplikácie šíriť."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Overovanie vývojárov Androidu (ADV) kontroluje, či aplikáciu, ktorú chcete nainštalovať, zaregistroval overený vývojár."
 what_registration: "Registrácia zahŕňa:"
 what_req_fee: "Zaplatenie poplatku Googlu"
 what_req_terms: "Súhlas s podmienkami Googlu"
 what_req_id: "Poskytnutie identifikačného dokladu vydaného štátom"
 what_req_signing: "Preukázanie vlastníctva podpisového kľúča"
 what_req_appids: "Uvedenie všetkých existujúcich aj budúcich identifikátorov aplikácií"
-what_pullquote: "Ak vývojár tieto požiadavky nesplní, jeho aplikácie budú automaticky blokované na všetkých Android zariadeniach."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "O tom, ktorým aplikáciám vo svojom telefóne dôverujete, máte rozhodovať vy."
 
 # Who this hurts
 impact_heading: "Koho sa to dotkne"
@@ -145,7 +150,6 @@ act_dev_intro: "<strong style=\"text-transform: uppercase;\">Nezapájaj sa do pr
 act_dev_resist: "Program funguje len ak sa vývojári zapoja. Ty sa nezapájaj."
 act_dev_talk: "Odhovor ostatných vývojárov od registrácie."
 act_dev_warn: "Pridaj [upozornenie](https://github.com/woheller69/FreeDroidWarn) pre užívateľov do aplikácií."
-act_dev_banner: "Máš vlastnú stránku? [Pridaj si tam banner](/banner)."
 
 act_google_heading: "Zamestnanci Googlu"
 act_google_text: "Ak máš informácie o technickej implementácii alebo pozadí tejto zmeny, kontaktuj nás cez [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) bezpečne z *iného ako pracovného zariadenia* cez iný *nie-Gmail* účet. Garantujeme anonymitu."
@@ -191,7 +195,8 @@ spread_label_facebook: "Facebook"
 footer_get_involved: "Zapoj sa"
 footer_take_action: "Kroky a zdroje"
 footer_open_letter: "Otvorený list"
-footer_add_banner: "Pridať banner"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Pridajte banner na svoj web"
 footer_sign_petition: "Podpísať petíciu"
 footer_contact: "Kontakt"
 footer_report_issues: "Nahlásiť chybu"
@@ -204,7 +209,50 @@ footer_help_translate: "Pomôcť s prekladom"
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Často kladené otázky"
-faq_description: "Často kladené otázky o programe overovania vývojárov systému Android od spoločnosti Google a o pripravovanom uzamknutí aplikácií."
-faq_intro: "Odpovede na časté otázky o programe overovania vývojárov systému Android od spoločnosti Google a o uzamknutí aplikácií. Túto stránku budeme priebežne rozširovať, ako sa situácia bude vyvíjať."
-faq_q_datechange: "Prečo sa dátum uzamknutia zmenil zo septembra 2026 na január 2027?"
-faq_a_datechange: "Uzamknutie malo pôvodne začať v septembri 2026 v štyroch úvodných krajinách. Odvtedy bolo aktualizované tak, aby sa počiatočné zavedenie obmedzilo na konkrétny zoznam obchodov s aplikáciami pre Android, ktorý nezahŕňa F-Droid. To znamená, že aktivácia v septembri NEOVPLYVNÍ samotný F-Droid ani žiadne aplikácie nainštalované cez F-Droid. Dátum, ku ktorému uzamknutie začne ovplyvňovať používateľov F-Droidu, zatiaľ nebol zverejnený. Túto stránku budeme aktualizovať o všetky nové podrobnosti o časovom pláne, ktoré dostaneme. Ďalšie podrobnosti nájdete v [často kladených otázkach spoločnosti Google o overovaní vývojárov](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Naposledy overené"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Zdroje"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Čo je overovanie vývojárov Androidu?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Koncom roka 2025 Google oznámil blokovanie aplikácií prostredníctvom overovania vývojárov Androidu (Android Developer Verification (ADV)). Cieľom je zabrániť inštalácii aplikácií na zariadeniach s certifikáciou Androidu, ak vývojári nezaregistrovali seba aj svoje aplikácie v centrálnom registri Googlu."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Kedy sa ma ADV dotkne?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "V septembri 2026 začal Google vyžadovať ADV pri aplikáciách inštalovaných z niekoľkých vybraných obchodov, a to len v Brazílii, Indonézii, Singapure a Thajsku. Google hrozí, že v roku 2027 rozšíri blokovanie na celý svet a na všetky aplikácie zo všetkých zdrojov. Presný dátum zatiaľ neuviedol."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Čo je zariadenie s certifikáciou Androidu?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Telefón alebo iné zariadenie môže používať označenie „Android™“, iba ak spĺňa podmienky certifikačného programu Googlu pre Android. Je to predpoklad na zahrnutie Obchodu Google Play a ďalších služieb, ako sú Google Mobile Services. Ak máte v telefóne Obchod Google Play, telefón má pravdepodobne certifikáciu Androidu. Blokovanie sa nedotkne iných operačných systémov založených na AOSP, ako sú LineageOS, GrapheneOS a /e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Ktorých obchodov s aplikáciami sa týka ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "V súčasnosti sa ADV vyžaduje v obchodoch Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store a V-Appstore. Google hrozí, že v bližšie neurčenom termíne v roku 2027 začne blokovať aj aplikácie z ďalších obchodov vrátane nezávislých, ako je F-Droid."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Týka sa ADV aj priamo inštalovaných aplikácií (tzv. sideloading)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "ADV teraz neblokuje aplikácie inštalované priamo z webu alebo iných zdrojov (tzv. sideloading). Google však uviedol, že v roku 2027 začne blokovať aplikácie zo všetkých zdrojov, čo zrejme zahŕňa aj aplikácie inštalované priamo do zariadenia."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Čo sa stane s mojou obľúbenou aplikáciou, ak sa vývojár nezaregistruje v Googli?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Ak sa vývojár nechce alebo nemôže zaregistrovať v Googli, systémové služby Androidu na overovanie zablokujú všetky jeho aplikácie. Tieto služby už boli potajomky nainštalované na všetkých zariadeniach s certifikáciou Androidu. Aplikáciu si do zariadenia nenainštalujete. Ak ju už máte, nebudete môcť inštalovať aktualizácie, ani tie kritické bezpečnostné."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Môžem ADV na svojom zariadení vypnúť?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Nie je známy spôsob, ako overovaciu službu Androidu po aktivácii vypnúť alebo odinštalovať."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Môžem obísť ADV a inštalovať aplikácie neregistrovaných vývojárov?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Zložitý postup, ktorý Google nazýva „Advanced Flow“, vám možno umožní na obmedzený čas inštalovať aplikácie neregistrovaných vývojárov. Okrem iných prekážok musíte vyhlásiť, že ste vývojár, a povinne čakať 24 hodín."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Vyvíjam aplikácie. Mám sa zaregistrovať v Googli?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Registráciu neodporúčame, pretože vás neodvolateľne zaväzuje dodržiavať podmienky vývojárskeho programu Googlu. Google ich môže časom ľubovoľne meniť a aj to robí, rovnako ako pri sadzobníku poplatkov, spôsoboch overovania totožnosti a požiadavkách na registráciu aplikácií."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Prečo Google vynucuje overovanie vývojárov práve teraz?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Podľa Googlu podvodníci tlačia ľudí do inštalácie aplikácií, ktoré kradnú peniaze alebo osobné údaje. Po odstránení jednej aplikácie môžu tí istí ľudia rýchlo vydať ďalšiu pod iným názvom. Google tvrdí, že prepojenie aplikácií s overenou totožnosťou mu pomôže rozpoznať a zablokovať opakovaných páchateľov.
+
+  Keep Android Open je proti tomu, aby jediná firma mala takú veľkú kontrolu nad tým, ako ľudia zdieľajú svoj softvér. Overenie totožnosti vývojára vám nepovie, čo aplikácia urobí s vašimi údajmi.

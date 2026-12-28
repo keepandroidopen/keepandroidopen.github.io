@@ -32,8 +32,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Mantinguem Android Obert"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Defensem Android com una plataforma lliure i oberta perquè tothom hi pugui desenvolupar aplicacions."
+# Machine translation (LLM). Needs native-speaker review.
+description: "El bloqueig d’Android ja ha començat · Google preveu estendre els controls arreu del món el 2027"
 
 #
 # ============================================================================
@@ -48,20 +48,25 @@ description: "Defensem Android com una plataforma lliure i oberta perquè tothom
 
 # Hero
 hero_lede: "El teu telèfon està a punt de deixar de ser teu."
-hero_countdown_label: "dies fins al bloqueig"
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "El 2027, Android es convertirà en una plataforma tancada"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Tanca el bàner"
 hero_sub: "A partir del 2027[*](FAQ_URL), una actualització silenciosa, imposada per Google sense consentiment, **bloquejarà totes les aplicacions d’Android** el desenvolupador de les quals no s’hagi registrat amb Google, no hagi acceptat el seu contracte, pagat i lliurat una identificació oficial."
 hero_kicker: "Totes les aplicacions i dispositius, arreu del món, sense excepció."
 
 # What Google is doing
 what_heading: "Què està fent Google"
-what_intro: "L'agost de 2025, Google va [anunciar](https://developer.android.com/developer-verification) un nou requisit: a partir del 2027, **tots els desenvolupadors d'aplicacions d'Android hauran de registrar-se centralment amb Google** abans que el seu programari es pugui instal·lar en qualsevol dispositiu. No només les aplicacions de la Play Store: totes. Això inclou aplicacions compartides entre amics, distribuïdes a través de [F-Droid](https://f-droid.org), o creades per aficionats per a ús personal. Desenvolupadors independents, comunitats, organitzacions i aficionats quedaran exclosos de poder desenvolupar i distribuir el seu programari."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "La verificació de desenvolupadors d’Android (ADV) comprova si un desenvolupador verificat ha registrat l’aplicació que vols instal·lar."
 what_registration: "El registre requereix:"
 what_req_fee: "Pagar una taxa a Google"
 what_req_terms: "Acceptar els termes i condicions de Google"
 what_req_id: "Lliurar una identificació oficial"
 what_req_signing: "Proporcionar proves de la clau privada de signatura"
 what_req_appids: "Llistar tots els identificadors d’aplicacions actuals i futurs"
-what_pullquote: "Si un desenvolupador no compleix, les seves aplicacions es bloquegen silenciosament en tots els dispositius Android del món."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Tu has de decidir en quines aplicacions confies al teu telèfon."
 
 # Who this hurts
 impact_heading: "A qui perjudica"
@@ -125,7 +130,6 @@ act_dev_intro: "<strong style=\"text-transform: uppercase;\">No us hi registreu.
 act_dev_resist: "El pla de Google només funciona si els desenvolupadors hi col·laboren. No ho feu."
 act_dev_talk: "Convinceu altres desenvolupadors i organitzacions perquè no s’hi registrin."
 act_dev_warn: "Afegiu la biblioteca [FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) a les vostres aplicacions per avisar els usuaris."
-act_dev_banner: "Tens una web? [Afegeix el bàner de compte enrere.](/banner)"
 act_google_heading: "Treballadors de Google"
 act_google_text: "Si coneixes detalls sobre la implementació tècnica del programa o les seves motivacions internes, contacta amb [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) des d'un dispositiu *no laboral* i un compte *que no sigui Gmail*. Confidencialitat absoluta garantida."
 
@@ -216,7 +220,8 @@ spread_label_facebook: "Facebook"
 footer_get_involved: "Implica't"
 footer_take_action: "Accions i recursos"
 footer_open_letter: "Carta oberta"
-footer_add_banner: "Afegeix el bàner"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Afegeix el bàner al teu web"
 footer_sign_petition: "Signa la petició"
 footer_contact: "Contacte"
 footer_report_issues: "Informa de problemes"
@@ -237,7 +242,50 @@ open_letter_cta: "Llegeix la nostra carta oberta en contra del programa de verif
 # FAQ page
 footer_faq: "PMF"
 faq_title: "Preguntes més freqüents"
-faq_description: "Preguntes més freqüents sobre el programa de verificació de desenvolupadors d'Android de Google i el bloqueig d'aplicacions que s'acosta."
-faq_intro: "Respostes a les preguntes més habituals sobre el programa de verificació de desenvolupadors d'Android de Google i el bloqueig d'aplicacions. Continuarem ampliant aquesta pàgina a mesura que evolucioni la situació."
-faq_q_datechange: "Per què ha canviat la data del bloqueig del setembre de 2026 al gener de 2027?"
-faq_a_datechange: "Inicialment es va anunciar que el bloqueig començaria el setembre de 2026 a quatre països inicials. Des d'aleshores, s'ha actualitzat per limitar el desplegament inicial a una llista concreta de botigues d'aplicacions d'Android, que no inclou F-Droid. Això vol dir que l'activació del setembre NO afectarà F-Droid en si ni cap aplicació instal·lada a través de F-Droid. Encara no s'ha publicat la data en què el bloqueig començarà a afectar els usuaris de F-Droid. Mantindrem aquesta pàgina actualitzada amb qualsevol nou detall sobre el calendari que se'ns comuniqui. Per a més detalls, consulteu les [preguntes freqüents sobre la verificació de desenvolupadors de Google](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Darrera revisió"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Referències"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Què és la verificació de desenvolupadors d’Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "A finals de 2025, Google va anunciar el bloqueig mitjançant la verificació de desenvolupadors d’Android (Android Developer Verification (ADV)). L’objectiu és impedir que als dispositius certificats per Android s’instal·lin aplicacions de desenvolupadors que no s’hagin inscrit al registre central de Google i no hi hagin registrat les aplicacions."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Quan m’afectarà l’ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "El setembre de 2026, Google va començar a exigir l’ADV per a les aplicacions instal·lades des d’unes quantes botigues i només al Brasil, Indonèsia, Singapur i Tailàndia. Google amenaça d’estendre el bloqueig arreu del món i a totes les aplicacions, independentment de l’origen, el 2027, però encara no n’ha precisat la data."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Què és un dispositiu certificat per Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Un telèfon o qualsevol altre dispositiu només pot fer servir el nom «Android™» si compleix el programa de certificació d’Android de Google, un requisit per incloure la Google Play Store i altres serveis com ara Google Mobile Services. Si el telèfon té la Google Play Store, probablement està certificat per Android. El bloqueig no afectarà altres sistemes operatius derivats d’AOSP, com ara LineageOS, GrapheneOS i /e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Quines botigues d’aplicacions es veuen afectades per l’ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Actualment s’exigeix l’ADV a Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store i V-Appstore. Google amenaça de bloquejar també les aplicacions d’altres botigues, incloses les independents com ara F-Droid, en una data encara per determinar del 2027."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "L’ADV afecta les aplicacions instal·lades directament («sideloading»)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Ara com ara, l’ADV no bloqueja les aplicacions instal·lades directament des del web o d’altres fonts (el que es coneix com a «sideloading»). Google, però, ha anunciat que el 2027 començarà a bloquejar aplicacions de qualsevol origen, cosa que presumiblement inclou les que instal·les directament al dispositiu."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Què passarà amb la meva aplicació preferida si qui la desenvolupa no es registra a Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Si un desenvolupador no vol o no pot registrar-se a Google, els serveis de verificació del sistema Android, ja instal·lats d’amagat en tots els dispositius certificats per Android, bloquejaran totes les seves aplicacions. No podràs instal·lar l’aplicació al dispositiu i, si ja la tens, no podràs instal·lar-ne les actualitzacions, ni tan sols les de seguretat crítiques."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Puc desactivar l’ADV al meu dispositiu?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "No es coneix cap manera de desactivar o desinstal·lar el servei de verificació d’Android un cop activat."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Puc eludir l’ADV i instal·lar aplicacions de desenvolupadors no registrats?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Hi ha un procés complex que Google anomena «Advanced Flow» que et podria permetre instal·lar aplicacions de desenvolupadors no registrats durant un temps limitat. Entre altres obstacles, t’has de declarar desenvolupador i complir una espera obligatòria de 24 hores."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Desenvolupo aplicacions. M’hauria de registrar a Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Ho desaconsellem perquè el registre et vincula irrevocablement a les condicions del programa de desenvolupadors de Google. Google les pot modificar arbitràriament amb el temps, i de fet ho fa, igual que les tarifes, els mecanismes d’identificació personal i els requisits per registrar aplicacions."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Per què Google imposa ara la verificació de desenvolupadors?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Segons Google, els estafadors pressionen la gent perquè instal·li aplicacions que roben diners o informació personal. Quan es retira una aplicació, els mateixos estafadors en poden publicar de seguida una altra amb un nom diferent. Google afirma que vincular les aplicacions a identitats verificades l’ajudarà a reconèixer i bloquejar els reincidents.
+
+  Keep Android Open s’oposa que una sola empresa tingui tant de control sobre com comparteix la gent el seu programari. Verificar la identitat d’un desenvolupador no et diu què farà una aplicació amb les teves dades.

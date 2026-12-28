@@ -30,26 +30,25 @@
 # ==========================================================================
 
 # Meta
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Zure mugikorrak zurea izateari utziko dio. 2027an, Google-ek beraiekin izena eman ez duen aplikazio garatzaile guztien Android aplikazioak bloketuko ditu."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android blokeatzen hasi dira · Googlek 2027an zabaldu nahi ditu kontrolak mundu osora"
 
 # Hero
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Zure mugikorrak zurea izateari utziko dio."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "egun blokeorako"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "2027an Android plataforma itxi bihurtuko da"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Itxi iragarkia"
 hero_sub: >-
   2027tik[*](FAQ_URL) hasita, Google-ek bultzatutako baimenik gabeko eguneraketa isil batek, Google-ekin izena eman, beraien kontratua sinatu eta ordaindu ez duten garatzaileen **Android aplikazio guztiak blokeatuko ditu**.
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Aplikazio guztiak eta gailu guztiak, mundu osoan zehar, bazterketarik gabe."
 
 # What Google is doing
 # [en] what_heading: "What Google is doing"
 what_heading: "Zer ari den Google egiten"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-  2025eko abustuan, Google-ek irizpide berri bat [adierazi zuen](https://developer.android.com/developer-verification): 2027tik hasita, **Android aplikazioen garatzaile guztiek Googlekin izena emanda egon behar dira** beraien softwarea edozein gailuetan instalatu ahal izan aurretik. Ez bakarrik Play Store-eko aplikazioak: aplikazio guztiak. Hau, lagunen artean partekatutako aplikazioak, [F-Droid](https://f-droid.org) bidez banatutakoak, afizionatuek erabilera pertsonalerako egindakoak barneratzen ditu. Garatzaile independenteak, talde komunitarioak eta afizionatuak beraien softwarea garatzeko eta banatzeko aukeratik ukatuak izango dira.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Android garatzaileen egiaztapenak (ADV) instalatu nahi duzun aplikazioa egiaztatutako garatzaile batek erregistratu duen begiratzen du."
 # [en] what_registration: "Registration requires:"
 what_registration: "Izena emateako irizpideak:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -62,8 +61,8 @@ what_req_id: "Zure Nortasun Agiri Nazionala ematea"
 what_req_signing: "Zure sinatzeko klabe pribatua egiaztatzeko probak ematea"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Aplikazioaren oraingo eta etorkizuneko identifikatzaile guztiak zerrendatzea"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "Garatzaile batek ez badu betetzen, bere aplikazio guztiak isilean blokeatzen dira Android gailu guztietan mundu osoan zehar."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Zuk erabaki behar duzu zure telefonoan zein aplikaziotan fidatu."
 
 # Who this hurts
 # [en] impact_heading: "Who this hurts"
@@ -139,8 +138,8 @@ footer_get_involved: "Parte hartu"
 footer_take_action: "Neurriak eta baliabideak"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Gutun irekia"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Gehitu atzera kontaketaren bandera"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Gehitu iragarkia zure webgunera"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Sinatu eskaera"
 # [en] footer_contact: "Contact"
@@ -165,26 +164,18 @@ footer_help_translate: "Lagundu itzultzen"
 
 # Meta
 # title: "Keep Android Open"
-# description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
 
 # # Hero
 # hero_lede: "Your phone is about to stop being yours."
-# hero_countdown_label: "days until lockdown"
-# hero_sub: >-
-#   Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID.
-# hero_kicker: "Every app and every device, worldwide, with no opt-out."
 
 # # What Google is doing
 # what_heading: "What Google is doing"
-# what_intro: >-
-#   In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software.
 # what_registration: "Registration requires:"
 # what_req_fee: "Paying a fee to Google"
 # what_req_terms: "Agreeing to Google's Terms and Conditions"
 # what_req_id: "Surrendering your government-issued identification"
 # what_req_signing: "Providing evidence of your private signing key"
 # what_req_appids: "Listing all current and all future application identifiers"
-# what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
 
 # # Who this hurts
 # impact_heading: "Who this hurts"
@@ -271,8 +262,6 @@ footer_help_translate: "Lagundu itzultzen"
 # act_dev_talk: "Talk other developers and organizations out of signing up."
 # act_dev_warn: >-
 #   Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users.
-# act_dev_banner: >-
-#   Run a website? [Add the countdown banner.](/banner)
 # act_google_heading: "Google employees"
 # act_google_text: >-
 #   If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed.
@@ -368,7 +357,6 @@ footer_help_translate: "Lagundu itzultzen"
 # footer_get_involved: "Get involved"
 # footer_take_action: "Take action & resources"
 # footer_open_letter: "Open letter"
-# footer_add_banner: "Add countdown banner"
 # footer_sign_petition: "Sign the petition"
 # footer_contact: "Contact"
 # footer_report_issues: "Report site issues"
@@ -389,7 +377,50 @@ footer_help_translate: "Lagundu itzultzen"
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Maiz egindako galderak"
-faq_description: "Google-en Android garatzaileen egiaztapen-programari eta datorren aplikazio-blokeoari buruzko maiz egindako galderak."
-faq_intro: "Google-en Android garatzaileen egiaztapen-programari eta aplikazio-blokeoari buruzko ohiko galderen erantzunak. Egoerak aurrera egin ahala, orri hau zabaltzen jarraituko dugu."
-faq_q_datechange: "Zergatik aldatu da blokeoaren data 2026ko irailetik 2027ko urtarrilera?"
-faq_a_datechange: "Hasiera batean, blokeoa lehen lau herrialdetan 2026ko irailean hasiko zela adierazi zen. Geroztik, iragarpena eguneratu egin da, hasierako hedapena F-Droid barne hartzen ez duen Android aplikazio-denden zerrenda zehatz batera mugatzeko. Horrek esan nahi du irailean egingo den aktibazioak EZ duela inolako eraginik izango ez F-Droid-en beraren gain, ezta F-Droid bidez instalatutako aplikazioen gain ere. Oraindik ez da argitaratu blokeoa F-Droid-eko erabiltzaileei eragiten noiz hasiko zaien. Orri hau eguneratuta mantenduko dugu ematen zaizkigun epeen inguruko xehetasun berriekin. Xehetasun gehiagorako, ikusi [Google-en garatzaileen egiaztapenari buruzko ohiko galderak](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Azken berrikuspena"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Erreferentziak"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Zer da Android garatzaileen egiaztapena?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "2025aren amaieran, Googlek Android garatzaileen egiaztapenaren (Android Developer Verification (ADV)) bidezko blokeoa iragarri zuen. Helburua da Android ziurtagiria duten gailuetan aplikazioak instalatzea eragoztea, baldin eta garatzaileek beren burua eta aplikazioak Googleren erregistro zentralean erregistratu ez badituzte."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Noiz eragingo dit ADVk?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "2026ko irailean hasi zen Google ADV ezartzen, hautatutako denda gutxi batzuetatik instalatutako aplikazioetarako eta Brasilen, Indonesian, Singapurren eta Thailandian soilik. Googlek mehatxu egin du 2027an blokeoa mundu osora eta iturri guztietako aplikazio guztietara zabalduko duela, baina oraindik ez du data zehatzik eman."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Zer da Android ziurtagiria duen gailua?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Telefono batek edo beste edozein gailuk «Android™» izena erabiltzeko, Googleren Android ziurtapen-programaren baldintzak bete behar ditu. Hori ezinbestekoa da Google Play Store eta beste zerbitzu batzuk izateko, hala nola Google Mobile Services. Telefonoak Google Play Store badakar, ziurrenik Android ziurtagiria du. Blokeoak ez die eragingo AOSPtik eratorritako beste sistema eragile batzuei, hala nola LineageOS, GrapheneOS eta /e/OS sistemei."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Zein aplikazio-dendari eragiten die ADVk?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Gaur egun ADV denda hauetan ezartzen da: Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store eta V-Appstore. Googlek mehatxu egin du 2027an, oraindik zehaztu gabeko egun batean, beste denda batzuetako aplikazioak ere blokeatuko dituela, F-Droid bezalako denda independenteetakoak barne."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Zuzenean instalatutako aplikazioei ere eragiten die ADVk («sideloading»)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Gaur egun ADVk ez ditu blokeatzen webgunetik edo beste iturri batzuetatik zuzenean instalatutako aplikazioak (horri «sideloading» esan ohi zaio). Googlek, ordea, adierazi du 2027an iturri guztietako aplikazioak blokeatzen hasiko dela. Pentsatzekoa da hor sartuko direla gailuan zuzenean instalatzen dituzunak ere."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Zer gertatuko zaio nire aplikazio gogokoenari garatzailea Googlen erregistratzen ez bada?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Garatzaile batek Googlen erregistratu nahi ez badu edo ezin badu, Android sistemaren egiaztapen-zerbitzuek haren aplikazio guztiak blokeatuko dituzte. Zerbitzu horiek ezkutuan instalatu dituzte dagoeneko Android ziurtagiria duten gailu guztietan. Ezingo duzu aplikazioa gailuan instalatu, eta lehendik instalatuta baduzu, ezingo duzu eguneratzerik instalatu, ezta segurtasun-eguneratze kritikorik ere."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Desaktiba dezaket ADV nire gailuan?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Ez da ezagutzen Androiden egiaztapen-zerbitzua aktibatu ondoren hura desaktibatzeko edo desinstalatzeko modurik."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Badago ADV saihestu eta erregistratu gabeko garatzaileen aplikazioak instalatzeko modurik?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Googlek «Advanced Flow» deitzen dion prozesu konplexu batek aukera eman diezazuke denbora mugatu batez erregistratu gabeko garatzaileen aplikazioak instalatzeko. Beste oztopo batzuen artean, garatzailea zarela adierazi eta nahitaez 24 ordu itxaron behar duzu."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Garatzailea naiz. Googlen erregistratzea komeni al zait?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Ez erregistratzea gomendatzen dugu, erregistratzeak Googleren garatzaile-programaren baldintzetara lotzen baitzaitu atzera egiteko aukerarik gabe. Googlek nahierara alda ditzake baldintzak denborarekin, eta aldatu ere egiten ditu, tarifak, norberaren nortasuna egiaztatzeko moduak eta aplikazioak erregistratzeko eskakizunak bezalaxe."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Zergatik behartzen ditu Googlek garatzaileak orain beren nortasuna egiaztatzera?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Googleren arabera, iruzurgileek presioa egiten diote jendeari dirua edo datu pertsonalak lapurtzen dituzten aplikazioak instalatzeko. Aplikazio bat kentzen dutenean, pertsona berek berehala argitara dezakete beste bat beste izen batekin. Googlek dio aplikazioak egiaztatutako nortasunekin lotzeak arau-hausle errepikariak identifikatzen eta blokeatzen lagunduko diola.
+
+  Keep Android Open ekimenak ez du onartzen enpresa bakar batek jendeak bere softwarea partekatzeko moduaren gainean horrenbesteko kontrola izatea. Garatzailearen nortasuna egiaztatzeak ez dizu esaten aplikazio batek zer egingo duen zure datuekin.

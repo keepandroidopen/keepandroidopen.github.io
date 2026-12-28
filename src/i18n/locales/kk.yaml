@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Android-ды ашық сақтайық"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Телефоныңыз жақында сіздікі болмай қалуы ықтимал. 2027 жылы Google тіркелмеген әзірлеушілердің барлық Android қосымшасын бұғаттайды."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android жүйесіне шектеулер енгізіле бастады · Google тексерулерді 2027 жылы бүкіл әлемге енгізуді жоспарлап отыр"
 # [en] contact_header: "Contact"
 contact_header: "Байланыс"
 # [en] contact_email: "Email"
@@ -55,18 +55,17 @@ site_copyright: "**Авторлық құқық**: Жоқ. Бұл жұмыс қо
 open_letter_cta: "Android әзірлеушілерді тексеру бағдарламасына қарсы ашық хатымызды оқыңыз"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Телефоныңыз жақында сіздікі болмай қалуы ықтимал."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "блокқа дейін күн"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "2027 жылы Android жабық платформаға айналады"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Баннерді жабу"
 hero_sub: >-
   2027[*](FAQ_URL) жылдан бастап Google өз еркімен жіберетін үнсіз жаңарту Google-ге тіркелмеген, шартқа қол қоймаған, ақы төлемеген және мемлекеттік куәлігін бермеген әзірлеушілердің **барлық Android қосымшасын бұғаттайды**.
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Бас тарту мүмкіндігінсіз — дүниежүзіндегі барлық қосымша, барлық құрылғы."
 # [en] what_heading: "What Google is doing"
 what_heading: "Google не істеп жатыр"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-  2025 жылдың тамызында Google жаңа талап [жариялады](https://developer.android.com/developer-verification): 2027 жылдан бастап **әрбір Android қосымша әзірлеушісі кез келген құрылғыға бағдарламасы орнатылар алдында Google-де орталықтан тіркелуі тиіс**. Бұл тек Play Store қосымшаларына емес — барлық қосымшаларға қатысты. Достарға таратылған, [F-Droid](https://f-droid.org) арқылы берілген немесе жеке пайдалану үшін жасалған қосымшалар да осыған кіреді. Тәуелсіз әзірлеушілер, шіркеу мен қоғамдастық топтары, хоббишілер — бәрі де өз бағдарламаларын жасау мен тарата алмайтын болады.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Android әзірлеушілерін растау жүйесі (ADV) орнатқыңыз келген қолданбаны жеке басы расталған әзірлеуші тіркегенін тексереді."
 # [en] what_registration: "Registration requires:"
 what_registration: "Тіркелу үшін қажет:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -79,8 +78,8 @@ what_req_id: "Мемлекеттік куәлігіңізді беру"
 what_req_signing: "Жеке қол қою кілтіңізді растайтын дерек беру"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Бүгінгі және болашақтағы барлық қосымша идентификаторларын тізімдеу"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "Егер әзірлеуші талаптарды орындамаса, оның қосымшалары дүниежүзіндегі барлық Android құрылғыларда үндемей бұғатталады."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Телефоныңызда қай қолданбаға сенетініңізді өзіңіз шешуіңіз керек."
 # [en] impact_heading: "Who this hurts"
 impact_heading: "Бұл кімге зиян тигізеді"
 # [en] impact_you_heading: "You"
@@ -210,9 +209,6 @@ act_dev_talk: "Басқа әзірлеушілер мен ұйымдарды т�
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
   Пайдаланушыларды ескерту үшін қосымшаларыңызға [FreeDroidWarn кітапханасын](https://github.com/woheller69/FreeDroidWarn) қосыңыз.
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: >-
-  Веб-сайтыңыз бар ма? [Кері санау баннерін қосыңыз.](/banner)
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Google қызметкерлеріне"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -366,8 +362,8 @@ footer_get_involved: "Қатысыңыз"
 footer_take_action: "Іс-қимыл жасаңыз және ресурстар"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Ашық хат"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Кері санау баннерін қосыңыз"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Баннерді сайтыңызға қосыңыз"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Петицияға қол қойыңыз"
 # [en] footer_contact: "Contact"
@@ -425,7 +421,50 @@ footer_help_translate: "Аударуға көмектесіңіз"
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Жиі қойылатын сұрақтар"
-faq_description: "Google-дің Android әзірлеушілерді тексеру бағдарламасы және алдағы қосымшалар бұғаты туралы жиі қойылатын сұрақтар."
-faq_intro: "Google-дің Android әзірлеушілерді тексеру бағдарламасы мен қосымшалар бұғаты туралы жиі қойылатын сұрақтарға жауаптар. Жағдай өрбіген сайын бұл бетті толықтыра беретін боламыз."
-faq_q_datechange: "Бұғат күні неге 2026 жылдың қыркүйегінен 2027 жылдың қаңтарына ауыстырылды?"
-faq_a_datechange: "Бұғат бастапқыда төрт алғашқы елде 2026 жылдың қыркүйегінде басталады деп мәлімделген болатын. Содан бері ол бастапқы таратуды F-Droid кірмейтін нақты Android қосымша дүкендерінің тізімімен шектейтіндей етіп жаңартылды. Бұл қыркүйектегі іске қосылу F-Droid-тың өзіне де, F-Droid арқылы орнатылған кез келген қосымшаға да әсер ЕТПЕЙТІНІН білдіреді. Бұғаттың F-Droid пайдаланушыларына әсер ете бастайтын күні әзірге жарияланған жоқ. Бізге берілетін кез келген жаңа мерзім туралы мәліметтермен бұл бетті жаңартып отыратын боламыз. Толығырақ ақпаратты [Google-дің әзірлеушілерді тексеру жиі қойылатын сұрақтарынан](https://developer.android.com/developer-verification/guides/faq#general) қараңыз."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Соңғы тексеру"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Дереккөздер"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Android әзірлеушілерін растау деген не?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "2025 жылдың соңында Google Android әзірлеушілерін растау (Android Developer Verification (ADV)) арқылы қолданбаларды бұғаттайтынын жариялады. Мақсаты — өзін және қолданбаларын Google-дың орталық тізіліміне тіркемеген әзірлеушілердің қолданбаларын Android сертификаты бар құрылғыларға орнатуға жол бермеу."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "ADV маған қашан әсер етеді?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Google 2026 жылғы қыркүйекте бірнеше таңдаулы дүкеннен орнатылған қолданбаларға ғана ADV талабын қоя бастады. Ол тек Бразилия, Индонезия, Сингапур және Таиландта қолданылды. Google 2027 жылы бүкіл әлемде кез келген көзден алынған барлық қолданбаға осы шектеуді таратамын деп отыр, бірақ нақты күнін әлі айтқан жоқ."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Android сертификаты бар құрылғы деген не?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Телефон не басқа құрылғы Google-дың Android сертификаттау бағдарламасының талаптарына сай болса ғана «Android™» атауын қолдана алады. Бұл Google Play Store және Google Mobile Services сияқты басқа қызметтерді ұсынудың міндетті шарты. Телефоныңызда Google Play Store болса, оның Android сертификаты бар болуы ықтимал. Шектеу LineageOS, GrapheneOS және /e/OS сияқты AOSP негізіндегі өзге операциялық жүйелерге әсер етпейді."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ADV қандай қолданба дүкендеріне әсер етеді?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Қазір ADV талабы Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store және V-Appstore дүкендерінде міндетті. Google 2027 жылы әзірге белгісіз күні басқа дүкендерден, соның ішінде F-Droid сияқты тәуелсіз дүкендерден алынған қолданбаларды да бұғаттаймын деп отыр."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "ADV тікелей орнатылған қолданбаларға да әсер ете ме («sideloading»)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Қазір ADV интернеттен немесе басқа көздерден тікелей орнатылған қолданбаларды бұғаттамайды. Мұны әдетте «sideloading» деп атайды. Алайда Google 2027 жылы барлық көздерден алынған қолданбаларды бұғаттай бастайтынын мәлімдеді. Бұған құрылғыңызға тікелей орнатылған қолданбалар да кіретін сияқты."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Әзірлеуші Google-да тіркелмесе, сүйікті қолданбама не болады?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Әзірлеуші Google-да тіркелгісі келмесе немесе тіркеле алмаса, Android жүйесінің тексеру қызметтері оның барлық қолданбасын бұғаттайды. Бұл қызметтер Android сертификаты бар барлық құрылғыға жасырын орнатылып қойған. Қолданбаны құрылғыңызға орната алмайсыз. Бұрын орнатқан болсаңыз, жаңартуларды, тіпті қауіпсіздікке аса маңызды жаңартуларды да орната алмайсыз."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Құрылғымда ADV қызметін өшіруге бола ма?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Android тексеру қызметін іске қосылғаннан кейін өшірудің немесе жоюдың белгілі жолы жоқ."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "ADV талабын айналып өтіп, тіркелмеген әзірлеушілердің қолданбаларын орната аламын ба?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Google «Advanced Flow» деп атайтын күрделі рәсім тіркелмеген әзірлеушілердің қолданбаларын шектеулі уақыт бойы орнатуға мүмкіндік беруі мүмкін. Өзге кедергілермен қатар, өзіңізді әзірлеуші деп жариялап, міндетті түрде 24 сағат күтуіңіз керек."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Мен әзірлеушімін. Google-да тіркелгенім дұрыс па?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Тіркелмеуге кеңес береміз, өйткені тіркелгенде Google әзірлеушілер бағдарламасының шарттарын қайтарымсыз қабылдайсыз. Google бұл шарттарды да, тарифтерін, жеке басты анықтау тәсілдерін және қолданбаларды тіркеу талаптарын да уақыт өте өз қалауынша өзгерте алады әрі өзгертіп жүр."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Google неліктен әзірлеушілерді растауды дәл қазір міндеттеп отыр?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Google-дың айтуынша, алаяқтар адамдарға қысым жасап, ақша немесе жеке мәлімет ұрлайтын қолданбаларды орнатқызады. Бір қолданба жойылса, сол адамдар басқа атаумен жаңасын тез шығара алады. Google қолданбаларды жеке басы расталған адамдармен байланыстыру қайталай заң бұзғандарды анықтап, бұғаттауға көмектеседі деп мәлімдейді.
+
+  Keep Android Open адамдардың өз бағдарламаларын қалай бөлісетінін бір ғана компанияның осыншалық бақылауына қарсы. Әзірлеушінің жеке басын растау қолданбаның деректеріңізді қалай пайдаланатынын көрсетпейді.

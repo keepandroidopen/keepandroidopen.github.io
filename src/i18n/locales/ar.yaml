@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "أبقِ أندرويد مفتوحًا"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "الدعوة إلى أندرويد كمنصة حرة و مفتوحة للجميع لبناء التطبيقات."
+# Machine translation (LLM). Needs native-speaker review.
+description: "بدأ تقييد أندرويد · تخطط Google لتوسيع التحقق عالميًا في 2027"
 # [en] contact_header: "Contact"
 contact_header: "تواصل"
 # [en] contact_email: "Email"
@@ -65,18 +65,18 @@ open_letter_cta: "اقرأ رسالتنا المفتوحة المعارضة لب
 # Hero
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "هاتفك لن يعود ملكاً لك."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "الأيام المتبقية للإيقاف"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "سيصبح أندرويد منصة مغلقة في عام 2027"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "إغلاق اللافتة"
 hero_sub: "بدءًا من عام 2027[*](FAQ_URL)، ستطرح جوجل تحديثا صامتا بلا موافقة المستخدم لمنع تثبيث اي تطبيق لم يقوم مطوره بالتسجيل مع جوجل، وقع عقدا معهم، وسلمهم وثائق التعريف الخاصة به."
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "كل تطبيق وكل جهاز، في جميع أنحاء العالم، بدون خيار الإنسحاب ورفض التحديث!"
 
 # What Google is doing
 # [en] what_heading: "What Google is doing"
 what_heading: "ما الذي تفعله جوجل؟"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: "في أغسطس 2025، أعلنت جوجل [عن](https://developer.android.com/developer-verification) متطلب جديد: بدءًا من عام 2027، **يجب على كل مطور تطبيقات أندرويد التسجيل مركزيًا مع جوجل** قبل أن يمكن تثبيت برمجياتهم على أي جهاز. ليس فقط تطبيقات متجر بلاي: جميع التطبيقات. يشمل هذا التطبيقات المشتركة بين الأصدقاء، والموزعة عبر [F-Droid](https://f-droid.org)، والمبنية بواسطة الهواة للاستخدام الشخصي. المطورون المستقلون، و الجمعيات الاهلية و المبادرات المجتمعية، والهواة على حد سواء سيتم منعهم من القدرة على تطوير وتوزيع برمجياتهم."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "يتحقق نظام إثبات هوية مطوّري أندرويد (ADV) مما إذا كان مطوّر أثبت هويته قد سجّل التطبيق الذي تريد تثبيته."
 # [en] what_registration: "Registration requires:"
 what_registration: "التسجيل يتطلب:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -89,8 +89,8 @@ what_req_id: "تسليم وثائق حكومية لإثبات الهوية"
 what_req_signing: "تقديم إثبات لمفتاح توقيعك الخاص"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "عرض جميع معرفات التطبيقات الحالية والمستقبلية"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "إذا لم يمتثل المطور لهذه الطلبات، سيتم حظر تطبيقاته بصمت على كل جهاز أندرويد حول العالم."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "أنت من يقرر التطبيقات التي يثق بها على هاتفه."
 
 # Who this hurts
 # [en] impact_heading: "Who this hurts"
@@ -207,8 +207,6 @@ act_dev_resist: " .خطة جوجل لا تنجح إلا إذا امتثل الم
 act_dev_talk: "اثنِ المطورين و المؤسسات الأخرى عن التسجيل."
 # act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: "أضف [مكتبة FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) إلى تطبيقاتك لتنبيه المستخدمين."
-# act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: "هل تدير موقعًا إلكترونيًا؟ [أضف لافتة العد التنازلي.](/banner)"
 # act_google_heading: "Google employees"
 act_google_heading: "لموظفي جوجل"
 # act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -322,7 +320,8 @@ spread_label_facebook: "Facebook"
 footer_get_involved: "شارك في الحملة"
 footer_take_action: "طرق المساهمة و المصادر"
 footer_open_letter: "الرسالة المفتوحة"
-footer_add_banner: "أضف لافتة العد التنازلي"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "أضف اللافتة إلى موقعك"
 footer_sign_petition: "وقّع على العريضة"
 footer_contact: "تواصل"
 footer_report_issues: "أبلغ عن مشاكل الموقع"
@@ -333,7 +332,50 @@ footer_help_translate: "ساعد في الترجمة"
 # FAQ page
 footer_faq: "الأسئلة الشائعة"
 faq_title: "الأسئلة الشائعة"
-faq_description: "أسئلة شائعة حول برنامج جوجل للتحقق من مطوري أندرويد والإغلاق القادم للتطبيقات."
-faq_intro: "إجابات عن الأسئلة الشائعة حول برنامج جوجل للتحقق من مطوري أندرويد وإغلاق التطبيقات. سنواصل توسيع هذه الصفحة مع تطور الأوضاع."
-faq_q_datechange: "لماذا تغيّر موعد الإغلاق من سبتمبر 2026 إلى يناير 2027؟"
-faq_a_datechange: "ذُكر في البداية أن الإغلاق سيبدأ في سبتمبر 2026 في أربع دول أولية. وقد جرى تحديثه منذ ذلك الحين ليقتصر الطرح الأولي على قائمة محددة من متاجر تطبيقات أندرويد، لا تشمل F-Droid. وهذا يعني أن التفعيل في سبتمبر لن يؤثّر على F-Droid نفسه ولا على أي تطبيقات مثبّتة عبر F-Droid. أما الموعد الذي سيبدأ فيه الإغلاق بالتأثير على مستخدمي F-Droid فلم يُنشر بعد. وسنُبقي هذه الصفحة محدَّثة بأي تفاصيل جديدة عن الجدول الزمني تصل إلينا. لمزيد من التفاصيل، راجع [الأسئلة الشائعة حول التحقق من المطورين من جوجل](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "آخر مراجعة"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "المراجع"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "ما المقصود بإثبات هوية مطوّري أندرويد؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "أعلنت Google في أواخر عام 2025 عن فرض قيود عبر إثبات هوية مطوّري أندرويد (Android Developer Verification (ADV)). وتهدف هذه القيود إلى منع تثبيت التطبيقات على الأجهزة المعتمدة من أندرويد إذا لم يسجّل مطوّروها أنفسهم وتطبيقاتهم في سجل Google المركزي."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "متى ستؤثر فيّ قيود ADV؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "بدأت Google في سبتمبر 2026 بفرض ADV على التطبيقات المثبّتة من بضعة متاجر مختارة، وفي أربع دول فقط هي البرازيل وإندونيسيا وسنغافورة وتايلاند. وتهدّد Google بتوسيع نطاق الحظر في عام 2027 ليشمل العالم بأسره وجميع التطبيقات من كل المصادر، لكنها لم تحدّد بعد موعدًا دقيقًا لذلك."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "ما هو الجهاز المعتمد من أندرويد؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "لا يجوز أن يحمل هاتف أو أي جهاز آخر اسم «Android™» إلا إذا استوفى شروط برنامج Google لاعتماد أجهزة أندرويد. وهذا شرط لتوفير متجر Google Play وخدمات أخرى مثل خدمات Google للأجهزة الجوّالة. إذا كان متجر Google Play موجودًا على هاتفك، فمن المرجّح أن يكون الهاتف معتمدًا من أندرويد. ولن يطال الحظر أنظمة التشغيل الأخرى المشتقة من مشروع أندرويد مفتوح المصدر (AOSP)، مثل LineageOS وGrapheneOS و‎/e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ما متاجر التطبيقات التي تتأثر بقيود ADV؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "تفرض Google حاليًا قيود ADV على متاجر Galaxy Store وHONOR App Market وOPPO App Market وGetApps وPalm Store وV-Appstore. وتهدّد بتوسيع الحظر ليشمل تطبيقات من متاجر أخرى، منها المتاجر المستقلة مثل F-Droid، في موعد لم تحدّده من عام 2027."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "هل تشمل قيود ADV التطبيقات التي تُثبَّت مباشرةً (التحميل الجانبي)؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "لا تحظر ADV حاليًا التطبيقات التي تُثبّتها مباشرةً من الويب أو من مصادر أخرى، وهو ما يُعرف بالتحميل الجانبي. لكن Google أعلنت أنها ستبدأ في عام 2027 بحظر التطبيقات من كل المصادر، ويُفترض أن يشمل ذلك التطبيقات التي تُثبّتها مباشرةً على جهازك."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "ماذا سيحدث لتطبيقي المفضّل إذا لم يسجّل مطوّره لدى Google؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "إذا لم يرغب المطوّر في التسجيل لدى Google أو لم يستطع، فستحظر خدمات التحقّق في نظام أندرويد جميع تطبيقاته. وقد ثُبّتت هذه الخدمات سرًا على كل الأجهزة المعتمدة من أندرويد. لن تتمكّن من تثبيت التطبيق على جهازك، وإذا سبق أن ثبّتّه فلن تتمكّن من تثبيت تحديثاته، حتى التحديثات الأمنية بالغة الأهمية."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "هل يمكنني تعطيل ADV على جهازي؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "لا توجد طريقة معروفة لتعطيل خدمة التحقّق في أندرويد أو إلغاء تثبيتها بعد تفعيلها."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "هل يمكنني تجاوز ADV وتثبيت تطبيقات من مطوّرين غير مسجّلين؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "هناك إجراءات معقّدة تسمّيها Google ‏«Advanced Flow» قد تتيح لك تثبيت تطبيقات من مطوّرين غير مسجّلين لمدة محدودة. ومن بين العقبات أن عليك التصريح بأنك مطوّر والانتظار إلزاميًا لمدة 24 ساعة."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "أنا مطوّر. هل تنصحونني بالتسجيل لدى Google؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "ننصح المطوّرين بعدم التسجيل لأنه يُلزمك نهائيًا ببنود برنامج Google للمطوّرين وشروطه. ويمكن لشركة Google تغييرها كما تشاء بمرور الوقت، وهذا ما تفعله بالفعل، كما تغيّر رسومها وطرق إثبات الهوية الشخصية ومتطلبات تسجيل التطبيقات."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "لماذا تفرض Google إثبات هوية المطوّرين الآن؟"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  تقول Google إن المحتالين يضغطون على الناس لتثبيت تطبيقات تسرق أموالهم أو معلوماتهم الشخصية، وإن الأشخاص أنفسهم يستطيعون نشر تطبيق آخر بسرعة باسم مختلف كلما أُزيل تطبيق. وتزعم Google أن ربط التطبيقات بهويات مُثبَتة سيساعدها على التعرّف على من يكرّرون المخالفات وحظرهم.
+
+  تعارض حملة Keep Android Open منح شركة واحدة كل هذه السيطرة على طريقة مشاركة الناس لبرامجهم. فإثبات هوية المطوّر لا يخبرك بما سيفعله التطبيق ببياناتك.

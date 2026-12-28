@@ -73,7 +73,7 @@ If you are an app developer, _**do not sign up**_ for the early access program, 
 
 —— _It is only through developer acquiescence and capitulation that their takeover plan can possibly succeed._ ——
 
-Discourage fellow app developers and organizations from signing up to the program. Use community forums, social media, and blog posts to spread the message. Include the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) in your code to inform your app users. If you manage a web site, consider [adding the countdown banner](/banner) to the top of your page.
+Discourage fellow app developers and organizations from signing up to the program. Use community forums, social media, and blog posts to spread the message. Include the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) in your code to inform your app users. If you manage a web site, consider [adding the campaign banner](/banner) to the top of your page.
 
 If you are a Google employee or contractor of good conscience and have additional insight about the program, including planned technical implementation details or additional rationales for the program, please reach out to [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a _non-work_ machine and a _non-gmail_ account. Your information will be kept in strict confidence.
 
@@ -88,4 +88,4 @@ If you are a Google employee or contractor of good conscience and have additiona
 
 ### Web Site Owners: Show your support {#webmasters}
 
-[Add the countdown banner to your site](/banner) with a single `<script>` tag — no dependencies, 20 built-in localizations, fully customizable.
+[Add the campaign banner to your site](/banner) with a single `<script>` tag — no dependencies, 38 built-in localizations, fully customizable.

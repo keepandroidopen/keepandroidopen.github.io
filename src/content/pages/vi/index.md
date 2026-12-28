@@ -70,7 +70,7 @@ Nếu bạn là nhà phát triển ứng dụng, _**đừng đăng ký**_ chươ
 
 —— _Chỉ khi các nhà phát triển chấp nhận và tuân theo, kế hoạch kiểm soát này mới có thể thành công._ ——
 
-Hãy khuyến khích các nhà phát triển và tổ chức khác không tham gia chương trình này. Sử dụng diễn đàn cộng đồng, mạng xã hội và blog để lan truyền thông điệp. Thêm thư viện [FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) vào ứng dụng của mình để thông báo cho người dùng. Nếu bạn quản lý một trang web, hãy [thêm banner đếm ngược]banner) Ở đầu trang.
+Hãy khuyến khích các nhà phát triển và tổ chức khác không tham gia chương trình này. Sử dụng diễn đàn cộng đồng, mạng xã hội và blog để lan truyền thông điệp. Thêm thư viện [FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) vào ứng dụng của mình để thông báo cho người dùng. Nếu bạn quản lý một trang web, hãy [thêm banner chiến dịch]banner) Ở đầu trang.
 
 Nếu bạn là nhân viên hoặc nhà thầu của Google, có lương tâm và có thêm thông tin chi tiết về chương trình, bao gồm các chi tiết triển khai kỹ thuật dự kiến hoặc lý do bổ sung cho chương trình, vui lòng liên hệ với tôi [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) từ một máy tính _không phải của công ty_ và một tài khoản _không phải là Gmail_. Thông tin của bạn sẽ được giữ bí mật.
 
@@ -85,4 +85,4 @@ Nếu bạn là nhân viên hoặc nhà thầu của Google, có lương tâm v�
 
 ### Chủ website: Hãy thể hiện sự ủng hộ {#webmasters}
 
-[Thêm banner đếm ngược](/banner) vào trang web của bạn chỉ với một thẻ `<script>` — Không phụ thuộc thư viện, với hơn 20 ngôn ngữ, hoàn toàn có thể tùy chỉnh
+[Thêm banner chiến dịch](/banner) vào trang web của bạn chỉ với một thẻ `<script>` — Không phụ thuộc thư viện, với 38 ngôn ngữ, hoàn toàn có thể tùy chỉnh

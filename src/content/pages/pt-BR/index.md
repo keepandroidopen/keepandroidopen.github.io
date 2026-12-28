@@ -85,4 +85,4 @@ Se você é um funcionário ou prestador de serviços do Google com consciência
 
 ### Donos de Websites: Mostrem o seu apoio {#webmasters}
 
-[Adicione o banner de contagem regressiva ao seu site](/banner) com uma simples tag `<script>` — sem dependências, 20 localizações integradas, completamente customizável
+[Adicione o banner da campanha ao seu site](/banner) com uma simples tag `<script>` — sem dependências, 38 localizações integradas, completamente customizável

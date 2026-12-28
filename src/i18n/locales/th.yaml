@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Keep Android Open"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "รณรงค์เพื่อให้ Android ยังคงเป็นแพลตฟอร์มที่เปิดกว้างและอิสระสำหรับทุกคนในการพัฒนาแอป"
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android เริ่มจำกัดการติดตั้งแอปแล้ว · Google วางแผนขยายการตรวจสอบทั่วโลกในปี ค.ศ. 2027"
 # [en] contact_header: "Contact"
 contact_header: "ติดต่อ"
 # [en] contact_email: "Email"
@@ -65,21 +65,29 @@ open_letter_cta: "อ่านจดหมายเปิดผนึกขอ�
 # Meta
 
 # Hero
-# hero_lede: "Your phone is about to stop being yours."
-# hero_countdown_label: "days until lockdown"
-# hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
-# hero_kicker: "Every app and every device, worldwide, with no opt-out."
+# Machine translation (LLM). Needs native-speaker review.
+hero_lede: "อีกไม่นานโทรศัพท์ของคุณจะไม่ใช่ของคุณอีกต่อไป"
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Android จะกลายเป็นแพลตฟอร์มปิดในปี 2027"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "ปิดแบนเนอร์"
+# Machine translation (LLM). Needs native-speaker review.
+hero_sub: "ตั้งแต่ปี 2027[*](FAQ_URL) เป็นต้นไป การอัปเดตที่ Google ส่งมาแบบเงียบ ๆ โดยไม่ได้รับความยินยอมจากผู้ใช้จะ**ปิดกั้นแอป Android ทุกแอป** ที่นักพัฒนาไม่ได้ลงทะเบียนกับ Google ลงนามในสัญญาของ Google จ่ายค่าธรรมเนียม และมอบเอกสารยืนยันตัวตนที่ออกโดยรัฐให้กับ Google"
+# Machine translation (LLM). Needs native-speaker review.
+hero_kicker: "ทุกแอป ทุกอุปกรณ์ ทั่วโลก โดยไม่มีสิทธิ์ปฏิเสธ"
 
 # What Google is doing
 # what_heading: "What Google is doing"
-# what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "การยืนยันตัวตนนักพัฒนาแอป Android (ADV) ตรวจว่าแอปที่คุณต้องการติดตั้งลงทะเบียนโดยนักพัฒนาที่ผ่านการยืนยันตัวตนแล้วหรือไม่"
 # what_registration: "Registration requires:"
 # what_req_fee: "Paying a fee to Google"
 # what_req_terms: "Agreeing to Google's Terms and Conditions"
 # what_req_id: "Surrendering your government-issued identification"
 # what_req_signing: "Providing evidence of your private signing key"
 # what_req_appids: "Listing all current and all future application identifiers"
-# what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "คุณควรเป็นผู้ตัดสินใจว่าจะเชื่อถือแอปใดบนโทรศัพท์ของคุณเอง"
 
 # Who this hurts
 # impact_heading: "Who this hurts"
@@ -143,7 +151,6 @@ open_letter_cta: "อ่านจดหมายเปิดผนึกขอ�
 # act_dev_resist: "Google's plan only works if developers comply. Don't."
 # act_dev_talk: "Talk other developers and organizations out of signing up."
 # act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
-# act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
 # act_google_heading: "Google employees"
 # act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
 
@@ -234,7 +241,8 @@ open_letter_cta: "อ่านจดหมายเปิดผนึกขอ�
 # footer_get_involved: "Get involved"
 # footer_take_action: "Take action & resources"
 # footer_open_letter: "Open letter"
-# footer_add_banner: "Add countdown banner"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "เพิ่มแบนเนอร์ในเว็บไซต์ของคุณ"
 # footer_sign_petition: "Sign the petition"
 # footer_contact: "Contact"
 # footer_report_issues: "Report site issues"
@@ -247,7 +255,50 @@ open_letter_cta: "อ่านจดหมายเปิดผนึกขอ�
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "คำถามที่พบบ่อย"
-faq_description: "คำถามที่พบบ่อยเกี่ยวกับโปรแกรมยืนยันตัวตนนักพัฒนา Android ของ Google และการล็อกดาวน์แอปที่กำลังจะมาถึง"
-faq_intro: "คำตอบสำหรับคำถามที่พบบ่อยเกี่ยวกับโปรแกรมยืนยันตัวตนนักพัฒนา Android ของ Google และการล็อกดาวน์แอป เราจะขยายเนื้อหาในหน้านี้ต่อไปเรื่อยๆ ตามสถานการณ์ที่คืบหน้า"
-faq_q_datechange: "เหตุใดวันเริ่มล็อกดาวน์จึงเปลี่ยนจากเดือนกันยายน 2026 เป็นเดือนมกราคม 2027?"
-faq_a_datechange: "เดิมทีมีการระบุว่าการล็อกดาวน์จะเริ่มต้นในเดือนกันยายน 2026 ในสี่ประเทศแรก แต่ภายหลังได้มีการปรับปรุงให้จำกัดการเริ่มใช้งานในระยะแรกไว้เฉพาะรายชื่อร้านค้าแอป Android บางแห่งเท่านั้น ซึ่งไม่รวมถึง F-Droid นั่นหมายความว่าการเริ่มบังคับใช้ในเดือนกันยายนจะ**ไม่**ส่งผลกระทบต่อ F-Droid เองหรือแอปใดๆ ที่ติดตั้งผ่าน F-Droid ส่วนวันที่ที่การล็อกดาวน์จะเริ่มส่งผลกระทบต่อผู้ใช้ F-Droid นั้นยังไม่มีการประกาศออกมา เราจะอัปเดตหน้านี้อยู่เสมอเมื่อได้รับรายละเอียดกำหนดการใหม่ๆ ที่แจ้งเข้ามา สำหรับรายละเอียดเพิ่มเติม โปรดดู[คำถามที่พบบ่อยเกี่ยวกับการยืนยันตัวตนนักพัฒนาของ Google](https://developer.android.com/developer-verification/guides/faq#general)"
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "ตรวจสอบล่าสุด"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "เอกสารอ้างอิง"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "การยืนยันตัวตนนักพัฒนาแอป Android คืออะไร"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "ช่วงปลายปี 2025 Google ประกาศมาตรการปิดกั้นผ่านการยืนยันตัวตนนักพัฒนาแอป Android (Android Developer Verification (ADV)) โดยมีเป้าหมายเพื่อป้องกันไม่ให้ติดตั้งแอปบนอุปกรณ์ที่ผ่านการรับรอง Android หากนักพัฒนาไม่ได้ลงทะเบียนตนเองและแอปไว้ในระบบทะเบียนกลางของ Google"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "ADV จะส่งผลต่อฉันเมื่อไร"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Google เริ่มบังคับใช้ ADV ในเดือนกันยายน 2026 เฉพาะกับแอปที่ติดตั้งผ่านร้านค้าไม่กี่แห่งที่คัดเลือกไว้ และเฉพาะในบราซิล อินโดนีเซีย สิงคโปร์ และไทยเท่านั้น Google ขู่ว่าจะขยายการปิดกั้นให้ครอบคลุมทุกแอปจากทุกแหล่งทั่วโลกในปี 2027 แต่ยังไม่ได้ระบุวันที่แน่นอน"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "อุปกรณ์ที่ผ่านการรับรอง Android คืออะไร"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "โทรศัพท์หรืออุปกรณ์อื่นจะใช้ชื่อ “Android™” ได้ก็ต่อเมื่อเป็นไปตามข้อกำหนดของโครงการรับรอง Android ของ Google ซึ่งเป็นเงื่อนไขที่ต้องผ่านก่อนจึงจะมี Google Play Store และบริการอื่น ๆ เช่น Google Mobile Services ได้ หากโทรศัพท์ของคุณมี Google Play Store ก็มีแนวโน้มว่าผ่านการรับรอง Android แล้ว การปิดกั้นนี้จะไม่กระทบระบบปฏิบัติการอื่นที่พัฒนาจาก AOSP เช่น LineageOS, GrapheneOS และ /e/OS"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ADV ส่งผลต่อร้านแอปใดบ้าง"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "ปัจจุบันร้านที่มีการบังคับใช้ ADV ได้แก่ Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store และ V-Appstore Google ขู่ว่าจะขยายการปิดกั้นไปยังแอปจากร้านอื่น ๆ รวมถึงร้านอิสระอย่าง F-Droid ในปี 2027 โดยยังไม่ระบุวัน"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "ADV ส่งผลต่อแอปที่ติดตั้งโดยตรง (“sideloading”) หรือไม่"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "ขณะนี้ ADV ไม่ได้ปิดกั้นแอปที่ติดตั้งโดยตรงจากเว็บหรือแหล่งอื่น ซึ่งมักเรียกกันว่า “sideloading” แต่ Google ระบุว่าจะเริ่มปิดกั้นแอปจากทุกแหล่งในปี 2027 ซึ่งคาดว่าจะรวมถึงแอปที่คุณติดตั้งโดยตรงบนอุปกรณ์ด้วย"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "จะเกิดอะไรขึ้นกับแอปโปรดของฉันหากนักพัฒนาไม่ลงทะเบียนกับ Google"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "หากนักพัฒนาไม่เต็มใจหรือไม่สามารถลงทะเบียนกับ Google ได้ บริการตรวจสอบของระบบ Android จะปิดกั้นแอปทั้งหมดของนักพัฒนารายนั้น บริการเหล่านี้ถูกแอบติดตั้งไว้แล้วในอุปกรณ์ทุกเครื่องที่ผ่านการรับรอง Android คุณจะติดตั้งแอปบนอุปกรณ์ไม่ได้ และหากติดตั้งไว้แล้วก็จะติดตั้งอัปเดตไม่ได้ แม้แต่การอัปเดตความปลอดภัยที่สำคัญอย่างยิ่ง"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "มีวิธีปิด ADV บนอุปกรณ์ของฉันไหม"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "ขณะนี้ยังไม่มีใครทราบวิธีปิดหรือถอนการติดตั้งบริการตรวจสอบของ Android หลังจากเปิดใช้งานแล้ว"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "มีวิธีข้าม ADV เพื่อติดตั้งแอปจากนักพัฒนาที่ไม่ได้ลงทะเบียนไหม"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "ขั้นตอนที่ซับซ้อนซึ่ง Google เรียกว่า “Advanced Flow” อาจช่วยให้คุณติดตั้งแอปจากนักพัฒนาที่ไม่ได้ลงทะเบียนได้ในช่วงเวลาจำกัด นอกจากอุปสรรคอื่น ๆ แล้ว คุณต้องประกาศตัวว่าเป็นนักพัฒนาและจำเป็นต้องรอ 24 ชั่วโมง"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "ฉันเป็นนักพัฒนา ควรลงทะเบียนกับ Google ไหม"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "เราแนะนำให้นักพัฒนาไม่ลงทะเบียน เพราะการลงทะเบียนจะผูกมัดคุณกับข้อกำหนดและเงื่อนไขของโครงการนักพัฒนาของ Google โดยไม่อาจเพิกถอนได้ Google สามารถเปลี่ยนเงื่อนไขเหล่านี้ได้ตามอำเภอใจเมื่อเวลาผ่านไปและก็ทำเช่นนั้นจริง เช่นเดียวกับอัตราค่าธรรมเนียม วิธีการยืนยันตัวตน และข้อกำหนดในการลงทะเบียนแอป"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "ทำไม Google ถึงบังคับให้นักพัฒนายืนยันตัวตนในตอนนี้"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Google บอกว่ามิจฉาชีพกดดันให้คนติดตั้งแอปที่ขโมยเงินหรือข้อมูลส่วนบุคคล และเมื่อแอปหนึ่งถูกนำออก คนกลุ่มเดิมก็สามารถเผยแพร่อีกแอปในชื่อใหม่ได้อย่างรวดเร็ว Google อ้างว่าการเชื่อมโยงแอปกับตัวตนที่ผ่านการยืนยันแล้วจะช่วยให้ระบุและปิดกั้นผู้กระทำผิดซ้ำได้
+
+  Keep Android Open คัดค้านการให้บริษัทเพียงแห่งเดียวมีอำนาจควบคุมวิธีที่ผู้คนแบ่งปันซอฟต์แวร์ของตนมากขนาดนี้ การยืนยันตัวตนของนักพัฒนาบอกคุณไม่ได้ว่าแอปจะทำอะไรกับข้อมูลของคุณ

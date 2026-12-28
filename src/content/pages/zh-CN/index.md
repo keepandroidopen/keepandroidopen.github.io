@@ -69,7 +69,7 @@ open_letter_cta: "阅读我们反对安卓开发者验证计划的公开信"
 
 —— _只有在开发商的默许下，他们的邪恶计划才会得逞_ ——
 
-阻止其他应用程序开发人员还有组织注册该计划。你可以通过论坛、社交媒体和博客文章来传播该信息。可将[FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn)包含在你的代码来通知你的应用用户。 如果您是网站所有者, 考虑在您的页面顶部 [添加倒计时横幅](/banner)。
+阻止其他应用程序开发人员还有组织注册该计划。你可以通过论坛、社交媒体和博客文章来传播该信息。可将[FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn)包含在你的代码来通知你的应用用户。 如果您是网站所有者, 考虑在您的页面顶部 [添加活动横幅](/banner)。
 
 如果你是一名有心的Google正式员工或合同工，并且对该计划有更多了解，包括计划中的技术实施细节或该计划实施的其他缘由，请通过一台 _非工作_ 设备和 _非 Gmail_ 账户与[tips@keepandroidopen.org](mailto:tips@keepandroidopen.org)联系。你的信息将被严格保密。
 
@@ -84,4 +84,4 @@ open_letter_cta: "阅读我们反对安卓开发者验证计划的公开信"
 
 ### 网站所有者：展现出你的支持！ {#webmasters}
 
-用单个`<script>`标签[给你的网站添加倒计时横幅](/banner)  — 无需依赖, 有20种语言支持，可高度定制
+用单个`<script>`标签[给你的网站添加活动横幅](/banner)  — 无需依赖, 有38种语言支持，可高度定制
