@@ -4,7 +4,7 @@
  * Loads per-locale YAML files from src/i18n/locales/{locale}.yaml,
  * falling back to English for any missing key.
  *
- * All values are processed through marked.parseInline() so that
+ * Most values are processed through marked.parseInline() so that
  * markdown in locale strings (bold, italic, links) is converted to
  * HTML at load time.  A small set of keys that are used as plain text
  * (meta attributes, social-media share messages) are left raw.
@@ -15,7 +15,7 @@
  *   t.hero_lede  // French if available, English otherwise
  */
 
-import { markdownify } from '../config';
+import { markdownify, renderAnswer } from '../config';
 
 // Eagerly import all locale YAML files via Vite's glob import (sync).
 // Each module default-exports the parsed YAML object.
@@ -30,9 +30,12 @@ const enStrings = loadLocale('en');
 
 /** Keys that must stay as raw text (used in HTML attributes or as
  *  plain-text social-media messages, not rendered with set:html). */
-const RAW_KEYS = new Set(['title', 'description']);
+const RAW_KEYS = new Set([
+  'title', 'description', 'rollout_status', 'banner_close',
+  'footer_add_banner', 'hero_kicker', 'what_intro',
+]);
 function isRawKey(key: string): boolean {
-  return RAW_KEYS.has(key) || key.startsWith('social_callout_');
+  return RAW_KEYS.has(key) || key.startsWith('faq_q_') || key.startsWith('social_callout_');
 }
 
 /**
@@ -57,7 +60,10 @@ export function getLandingStrings(locale: string = 'en'): Record<string, string>
     merged = { ...enStrings, ...localeStrings };
   }
   return Object.fromEntries(
-    Object.entries(merged).map(([k, v]) => [k, isRawKey(k) ? v : markdownify(v)])
+    Object.entries(merged).map(([k, v]) => {
+      if (k.startsWith('faq_a_')) return [k, renderAnswer(v)];
+      return [k, isRawKey(k) ? v : markdownify(v)];
+    })
   );
 }
 

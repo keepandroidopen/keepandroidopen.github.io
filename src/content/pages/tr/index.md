@@ -73,7 +73,7 @@ Bir uygulama geliştiricisiyseniz erken erişim programına _**kayıt olmayın**
 
 —— _Bu ele geçirme planı ancak geliştiricilerin boyun eğip teslim olmasıyla başarıya ulaşabilir._ ——
 
-Diğer uygulama geliştiricilerini ve kuruluşları programa kaydolmaktan vazgeçirin. Mesajı yaymak için topluluk forumlarını, sosyal medyayı ve blog yazılarını kullanın. Uygulamanızın kullanıcılarını bilgilendirmek için kodunuza [FreeDroidWarn kütüphanesini](https://github.com/woheller69/FreeDroidWarn) ekleyin. Bir web siteniz varsa sayfanızın en üstüne [geri sayım banner'ını eklemeyi](/banner) düşünün.
+Diğer uygulama geliştiricilerini ve kuruluşları programa kaydolmaktan vazgeçirin. Mesajı yaymak için topluluk forumlarını, sosyal medyayı ve blog yazılarını kullanın. Uygulamanızın kullanıcılarını bilgilendirmek için kodunuza [FreeDroidWarn kütüphanesini](https://github.com/woheller69/FreeDroidWarn) ekleyin. Bir web siteniz varsa sayfanızın en üstüne [kampanya banner'ını eklemeyi](/banner) düşünün.
 
 Vicdan sahibi bir Google çalışanı ya da yükleniciyseniz ve program hakkında planlanan teknik ayrıntılar veya programın diğer gerekçeleri gibi ek bilgilere sahipseniz, lütfen _iş için kullanmadığınız_ bir cihazdan ve _Gmail olmayan_ bir hesaptan [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) adresine yazın. Bilgileriniz kesinlikle gizli tutulacaktır.
 
@@ -88,4 +88,4 @@ Vicdan sahibi bir Google çalışanı ya da yükleniciyseniz ve program hakkınd
 
 ### Web sitesi sahipleri: Desteğinizi gösterin {#webmasters}
 
-Tek bir `<script>` etiketiyle [geri sayım banner'ını sitenize ekleyin](/banner). Bağımlılığı yoktur, 20 dilde yerleşik çevirisi vardır ve tamamen özelleştirilebilir.
+Tek bir `<script>` etiketiyle [kampanya banner'ını sitenize ekleyin](/banner). Bağımlılığı yoktur, 38 dilde yerleşik çevirisi vardır ve tamamen özelleştirilebilir.

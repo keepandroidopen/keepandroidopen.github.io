@@ -41,26 +41,31 @@
 
 # Meta
 title: "Android-i Açıq Saxla"
-description: "Telefonunuz tezliklə sizə məxsus olmayacaq. 2027-ci ildə Google, tərtibatçısı onlarda qeydiyyatdan keçməmiş hər bir Android tətbiqini bloklayacaq."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android-də məhdudiyyətlər artıq tətbiq olunur · Google 2027-ci ildə yoxlamaları bütün dünyaya yaymağı planlaşdırır"
 
 # Hero
 hero_lede: "Telefonunuz tezliklə sizə məxsus olmayacaq."
-hero_countdown_label: "qapanmaya qalan günlər"
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Android 2027-ci ildə qapalı platformaya çevriləcək"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Banneri bağla"
 hero_sub: >-
   2027-ci ildən başlayaraq[*](FAQ_URL), Google tərəfindən icazəsiz şəkildə göndərilən səssiz bir yeniləmə, tərtibatçısı Google-da qeydiyyatdan keçməmiş, müqavilə imzalamamış, ödəniş etməmiş və hökumət tərəfindən verilmiş şəxsiyyət vəsiqəsini təqdim etməmiş **hər bir Android tətbiqini bloklayacaq**.
 hero_kicker: "İmtina imkanı olmadan, bütün dünyada hər bir tətbiq və hər bir cihaz."
 
 # What Google is doing
 what_heading: "Google nə edir"
-what_intro: >-
-  2025-ci ilin avqustunda Google yeni bir tələb [elan etdi](https://developer.android.com/developer-verification): 2027-ci ildən etibarən, **hər bir Android tətbiq tərtibatçısı mərkəzi olaraq Google-da qeydiyyatdan keçməlidir**, əks halda onların proqram təminatı heç bir cihaza quraşdırıla bilməz. Təkcə Play Store tətbiqləri deyil: bütün tətbiqlər. Bura dostlar arasında paylaşılan, [F-Droid](https://f-droid.org) vasitəsilə yayılan, həvəskarlar tərəfindən şəxsi istifadə üçün yaradılan tətbiqlər də daxildir. Müstəqil tərtibatçılar, kilsə və icma qrupları və həvəskarlar eyni dərəcədə öz proqram təminatlarını inkişaf etdirmək və yaymaq imkanından məhrum ediləcəklər.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Android tərtibatçılarının yoxlanması (ADV) quraşdırmaq istədiyiniz tətbiqin təsdiqlənmiş tərtibatçı tərəfindən qeydiyyata alınıb-alınmadığını müəyyən edir."
 what_registration: "Qeydiyyat tələb edir:"
 what_req_fee: "Google-a rüsum ödəməyi"
 what_req_terms: "Google-un Şərtləri və Qaydaları ilə razılaşmağı"
 what_req_id: "Hökumət tərəfindən verilmiş şəxsiyyət vəsiqənizi təqdim etməyi"
 what_req_signing: "Şəxsi imza açarınızın (signing key) sübutunu təqdim etməyi"
 what_req_appids: "Bütün cari və gələcək tətbiq identifikatorlarını sadalamağı"
-what_pullquote: "Əgər tərtibatçı qaydalara əməl etməsə, onun tətbiqləri bütün dünyada hər bir Android cihazında səssizcə bloklanır."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Telefonunuzda hansı tətbiqlərə etibar edəcəyinizə özünüz qərar verməlisiniz."
 
 # Who this hurts
 impact_heading: "Bu kimə zərər verir"
@@ -147,8 +152,6 @@ act_dev_resist: "Google-un planı yalnız tərtibatçılar tabe olduqda işləyi
 act_dev_talk: "Digər tərtibatçıları və təşkilatları qeydiyyatdan keçməməyə inandırın."
 act_dev_warn: >-
   İstifadəçiləri xəbərdar etmək üçün tətbiqlərinizə [FreeDroidWarn kitabxanasını](https://github.com/woheller69/FreeDroidWarn) əlavə edin.
-act_dev_banner: >-
-  Veb-sayt idarə edirsiniz? [Geri sayım bannerini əlavə edin.](/banner)
 act_google_heading: "Google işçiləri üçün"
 act_google_text: >-
   Əgər proqramın texniki tətbiqi və ya daxili əsaslandırılması barədə nəsə bilirsinizsə, *işdən kənar* bir maşından və *Gmail olmayan* bir hesabdan [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) ünvanı ilə əlaqə saxlayın. Tam məxfilik təmin edilir.
@@ -310,8 +313,8 @@ footer_get_involved: "İştirak edin"
 footer_take_action: "Fəaliyyət və resurslar"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Açıq məktub"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Geri sayım banneri əlavə edin"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Banneri saytınıza əlavə edin"
 # [en] footer_faq: "FAQ"
 footer_faq: "Tez-tez verilən suallar"
 # [en] footer_sign_petition: "Sign the petition"
@@ -347,19 +350,53 @@ open_letter_cta: "Android Tərtibatçılarının Yoxlanılması proqramına qar�
 
 # FAQ page
 # The FAQ is rendered from an ordered list of question/answer pairs. To add a new
-# entry, add a slug to `faqSlugs` in src/layouts/Faq.astro and define matching
+# entry, add a slug to `faqItems` in src/layouts/Faq.astro and define matching
 # `faq_q_<slug>` and `faq_a_<slug>` keys here (and in each locale file).
 faq_title: "Tez-tez verilən suallar"
-faq_description: "Google-un Android tərtibatçılarının yoxlanılması proqramı və tətbiqlərə qoyulacaq məhdudiyyətlərlə bağlı tez-tez verilən suallar."
-faq_intro: "Google-un Android tərtibatçılarının yoxlanılması proqramı və tətbiqlərə qoyulacaq məhdudiyyətlərlə bağlı ən çox verilən suallara cavablar. Vəziyyət inkişaf etdikcə bu səhifəni yeni məlumatlarla genişləndirəcəyik."
-faq_q_datechange: "Məhdudiyyətlərin tətbiq olunacağı tarix niyə 2026-cı ilin sentyabrından 2027-ci ilin yanvarına dəyişdirildi?"
-faq_a_datechange: >-
-  Məhdudiyyətlərin ilk olaraq 2026-cı ilin sentyabrında ilkin olaraq müəyyən edilmiş
-  dörd ölkədə tətbiq olunmağa başlayacağı bildirilmişdi. Sonradan ilkin mərhələnin
-  yalnız Android tətbiq mağazalarının müəyyən edilmiş siyahısına şamil ediləcəyi
-  açıqlanıb və bu siyahıya F-Droid daxil deyil. Bu o deməkdir ki, sentyabr ayında
-  başlanacaq tətbiqetmə F-Droid-in özünə və F-Droid vasitəsilə quraşdırılmış
-  tətbiqlərə təsir GÖSTƏRMƏYƏCƏK. Məhdudiyyətlərin F-Droid istifadəçilərinə təsir
-  etməyə başlayacağı tarix hələ açıqlanmayıb. Bizə təqdim edilən yeni zaman
-  cədvəli ilə bağlı məlumatları bu səhifədə yeniləyəcəyik. Ətraflı məlumat üçün
-  [Google-un tərtibatçıların yoxlanılması ilə bağlı tez-tez verilən suallar səhifəsinə](https://developer.android.com/developer-verification/guides/faq#general) baxın.
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Son yoxlama"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Mənbələr"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Android tərtibatçılarının yoxlanması nədir?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Google 2025-ci ilin sonunda Android tərtibatçılarının yoxlanması (Android Developer Verification (ADV)) çərçivəsində bloklama tətbiq edəcəyini açıqladı. Məqsəd özlərini və tətbiqlərini Google-un mərkəzi reyestrində qeydiyyatdan keçirməyən tərtibatçıların tətbiqlərinin Android sertifikatlı cihazlara quraşdırılmasının qarşısını almaqdır."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "ADV mənə nə vaxt təsir edəcək?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Google 2026-cı ilin sentyabrında yalnız Braziliya, İndoneziya, Sinqapur və Tailandda seçilmiş bir neçə mağazadan quraşdırılan tətbiqlər üçün ADV-ni məcburi etdi. Google 2027-ci ildə bloklamanı bütün dünyada bütün mənbələrdən gələn tətbiqlərə şamil etməklə hədələyir, lakin hələ dəqiq tarix bildirməyib."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Android sertifikatlı cihaz nədir?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Telefon və ya başqa cihaz yalnız Google-un Android sertifikatlaşdırma proqramının tələblərinə cavab verdikdə “Android™” adını daşıya bilər. Bu, Google Play Store və Google Mobile Services kimi digər xidmətlərin olması üçün ilkin şərtdir. Telefonunuzda Google Play Store varsa, çox güman ki, Android sertifikatı var. Bloklama LineageOS, GrapheneOS və /e/OS kimi AOSP əsasında yaradılmış digər əməliyyat sistemlərinə təsir etməyəcək."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "ADV hansı tətbiq mağazalarına təsir edir?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Hazırda Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store və V-Appstore mağazalarında ADV məcburidir. Google 2027-ci ildə hələ açıqlanmayan bir tarixdə F-Droid kimi müstəqil mağazalar da daxil olmaqla digər mağazalardan gələn tətbiqləri də bloklamaqla hədələyir."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "ADV birbaşa quraşdırılan tətbiqlərə də təsir edirmi (“sideloading”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Hazırda ADV internetdən və ya başqa mənbələrdən birbaşa quraşdırılan tətbiqləri bloklamır. Buna adətən “sideloading” deyirlər. Lakin Google 2027-ci ildə bütün mənbələrdən gələn tətbiqləri bloklamağa başlayacağını bildirib. Ehtimal ki, cihazınıza birbaşa quraşdırılan tətbiqlər də buraya daxildir."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Tərtibatçı Google-da qeydiyyatdan keçməsə, sevimli tətbiqimə nə olacaq?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Tərtibatçı Google-da qeydiyyatdan keçmək istəməsə və ya bunu edə bilməsə, Android-in yoxlama sistem xidmətləri onun bütün tətbiqlərini bloklayacaq. Bu xidmətlər artıq bütün Android sertifikatlı cihazlara gizlicə quraşdırılıb. Tətbiqi cihazınıza quraşdıra bilməyəcəksiniz. Artıq quraşdırmısınızsa, hətta vacib təhlükəsizlik yeniləmələri də daxil olmaqla heç bir yeniləmə quraşdıra bilməyəcəksiniz."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Cihazımda ADV-ni söndürə bilərəmmi?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Android-in yoxlama xidməti aktivləşdirildikdən sonra onu söndürməyin və ya silməyin məlum yolu yoxdur."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "ADV-dən yan keçib qeydiyyatsız tərtibatçıların tətbiqlərini quraşdıra bilərəmmi?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Google-un “Advanced Flow” adlandırdığı mürəkkəb prosedur məhdud müddətə qeydiyyatsız tərtibatçıların tətbiqlərini quraşdırmağa imkan verə bilər. Digər maneələrlə yanaşı, özünüzü tərtibatçı elan etməli və mütləq 24 saat gözləməlisiniz."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Tərtibatçıyam. Google-da qeydiyyatdan keçməliyəmmi?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Qeydiyyatı məsləhət görmürük, çünki bu, sizi Google-un tərtibatçı proqramının şərtlərinə geri dönməz şəkildə bağlayır. Google həmin şərtləri, eləcə də tariflərini, şəxsiyyəti müəyyənləşdirmə üsullarını və tətbiqlərin qeydiyyatı tələblərini zamanla öz istədiyi kimi dəyişə bilər və dəyişir."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Google niyə tərtibatçıların yoxlanmasını məhz indi məcburi edir?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Google deyir ki, dələduzlar insanlara təzyiq göstərərək pul və ya şəxsi məlumat oğurlayan tətbiqlər quraşdırmağa vadar edirlər. Bir tətbiq silinəndə həmin şəxslər tez bir zamanda başqa adla yeni tətbiq buraxa bilirlər. Google iddia edir ki, tətbiqləri təsdiqlənmiş şəxsiyyətlərlə əlaqələndirmək təkrar qayda pozanları tanımağa və bloklamağa kömək edəcək.
+
+  Keep Android Open insanların proqramlarını necə paylaşmasına tək bir şirkətin bu qədər nəzarət etməsinə qarşıdır. Tərtibatçının şəxsiyyətini yoxlamaq tətbiqin məlumatlarınızla nə edəcəyini sizə demir.

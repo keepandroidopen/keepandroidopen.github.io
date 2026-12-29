@@ -61,7 +61,7 @@ Pokud jste vývojáři aplikací, _**nepřihlašujte se**_ do programu včasnéh
 
 —— _Jen s tichým souhlasem vývojářů může jejich plán uspět._ ——
 
-Zkuste přimět své spřízněné vývojáře a organizace, aby se nepřihlašovali do tohoto programu. Využijte komunitní fóra, sociální sítě a články na blozích k rozšíření této zprávy. Zahrňte [knihovnu FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) do své aplikace, abyste informovali její uživatele. Pokud spravujete web, zvažte [přidání banneru s odpočítáváním](/banner) do horní část stránky.
+Zkuste přimět své spřízněné vývojáře a organizace, aby se nepřihlašovali do tohoto programu. Využijte komunitní fóra, sociální sítě a články na blozích k rozšíření této zprávy. Zahrňte [knihovnu FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) do své aplikace, abyste informovali její uživatele. Pokud spravujete web, zvažte [přidání banneru kampaně](/banner) do horní část stránky.
 
 Pokud jste zaměstnancem nebo smluvním partnerem Googlu s dobrým svědomím a máte další informace o programu, včetně plánovaných technických detailů implementace nebo dalších důvodů pro program, kontaktujte prosím [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) z počítače, který _není pracovní_, a z účtu, který _není Gmail_. Vaše informace budou přísně důvěrné.
 
@@ -76,4 +76,4 @@ Pokud jste zaměstnancem nebo smluvním partnerem Googlu s dobrým svědomím a 
 
 ### Majitelé webových stránek: Projevte svou podporu {#webmasters}
 
-[Přidejte banner s odpočítáváním na svůj web](/banner) pomocí jediného tagu `<script>` — bez závislostí, s 20 vestavěnými lokalizacemi, plně přizpůsobitelný.
+[Přidejte banner kampaně na svůj web](/banner) pomocí jediného tagu `<script>` — bez závislostí, s 38 vestavěnými lokalizacemi, plně přizpůsobitelný.

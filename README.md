@@ -25,9 +25,15 @@ npm run dev
 
 The site should run locally and be browsable at [http://localhost:4321/](http://localhost:4321/).
 
-## Translations Needed!
+## Writing for Keep Android Open
+
+Follow the [Google developer documentation style guide](https://developers.google.com/style) for site copy. Write for someone who wants to know what happens when they install an app. Give the answer first, explain technical terms when you need them, and link to the source for policy details. Distinguish changes that have taken effect from plans Google has announced. Keep quotations in the author's words.
+
+## Translations
 
 All translatable strings live in YAML files under [`src/i18n/locales/`](https://github.com/keepandroidopen/keepandroidopen.github.io/tree/main/src/i18n/locales/). The English source is [`en.yaml`](https://github.com/keepandroidopen/keepandroidopen.github.io/blob/main/src/i18n/locales/en.yaml).
+
+The rollout banner changes when the announced policy changes. Update `rollout_status` and `banner_close` in the locale files and the [Mongolian embed](src/i18n/banner/mn.yaml). Run `python3 generate_banner.py` with PyYAML installed to refresh the standalone [banner](public/banner.js). CI checks that the generated messages match. The [FAQ layout](src/layouts/Faq.astro) holds the source links and the last review date (`reviewed`, in `YYYY-MM-DD` format). Rollout dates are part of the FAQ answers in the locale files, so update them there and change `reviewed` when you recheck the sources.
 
 ### Updating an existing translation
 

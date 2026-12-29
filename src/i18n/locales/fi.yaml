@@ -33,8 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Keep Android Open"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Kannatamme Androidia vapaana, avoimena alustana, jolle kaikki voivat rakentaa sovelluksia."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Androidin rajoitukset ovat jo alkaneet · Google suunnittelee maailmanlaajuista käyttöönottoa vuonna 2027"
 # [en] contact_header: "Contact"
 contact_header: "Yhteys"
 # [en] contact_email: "Email"
@@ -65,21 +65,29 @@ open_letter_cta: "Lue avoin kirjeemme, jossa vastustamme Android-kehittäjien va
 # Meta
 
 # Hero
-# hero_lede: "Your phone is about to stop being yours."
-# hero_countdown_label: "days until lockdown"
-# hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
-# hero_kicker: "Every app and every device, worldwide, with no opt-out."
+# Machine translation (LLM). Needs native-speaker review.
+hero_lede: "Pian puhelimesi ei enää ole omasi."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Androidista tulee suljettu alusta vuonna 2027"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Sulje banneri"
+# Machine translation (LLM). Needs native-speaker review.
+hero_sub: "Vuodesta 2027[*](FAQ_URL) alkaen Googlen ilman käyttäjien suostumusta asentama huomaamaton päivitys **estää jokaisen Android-sovelluksen**, jonka kehittäjä ei ole rekisteröitynyt Googlelle, allekirjoittanut sen sopimusta, maksanut vaadittua maksua ja luovuttanut viranomaisen myöntämää henkilötodistusta."
+# Machine translation (LLM). Needs native-speaker review.
+hero_kicker: "Jokainen sovellus ja jokainen laite kaikkialla maailmassa, ilman mahdollisuutta kieltäytyä."
 
 # What Google is doing
 # what_heading: "What Google is doing"
-# what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Android-kehittäjien vahvistus (ADV) tarkistaa, onko vahvistettu kehittäjä rekisteröinyt sovelluksen, jonka haluat asentaa."
 # what_registration: "Registration requires:"
 # what_req_fee: "Paying a fee to Google"
 # what_req_terms: "Agreeing to Google's Terms and Conditions"
 # what_req_id: "Surrendering your government-issued identification"
 # what_req_signing: "Providing evidence of your private signing key"
 # what_req_appids: "Listing all current and all future application identifiers"
-# what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Sinun kuuluu itse päättää, mihin sovelluksiin luotat omassa puhelimessasi."
 
 # Who this hurts
 # impact_heading: "Who this hurts"
@@ -143,7 +151,6 @@ open_letter_cta: "Lue avoin kirjeemme, jossa vastustamme Android-kehittäjien va
 # act_dev_resist: "Google's plan only works if developers comply. Don't."
 # act_dev_talk: "Talk other developers and organizations out of signing up."
 # act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
-# act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
 # act_google_heading: "Google employees"
 # act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
 
@@ -234,7 +241,8 @@ open_letter_cta: "Lue avoin kirjeemme, jossa vastustamme Android-kehittäjien va
 # footer_get_involved: "Get involved"
 # footer_take_action: "Take action & resources"
 # footer_open_letter: "Open letter"
-# footer_add_banner: "Add countdown banner"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Lisää banneri sivustollesi"
 # footer_sign_petition: "Sign the petition"
 # footer_contact: "Contact"
 # footer_report_issues: "Report site issues"
@@ -247,7 +255,50 @@ open_letter_cta: "Lue avoin kirjeemme, jossa vastustamme Android-kehittäjien va
 # FAQ page
 footer_faq: "UKK"
 faq_title: "Usein kysytyt kysymykset"
-faq_description: "Usein kysytyt kysymykset Googlen Android-kehittäjien vahvistusohjelmasta ja tulevasta sovelluslukituksesta."
-faq_intro: "Vastauksia yleisiin kysymyksiin Googlen Android-kehittäjien vahvistusohjelmasta ja sovelluslukituksesta. Laajennamme tätä sivua tilanteen kehittyessä."
-faq_q_datechange: "Miksi lukituksen päivämäärä muuttui syyskuusta 2026 tammikuuhun 2027?"
-faq_a_datechange: "Lukituksen ilmoitettiin alun perin alkavan syyskuussa 2026 neljässä ensimmäisessä maassa. Sittemmin sitä on päivitetty rajaamaan ensimmäinen käyttöönotto tiettyyn joukkoon Android-sovelluskauppoja, joihin F-Droid ei kuulu. Tämä tarkoittaa, että syyskuun aktivointi EI vaikuta itse F-Droidiin eikä mihinkään F-Droidin kautta asennettuun sovellukseen. Päivämäärää, jolloin lukitus alkaa vaikuttaa F-Droidin käyttäjiin, ei ole vielä julkaistu. Pidämme tämän sivun ajan tasalla kaikista uusista aikataulutiedoista, joita saamme. Lisätietoja on [Googlen kehittäjävahvistuksen UKK-sivulla](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Tarkistettu"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Lähteet"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Mitä Android-kehittäjien vahvistus tarkoittaa?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Google ilmoitti loppuvuodesta 2025 Android-kehittäjien vahvistukseen (Android Developer Verification (ADV)) perustuvasta estosta. Sen tarkoitus on estää sovellusten asennus Android-sertifioiduille laitteille, jos kehittäjä ei ole rekisteröinyt itseään ja sovelluksiaan Googlen keskitettyyn rekisteriin."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Milloin ADV vaikuttaa minuun?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Syyskuussa 2026 Google alkoi vaatia ADV-vahvistusta muutamasta valitusta sovelluskaupasta asennetuilta sovelluksilta ja vain Brasiliassa, Indonesiassa, Singaporessa ja Thaimaassa. Google uhkaa laajentaa eston vuonna 2027 maailmanlaajuisesti kaikkiin sovelluksiin lähteestä riippumatta, mutta ei ole vielä ilmoittanut tarkkaa päivää."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Mikä on Android-sertifioitu laite?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Puhelimesta tai muusta laitteesta saa käyttää nimeä ”Android™” vain, jos se täyttää Googlen Android-sertifiointiohjelman vaatimukset. Sertifiointi on edellytys Google Play Kaupalle ja muille palveluille, kuten Google Mobile Services -palveluille. Jos puhelimessasi on Google Play Kauppa, se on luultavasti Android-sertifioitu. Esto ei koske muita AOSP-pohjaisia käyttöjärjestelmiä, kuten LineageOS:ää, GrapheneOS:ää ja /e/OS:ää."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Mitä sovelluskauppoja ADV koskee?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Tällä hetkellä ADV:tä sovelletaan seuraaviin kauppoihin: Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store ja V-Appstore. Google uhkaa ulottaa eston myös muiden kauppojen, kuten riippumattoman F-Droidin, sovelluksiin vielä määrittelemättömänä ajankohtana vuonna 2027."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Koskeeko ADV suoraan asennettuja sovelluksia (”sideloading”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Tällä hetkellä ADV ei estä sovellusten asentamista suoraan verkosta tai muista lähteistä. Tästä käytetään usein nimitystä ”sideloading”. Google on kuitenkin ilmoittanut, että se alkaa vuonna 2027 estää sovelluksia kaikista lähteistä. Tämä koskee oletettavasti myös suoraan laitteelle asennettuja sovelluksia."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Mitä suosikkisovellukselleni tapahtuu, jos kehittäjä ei rekisteröidy Googlelle?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Jos kehittäjä ei halua tai voi rekisteröityä Googlelle, Androidin vahvistuspalvelut estävät kaikki hänen sovelluksensa. Nämä järjestelmäpalvelut on jo asennettu salaa kaikkiin Android-sertifioituihin laitteisiin. Et voi asentaa sovellusta laitteellesi. Jos olet jo asentanut sen, et voi asentaa päivityksiä, edes kriittisiä tietoturvapäivityksiä."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Voinko poistaa ADV:n käytöstä laitteellani?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Tiedossa ei ole keinoa poistaa Androidin vahvistuspalvelua käytöstä tai laitteelta sen aktivoinnin jälkeen."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Voinko kiertää ADV:n ja asentaa rekisteröitymättömien kehittäjien sovelluksia?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Googlen nimellä ”Advanced Flow” kutsuma monimutkainen menettely saattaa sallia rekisteröitymättömien kehittäjien sovellusten asentamisen rajatuksi ajaksi. Muiden esteiden lisäksi sinun on ilmoittauduttava kehittäjäksi ja odotettava pakolliset 24 tuntia."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Olen kehittäjä. Kannattaako minun rekisteröityä Googlelle?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Emme suosittele sitä, sillä rekisteröityessäsi sitoudut peruuttamattomasti Googlen kehittäjäohjelman ehtoihin. Google voi muuttaa niitä ajan mittaan mielensä mukaan ja tekeekin niin. Sama koskee hinnastoa, henkilöllisyyden tarkistusmenetelmiä ja sovellusten rekisteröintivaatimuksia."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Miksi Google vaatii kehittäjien vahvistusta juuri nyt?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Googlen mukaan huijarit painostavat ihmisiä asentamaan sovelluksia, jotka varastavat rahaa tai henkilötietoja. Kun sovellus poistetaan, samat ihmiset voivat nopeasti julkaista toisen eri nimellä. Google väittää, että sovellusten yhdistäminen vahvistettuihin henkilöllisyyksiin auttaa tunnistamaan ja estämään toistuvat väärinkäyttäjät.
+
+  Keep Android Open vastustaa sitä, että yksi yritys saa näin paljon valtaa päättää, miten ihmiset jakavat ohjelmistojaan. Kehittäjän henkilöllisyyden vahvistaminen ei kerro, mitä sovellus tekee tiedoillasi.

@@ -3,35 +3,34 @@
 
 # Meta
 title: "Keep Android Open"
-description: "Your phone is about to stop being yours. In 2027, Google will block every Android app whose developer hasn't registered with them."
+description: "Google plans to expand Android developer verification worldwide in 2027. Find out how the checks affect the apps you install and update."
 
 # Hero
 hero_lede: "Your phone is about to stop being yours."
-hero_countdown_label: "days until lockdown"
+rollout_status: "Android will become a locked-down platform in 2027"
+banner_close: "Close banner"
 hero_sub: >-
   Starting in 2027[*](FAQ_URL), a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID.
 hero_kicker: "Every app and every device, worldwide, with no opt-out."
 
 # What Google is doing
 what_heading: "What Google is doing"
-what_intro: >-
-  In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting in 2027, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software.
-what_registration: "Registration requires:"
-what_req_fee: "Paying a fee to Google"
-what_req_terms: "Agreeing to Google's Terms and Conditions"
-what_req_id: "Surrendering your government-issued identification"
-what_req_signing: "Providing evidence of your private signing key"
-what_req_appids: "Listing all current and all future application identifiers"
-what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
+what_intro: "When you install or update an app, your phone can check whether its developer has registered it with Google."
+what_registration: "For a full distribution account, Google asks developers to do the following."
+what_req_fee: "Pay a registration fee."
+what_req_terms: "Agree to Google’s terms of service."
+what_req_id: "Verify their identity with a government-issued ID."
+what_req_signing: "Show that they control the key they use to sign the app."
+what_req_appids: "Register each app’s unique identifier, called its package name."
+what_pullquote: "You should decide which apps you trust on your own phone."
 
 # Who this hurts
 impact_heading: "Who this hurts"
 impact_you_heading: "You"
 impact_you_p1: "You bought an Android phone because Google told you it was open. You could install what you wanted, and that was the deal."
-impact_you_p2: >-
-  Google is now rewriting that deal, retroactively, on hardware you already own. After the update lands, you can only run software that Google has pre-approved. On your phone: *your* property, that *you* paid for.
+impact_you_p2: "Google can change how you install apps on a phone you already own. If you trust a developer who hasn’t registered, you may have to wait 24 hours before you can install their app."
 impact_dev_heading: "Independent developers"
-impact_dev_p1: "A teenager's first app, a volunteer's privacy tool, or a company's confidential internal beta. It doesn't matter. In 2027, none of these can be installed without Google's blessing."
+impact_dev_p1: "A developer who publishes a privacy tool under a pseudonym may have good reason to keep their identity private. If they choose to skip registration, their users face extra steps to install the app and get updates."
 impact_dev_p2: >-
   [F-Droid](https://f-droid.org), home to thousands of free and open-source Android apps, has called this an ["existential" threat](https://f-droid.org/en/2025/09/29/google-developer-registration-decree.html). Cory Doctorow calls it ["Darth Android"](https://pluralistic.net/2025/09/01/fulu/).
 impact_gov_heading: "Governments & civil society"
@@ -109,8 +108,6 @@ act_dev_resist: "Google's plan only works if developers comply. Don't."
 act_dev_talk: "Talk other developers and organizations out of signing up."
 act_dev_warn: >-
   Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users.
-act_dev_banner: >-
-  Run a website? [Add the countdown banner.](/banner)
 act_google_heading: "Google employees"
 act_google_text: >-
   If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed.
@@ -206,7 +203,7 @@ spread_label_facebook: "Facebook"
 footer_get_involved: "Get involved"
 footer_take_action: "Take action & resources"
 footer_open_letter: "Open letter"
-footer_add_banner: "Add countdown banner"
+footer_add_banner: "Add the banner to your site"
 footer_faq: "FAQ"
 footer_sign_petition: "Sign the petition"
 footer_contact: "Contact"
@@ -227,18 +224,31 @@ open_letter_cta: "Read our open letter opposing the Android Developer Verificati
 
 # FAQ page
 # The FAQ is rendered from an ordered list of question/answer pairs. To add a new
-# entry, add a slug to `faqSlugs` in src/layouts/Faq.astro and define matching
+# entry, add a slug to `faqItems` in src/layouts/Faq.astro and define matching
 # `faq_q_<slug>` and `faq_a_<slug>` keys here (and in each locale file).
-faq_title: "Frequently Asked Questions"
-faq_description: "Frequently asked questions about Google's Android developer verification program and the coming app lockdown."
-faq_intro: "Answers to common questions about Google's Android developer verification program and the app lockdown. We will keep expanding this page as the situation develops."
-faq_q_datechange: "Why did the lockdown date change from September 2026 to January 2027?"
-faq_a_datechange: >-
-  The lockdown was initially stated to start in September 2026 in four initial
-  countries. It has since been updated to limit the initial rollout to a specific
-  list of Android app stores, which does not include F-Droid. This means that the
-  activation in September will NOT affect F-Droid itself or any apps installed
-  through F-Droid. The date at which the lockdown will start impacting F-Droid
-  users is not yet published. We will keep this page updated with any new timeline
-  details that we are given. For more details, see
-  [Google's developer verification FAQ](https://developer.android.com/developer-verification/guides/faq#general).
+faq_title: "Android developer verification FAQ"
+faq_reviewed: "Last reviewed"
+faq_references: "References"
+faq_q_verification: "What is Android Developer Verification?"
+faq_a_verification: "The Android Developer Verification (ADV) lockdown was announced by Google in late 2025. It is designed to block the installation of apps on Android-certified devices from developers who have not registered themselves and their apps centrally with Google."
+faq_q_datechange: "When will ADV affect me?"
+faq_a_datechange: "ADV started being enforced in September 2026 for apps installed through a select few app stores, and only in a narrow set of countries (Brazil, Indonesia, Singapore, and Thailand). Google threatens to expand this lockdown globally and for all apps from all sources in 2027, but they have not yet provided a specific date for exactly when they will broaden their enforcement."
+faq_q_certification: "What is an Android certified device?"
+faq_a_certification: "A phone or device may only call itself \"Android™\" if it adheres to Google's Android certification program, which is a prerequisite for having the Google Play Store and other services, such as Google Mobile Services. If your phone has the Google Play Store on it, then it is probably an Android certified device. Other AOSP-derived operating systems, such as LineageOS, GrapheneOS, and /e/OS, will be unaffected by the lockdown."
+faq_q_stores: "Which app stores does ADV affect?"
+faq_a_stores: "The stores for which ADV is currently being enforced are the Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store, and V-Appstore. Google threatens to expand their lockdown to block apps from other stores, including independent stores like F-Droid, on some unspecified date in 2027."
+faq_q_sideloading: "Does ADV affect apps that are installed directly (\"sideloaded\")?"
+faq_a_sideloading: "Currently ADV is not blocking apps that are installed directly from the web or other sources (which is colloquially referred to as \"sideloading\"), but Google has stated that they will start blocking apps from all sources in 2027, which presumably included apps installed directly on your device."
+faq_q_updates: "What happens to my favorite app if the developer does not register with Google?"
+faq_a_updates: "If a developer is unwilling or unable to register themselves with Google, then all their apps will be blocked by the Android verifier system services, which has already been clandestinely installed on all Android certified devices. You will be unable to install the app on your device, and if you already have it installed, you will be unable to install updates to the app, including critical security updates."
+faq_q_disable: "Is there any way to disable ADV on my device?"
+faq_a_disable: "There is no known way to disable or uninstall the Android verifier service once it has been activated."
+faq_q_bypass: "Is there any way to bypass ADV and install apps from unregistered developers?"
+faq_a_bypass: "There is a complex process that Google calls the \"Advanced Flow\" which may enable installing applications from unregistered developers for a limited time. It involves declaring yourself as a developer and waiting a mandatory 24 hours, along with other hurdles."
+faq_q_developers: "I am a developer. Should I register with Google?"
+faq_a_developers: "We recommend against developers registering themselves with Google, as it irrevocably binds you to their developer program terms and conditions, which they can (and do) change arbitrarily over time, along with their fee schedule, personal identification mechanisms, and application registration requirements."
+faq_q_why: "Why is Google forcing developer verification now?"
+faq_a_why: |-
+  Google says scammers pressure people into installing apps that steal money or personal information, and that when one app gets removed, the same people can quickly release another under a different name. Google purports that linking apps to verified identities will help it recognize and block repeat offenders.
+
+  Keep Android Open opposes giving any one company that much control over how people share their software. Verifying a developer's identity cannot tell you what an app will do with your data.

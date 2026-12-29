@@ -33,9 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Αφήστε το Android ανοιχτό"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: >-
-  Το κινητό σου δε θα σου ανήκει πια. Το 2027, η Google θα μπλοκάρει κάθε εφαρμογή Android της οποίας ο προγραμματιστής δεν έχει εγγραφεί στη πλατφόρμα τους.
+# Machine translation (LLM). Needs native-speaker review.
+description: "Το κλείδωμα του Android έχει αρχίσει · Η Google σχεδιάζει παγκόσμια επέκταση το 2027"
 # [en] contact_header: "Contact"
 contact_header: "Επικοινωνία"
 # [en] contact_email: "Email"
@@ -56,11 +55,11 @@ site_copyright: "**Πνευματικά δικαιώματα:** Κανένα. Α
 open_letter_cta: "Διαβάστε την ανοιχτή επιστολή μας κατά του προγράμματος επαλήθευσης προγραμματιστών Android"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Το κινητό σου σύντομα δεν θα σου ανήκει πια."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "μέρες μέχρι το lockdown"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Το Android θα γίνει κλειστή πλατφόρμα το 2027"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Κλείσιμο πλαισίου"
 hero_sub: "Από το 2027[*](FAQ_URL), μια αθόρυβη αναβάθμιση, που θα εγκαταστήσει η Google χωρίς συναίνεση, θα **μπλοκάρει κάθε εφαρμογή Android** της οποίας ο προγραμματιστής δεν έχει εγγραφεί στην Google, δεν έχει υπογράψει το συμβόλαιο της, δεν έχει πληρώσει και δεν έχει παραδώσει κρατικό έγγραφο ταυτοπροσωπίας."
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Κάθε εφαρμογή και κάθε συσκευή, παγκοσμίως, χωρίς δυνατότητα άρνησης."
 # [en] what_heading: "What Google is doing"
 what_heading: "Τι κάνει η Google"
@@ -76,8 +75,8 @@ what_req_id: "Παράδοση κρατικού εγγράφου ταυτοπρ�
 what_req_signing: "Παροχή αποδείξης για το ιδιωτικό κλειδί ψηφιακών υπογραφών"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Απαρίθμηση όλων τον τωρινών και μελλοντικών αναγνωριστικών της εφαρμογής"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "Αν ένας προγραμματιστής δεν συμμορφωθεί, οι εφαρμογές του μπλοκάρονται αθόρυβα σε όλες τις συσκευές Android παγκοσμίως."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Εσείς πρέπει να αποφασίζετε ποιες εφαρμογές εμπιστεύεστε στο τηλέφωνό σας."
 # [en] voices_heading: "What they're saying"
 voices_heading: "Τι λένε"
 # [en] voices_press: "Tech press"
@@ -136,8 +135,8 @@ footer_get_involved: "Εμπλέξου"
 footer_take_action: "Ενεργοποιήσου & σχετικό υλικό"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Ανοιχτή Επιστολή"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Πρόσθεσε το banner αντίστροφης μέτρησης"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Προσθέστε το μπάνερ στον ιστότοπό σας"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Υπέγραψε το αίτημα"
 # [en] footer_contact: "Contact"
@@ -152,8 +151,8 @@ footer_languages: "Αγγλικά (+ 30 γλώσσες)"
 footer_help_translate: "Βοήθησε με την μετάφραση"
 
 # What Google is doing
-# what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: "Τον Αύγουστο του 2025, η Google [ανακοίνωσε](https://developer.android.com/developer-verification) μία νέα προϋπόθεση: από το 2027, **κάθε προγραμματιστής εφαρμογών Android θα πρέπει να εγγραφεί κεντρικά στη Google** προτού το λογισμικό του μπορέσει να εγκατασταθεί σε οποιαδήποτε συσκευή. Όχι μόνο εφαρμογές του Play Store: Όλες οι εφαρμογές. Αυτό περιλαμβάνει εφαρμογές που μοιράζονται φίλοι μεταξύ τους, εφαρμογές που διανέμονται μέσω του [F-Droid](https://f-droid.org), εφαρμογές φτιαγμένες από ερασιτέχνες για προσωπική χρήση. Ανεξάρτητοι προγραμματιστές, θρησκευτικές και κοινωνικές ομάδες, καθώς και ερασιτέχνες, θα στερηθούν τη δυνατότητα να αναπτύσσουν και να διανέμουν το λογισμικό τους."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Η επαλήθευση προγραμματιστών Android (ADV) ελέγχει αν ένας επαληθευμένος προγραμματιστής έχει καταχωρίσει την εφαρμογή που θέλετε να εγκαταστήσετε."
 # Who this hurts
 # impact_heading: "Who this hurts"
 impact_heading: "Ποιοί βλάπτονται"
@@ -269,8 +268,6 @@ act_dev_resist: "Το σχέδιο της Google δουλεύει μόνο εά�
 act_dev_talk: "Πείσε κι άλλους προγραμματιστές και οργανισμούς να μην εγγραφούν ούτε αυτοί."
 # act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: "Πρόσθεσε την [βιβλιοθήκη FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) στις εφαρμογές σου για να προειδοποιήσεις τους χρήστες."
-# act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: "Διαχειρίζεσαι μία ιστοσελίδα; [Πρόσθεσε το banner αντίστροφης μέτρησης.](/banner)"
 # act_google_heading: "Google employees"
 act_google_heading: "Εργαζόμενοι της Google"
 # act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -389,7 +386,50 @@ social_callout_facebook_10: "Από μαθητές ή φοιτητές που δ
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Συχνές Ερωτήσεις"
-faq_description: "Συχνές ερωτήσεις σχετικά με το πρόγραμμα επαλήθευσης προγραμματιστών Android της Google και το επερχόμενο lockdown των εφαρμογών."
-faq_intro: "Απαντήσεις σε συχνές ερωτήσεις σχετικά με το πρόγραμμα επαλήθευσης προγραμματιστών Android της Google και το lockdown των εφαρμογών. Θα συνεχίσουμε να επεκτείνουμε αυτή τη σελίδα καθώς εξελίσσεται η κατάσταση."
-faq_q_datechange: "Γιατί άλλαξε η ημερομηνία του lockdown από τον Σεπτέμβριο του 2026 στον Ιανουάριο του 2027;"
-faq_a_datechange: "Αρχικά είχε ανακοινωθεί ότι το lockdown θα ξεκινούσε τον Σεπτέμβριο του 2026 σε τέσσερις αρχικές χώρες. Έκτοτε, έχει επικαιροποιηθεί ώστε να περιοριστεί η αρχική κυκλοφορία σε μια συγκεκριμένη λίστα καταστημάτων εφαρμογών Android, η οποία δεν περιλαμβάνει το F-Droid. Αυτό σημαίνει ότι η ενεργοποίηση τον Σεπτέμβριο ΔΕΝ θα επηρεάσει το ίδιο το F-Droid ούτε καμία εφαρμογή που έχει εγκατασταθεί μέσω του F-Droid. Η ημερομηνία κατά την οποία το lockdown θα αρχίσει να επηρεάζει τους χρήστες του F-Droid δεν έχει ακόμη δημοσιευτεί. Θα κρατάμε αυτή τη σελίδα ενημερωμένη με κάθε νέα λεπτομέρεια σχετικά με το χρονοδιάγραμμα που θα μας δίνεται. Για περισσότερες λεπτομέρειες, δείτε τις [Συχνές Ερωτήσεις της Google για την επαλήθευση προγραμματιστών](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Τελευταίος έλεγχος"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Πηγές"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Τι είναι η επαλήθευση προγραμματιστών Android;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Στα τέλη του 2025 η Google ανακοίνωσε τον αποκλεισμό εφαρμογών μέσω της επαλήθευσης προγραμματιστών Android (Android Developer Verification (ADV)). Στόχος είναι να εμποδίζεται η εγκατάσταση εφαρμογών σε πιστοποιημένες συσκευές Android, αν οι προγραμματιστές δεν έχουν καταχωρίσει τον εαυτό τους και τις εφαρμογές τους στο κεντρικό μητρώο της Google."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Πότε θα με επηρεάσει η ADV;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Τον Σεπτέμβριο του 2026 η Google άρχισε να επιβάλλει την ADV για εφαρμογές από λίγα επιλεγμένα καταστήματα και μόνο στη Βραζιλία, την Ινδονησία, τη Σιγκαπούρη και την Ταϊλάνδη. Η Google απειλεί να επεκτείνει τον αποκλεισμό παγκοσμίως το 2027 σε όλες τις εφαρμογές από κάθε πηγή, χωρίς να έχει δώσει ακόμη συγκεκριμένη ημερομηνία."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Τι είναι μια πιστοποιημένη συσκευή Android;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Ένα τηλέφωνο ή άλλη συσκευή μπορεί να φέρει την ονομασία «Android™» μόνο αν πληροί τους όρους του προγράμματος πιστοποίησης Android της Google. Αυτό αποτελεί προϋπόθεση για να διαθέτει το Google Play Store και άλλες υπηρεσίες όπως οι Google Mobile Services. Αν το τηλέφωνό σας έχει το Google Play Store, πιθανότατα είναι πιστοποιημένο. Ο αποκλεισμός δεν θα επηρεάσει άλλα λειτουργικά συστήματα που βασίζονται στο AOSP, όπως τα LineageOS, GrapheneOS και /e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Ποια καταστήματα εφαρμογών επηρεάζει η ADV;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Η ADV επιβάλλεται σήμερα στα Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store και V-Appstore. Η Google απειλεί να αποκλείσει και εφαρμογές από άλλα καταστήματα, μεταξύ των οποίων ανεξάρτητα καταστήματα όπως το F-Droid, σε απροσδιόριστη ημερομηνία μέσα στο 2027."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Επηρεάζει η ADV τις εφαρμογές που εγκαθίστανται απευθείας («sideloading»);"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Προς το παρόν η ADV δεν αποκλείει εφαρμογές που εγκαθιστάτε απευθείας από τον ιστό ή άλλες πηγές (το λεγόμενο «sideloading»). Η Google όμως δήλωσε ότι το 2027 θα αρχίσει να αποκλείει εφαρμογές από όλες τις πηγές. Αυτό πιθανότατα περιλαμβάνει και όσες εγκαθιστάτε απευθείας στη συσκευή σας."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Τι θα γίνει με την αγαπημένη μου εφαρμογή αν ο προγραμματιστής δεν εγγραφεί στην Google;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Αν ο προγραμματιστής δεν θέλει ή δεν μπορεί να εγγραφεί στην Google, οι υπηρεσίες επαλήθευσης του συστήματος Android θα αποκλείσουν όλες τις εφαρμογές του. Οι υπηρεσίες αυτές έχουν ήδη εγκατασταθεί κρυφά σε όλες τις πιστοποιημένες συσκευές Android. Δεν θα μπορείτε να εγκαταστήσετε την εφαρμογή και, αν την έχετε ήδη, δεν θα μπορείτε να εγκαταστήσετε ενημερώσεις, ούτε καν κρίσιμες ενημερώσεις ασφαλείας."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Μπορώ να απενεργοποιήσω την ADV στη συσκευή μου;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Δεν υπάρχει γνωστός τρόπος απενεργοποίησης ή απεγκατάστασης της υπηρεσίας επαλήθευσης Android μετά την ενεργοποίησή της."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Μπορώ να παρακάμψω την ADV και να εγκαταστήσω εφαρμογές μη εγγεγραμμένων προγραμματιστών;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Μια περίπλοκη διαδικασία που η Google ονομάζει «Advanced Flow» ενδέχεται να σας επιτρέψει για περιορισμένο χρόνο να εγκαθιστάτε εφαρμογές μη εγγεγραμμένων προγραμματιστών. Μεταξύ άλλων εμποδίων, πρέπει να δηλώσετε ότι είστε προγραμματιστής και να περιμένετε υποχρεωτικά 24 ώρες."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Είμαι προγραμματιστής. Να εγγραφώ στην Google;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Συνιστούμε να μην εγγραφείτε, γιατί η εγγραφή σάς δεσμεύει αμετάκλητα στους όρους του προγράμματος προγραμματιστών της Google. Η Google μπορεί να τους αλλάζει αυθαίρετα με τον καιρό και το κάνει, όπως και με τις χρεώσεις, τις μεθόδους ταυτοποίησης και τις απαιτήσεις καταχώρισης εφαρμογών."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Γιατί επιβάλλει τώρα η Google την επαλήθευση προγραμματιστών;"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Η Google λέει ότι απατεώνες πιέζουν τον κόσμο να εγκαταστήσει εφαρμογές που κλέβουν χρήματα ή προσωπικά στοιχεία. Όταν αποσύρεται μια εφαρμογή, οι ίδιοι άνθρωποι μπορούν γρήγορα να κυκλοφορήσουν άλλη με διαφορετικό όνομα. Η Google ισχυρίζεται ότι η σύνδεση των εφαρμογών με επαληθευμένες ταυτότητες θα τη βοηθήσει να εντοπίζει και να αποκλείει τους υπότροπους.
+
+  Η πρωτοβουλία Keep Android Open αντιτίθεται στο να έχει μία εταιρεία τόσο μεγάλο έλεγχο στον τρόπο με τον οποίο οι άνθρωποι μοιράζονται το λογισμικό τους. Η επαλήθευση της ταυτότητας ενός προγραμματιστή δεν σας λέει τι θα κάνει μια εφαρμογή με τα δεδομένα σας.

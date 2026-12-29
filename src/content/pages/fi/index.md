@@ -94,7 +94,7 @@ Ilmaise vastustuksesi muiden sovelluskehittäjien ja organisaatioiden rekisterö
 kohtaan. Käytä yhteisöfoorumeita, sosiaalista mediaa ja blogikirjoituksia levittääksesi
 viestiä. Sisällytä [FreeDroidWarn-kirjasto](https://github.com/woheller69/FreeDroidWarn)
 koodiisi välittääksesi tietoa sovellustesi käyttäjille. Jos hallinnoit verkkosivustoa,
-harkitse [laskuribannerin lisäämistä](/banner) sivusi yläosaan.
+harkitse [kampanjabannerin lisäämistä](/banner) sivusi yläosaan.
 
 Jos olet huolestunut Googlen työntekijä tai urakoitsija ja sinulla on lisätietoja tästä
 ohjelmasta, kuten suunnitelluista teknisista yksityiskohdista tai lisäperusteluista,
@@ -120,5 +120,5 @@ _työkonetta_ ja _gmail-tiliä_ käyttämättä. Tietosi pidetään ehdottoman l
 
 ### Verkkosivustojen omistajat: osoittakaa tukenne {#webmasters}
 
-[Lisää laskuribanneri sivustollesi](/banner) yhdellä `<script>`-tagilla — ei
-riippuvuuksia, 20 sisäänrakennettua lokalisointia, täysin muokattavissa.
+[Lisää kampanjabanneri sivustollesi](/banner) yhdellä `<script>`-tagilla — ei
+riippuvuuksia, 38 sisäänrakennettua lokalisointia, täysin muokattavissa.

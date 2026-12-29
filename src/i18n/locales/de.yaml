@@ -40,24 +40,20 @@
 
 # [en] title: "Keep Android Open"
 title: "Keep Android Open"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Dein Smartphone wird bald nicht mehr Dir gehören. Im Jahr 2027 wird Google alle Android-Apps sperren, deren Entwickler sich nicht bei Google registriert haben."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Android wird bereits eingeschränkt · Google plant die weltweite Einführung für 2027"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "Dein Handy wird bald nicht mehr dir gehören."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "Tage bis zum Lockdown"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Android wird 2027 zu einer geschlossenen Plattform"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Banner schließen"
 hero_sub: "Ab 2027[*](FAQ_URL) wird ein stilles Update von Google ohne Zustimmung der Nutzer **alle Android-Apps blockieren**, deren Entwickler sich nicht bei Google registriert, ihren Vertrag nicht unterzeichnet und nicht bezahlt haben."
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Jede App und jedes Gerät, weltweit, ohne Möglichkeit des Widerspruchs."
 # [en] what_heading: "What Google is doing"
 what_heading: "Was Google tut"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: >-
-  Im August 2025 hat Google eine neue Bedingung [angekündigt](https://developer.android.com/developer-verification): ab 2027 **muss sich jeder Android-App-Entwickler
-  zentral bei Google anmelden**, bevor seine oder ihre Software auf irgend einem Gerät installiert werden kann. Nicht nur Apps aus dem Play Store: alle Apps. Das beinhaltet auch Apps, die
-  unter Freunden geteilt werden, die über [F-Droid](https://f-droid.org) verteilt werden, die von Hobbyisten zur persönlichen Verwendung entwickelt werden. Unabhängige Entwickler,
-  Kirchen- und Gemeinschaftsgruppen sowie Hobbyisten werden gleichermaßen von der Entwicklung und der Weitergabe ihrer Software ausgeschlossen.
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Die Android-Entwicklerverifizierung (ADV) prüft, ob die App, die du installieren möchtest, von einem verifizierten Entwickler registriert wurde."
 # [en] what_registration: "Registration requires:"
 what_registration: "Für die Registrierung ist folgendes erforderlich:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -70,8 +66,8 @@ what_req_id: "Abgabe des amtlichen Ausweises"
 what_req_signing: "Nachweis des privaten Signaturschlüssels"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Auflistung aller aktuellen und zukünftigen App-Bezeichner"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "Wenn ein Entwickler sich nicht daran hält, werden seine Apps stillschweigend auf allen Android-Geräten weltweit gesperrt."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Du solltest selbst entscheiden, welchen Apps du auf deinem Telefon vertraust."
 # [en] impact_heading: "Who this hurts"
 impact_heading: "Wen trifft das?"
 # [en] impact_you_heading: "You"
@@ -225,9 +221,6 @@ act_dev_talk: "Halte andere Entwickler und Organisationen davon ab, sich anzumel
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: >-
   Füge die [FreeDroidWarn-Bibliothek](https://github.com/woheller69/FreeDroidWarn) zu deinen Apps hinzu, um Benutzer zu warnen.
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: >-
-  Du hast eine Website? [Füge den Countdown-Banner hinzu.](/banner)
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Mitarbeiter von Google"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -372,8 +365,8 @@ footer_get_involved: "Mach mit"
 footer_take_action: "Maßnahmen ergreifen & Ressourcen nutzen"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Offener Brief"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Countdown-Banner hinzufügen"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Banner auf deiner Website einbinden"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Petition unterschreiben"
 # [en] footer_contact: "Contact"
@@ -417,7 +410,50 @@ social_callout_linkedin_10: "Während Google daran arbeitet, seine Rolle als Gat
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Häufig gestellte Fragen"
-faq_description: "Häufig gestellte Fragen zu Googles Android-Entwicklerverifizierungsprogramm und der bevorstehenden App-Sperrung."
-faq_intro: "Antworten auf häufige Fragen zu Googles Android-Entwicklerverifizierungsprogramm und der App-Sperrung. Wir werden diese Seite laufend erweitern, während sich die Lage weiterentwickelt."
-faq_q_datechange: "Warum wurde das Datum der Sperrung von September 2026 auf Januar 2027 verschoben?"
-faq_a_datechange: "Ursprünglich hieß es, dass die Sperrung im September 2026 in vier ersten Ländern beginnen sollte. Inzwischen wurde dies aktualisiert, sodass die anfängliche Einführung auf eine bestimmte Liste von Android-App-Stores beschränkt wird, zu der F-Droid nicht gehört. Das bedeutet, dass die Aktivierung im September F-Droid selbst oder über F-Droid installierte Apps NICHT betrifft. Das Datum, ab dem die Sperrung F-Droid-Nutzer betreffen wird, wurde noch nicht veröffentlicht. Wir werden diese Seite mit allen neuen Details zum Zeitplan, die uns mitgeteilt werden, aktuell halten. Weitere Einzelheiten findest Du in [Googles FAQ zur Entwicklerverifizierung](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Zuletzt geprüft"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Quellen"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Was ist die Android-Entwicklerverifizierung?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Ende 2025 kündigte Google die Sperre durch die Android-Entwicklerverifizierung (Android Developer Verification (ADV)) an. Sie soll auf Android-zertifizierten Geräten die Installation von Apps verhindern, deren Entwickler sich und ihre Apps nicht zentral bei Google registriert haben."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Wann betrifft mich ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Seit September 2026 setzt Google ADV für Apps aus einigen ausgewählten App-Stores durch, zunächst nur in Brasilien, Indonesien, Singapur und Thailand. Google droht, die Sperre 2027 weltweit auf alle Apps aus sämtlichen Quellen auszuweiten. Einen genauen Termin hat Google bisher nicht genannt."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Was ist ein Android-zertifiziertes Gerät?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Ein Smartphone oder anderes Gerät darf sich nur „Android™“ nennen, wenn es die Anforderungen von Googles Android-Zertifizierungsprogramm erfüllt. Das ist Voraussetzung für den Google Play Store und andere Dienste wie die Google Mobile Services. Ist der Google Play Store auf deinem Smartphone installiert, ist es wahrscheinlich Android-zertifiziert. Andere auf AOSP basierende Betriebssysteme wie LineageOS, GrapheneOS und /e/OS bleiben von der Sperre verschont."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Welche App-Stores betrifft ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Derzeit gilt ADV für Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store und V-Appstore. Google droht, die Sperre 2027 zu einem noch unbekannten Zeitpunkt auf Apps aus weiteren Stores auszuweiten, auch aus unabhängigen Stores wie F-Droid."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Betrifft ADV auch direkt installierte Apps („Sideloading“)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Derzeit blockiert ADV keine Apps, die du direkt aus dem Internet oder anderen Quellen installierst (oft „Sideloading“ genannt). Google hat jedoch angekündigt, ab 2027 Apps aus allen Quellen zu blockieren. Das schließt vermutlich auch Apps ein, die du direkt auf deinem Gerät installierst."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Was passiert mit meiner Lieblings-App, wenn sich der Entwickler nicht bei Google registriert?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Will oder kann sich ein Entwickler nicht bei Google registrieren, blockieren die Android-Systemdienste zur Verifizierung alle seine Apps. Diese Dienste wurden bereits heimlich auf allen Android-zertifizierten Geräten installiert. Du kannst die App dann nicht mehr installieren. Hast du sie schon auf deinem Gerät, kannst du keine Updates mehr installieren, auch keine kritischen Sicherheitsupdates."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Kann ich ADV auf meinem Gerät deaktivieren?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Es ist keine Möglichkeit bekannt, den Android-Verifizierungsdienst nach der Aktivierung zu deaktivieren oder zu deinstallieren."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Kann ich ADV umgehen und Apps von nicht registrierten Entwicklern installieren?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "Mit einem komplizierten Verfahren, das Google „Advanced Flow“ nennt, kannst du möglicherweise für begrenzte Zeit Apps von nicht registrierten Entwicklern installieren. Neben anderen Hürden musst du dich als Entwickler ausgeben und eine vorgeschriebene Wartezeit von 24 Stunden einhalten."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Ich entwickle Apps. Sollte ich mich bei Google registrieren?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Wir raten davon ab. Mit der Registrierung bindest du dich unwiderruflich an die Bedingungen von Googles Entwicklerprogramm. Google kann diese Bedingungen nach Belieben ändern und tut das auch. Dasselbe gilt für die Gebühren, die Verfahren zur Identitätsprüfung und die Anforderungen an die App-Registrierung."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Warum erzwingt Google gerade jetzt die Entwicklerverifizierung?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Laut Google drängen Betrüger Menschen dazu, Apps zu installieren, die Geld oder persönliche Daten stehlen. Sobald eine App entfernt wird, können dieselben Personen schnell eine andere unter einem neuen Namen veröffentlichen. Google behauptet, durch die Verknüpfung von Apps mit geprüften Identitäten Wiederholungstäter besser erkennen und sperren zu können.
+
+  Keep Android Open lehnt es ab, einem einzigen Unternehmen so viel Kontrolle darüber zu geben, wie Menschen ihre Software weitergeben. Die Identität eines Entwicklers zu prüfen, sagt dir nicht, was eine App mit deinen Daten macht.

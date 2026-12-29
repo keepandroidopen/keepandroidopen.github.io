@@ -33,9 +33,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Panatilihing Bukas ang Android"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: >-
-  Isinusulong ang Android bilang isang libre at bukas na plataporma kung saan kahit sino ay maaaring lumikha ng mga app.
+# Machine translation (LLM). Needs native-speaker review.
+description: "Nagsimula na ang paghihigpit sa Android · Plano ng Google na palawakin ang pagsusuri sa buong mundo sa 2027"
 # [en] contact_header: "Contact"
 contact_header: "Konkakin"
 # [en] contact_email: "Email"
@@ -66,21 +65,29 @@ open_letter_cta: "Basahin ang aming open letter na tumututol sa programa ng Andr
 # Meta
 
 # Hero
-# hero_lede: "Your phone is about to stop being yours."
-# hero_countdown_label: "days until lockdown"
-# hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
-# hero_kicker: "Every app and every device, worldwide, with no opt-out."
+# Machine translation (LLM). Needs native-speaker review.
+hero_lede: "Malapit nang hindi maging iyo ang sarili mong telepono."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Magiging saradong platform ang Android sa 2027"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Isara ang banner"
+# Machine translation (LLM). Needs native-speaker review.
+hero_sub: "Simula sa 2027[*](FAQ_URL), isang update na tahimik na ipapadala ng Google nang walang pahintulot mo ang **haharang sa bawat Android app** na ang developer ay hindi nagrehistro sa Google, pumirma sa kontrata nito, nagbayad, at nagsumite ng ID na inisyu ng gobyerno."
+# Machine translation (LLM). Needs native-speaker review.
+hero_kicker: "Bawat app at bawat device sa buong mundo, nang walang opsiyong tumanggi."
 
 # What Google is doing
 # what_heading: "What Google is doing"
-# what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Sinusuri ng Android developer verification (ADV) kung inirehistro ng isang beripikadong developer ang app na gusto mong i-install."
 # what_registration: "Registration requires:"
 # what_req_fee: "Paying a fee to Google"
 # what_req_terms: "Agreeing to Google's Terms and Conditions"
 # what_req_id: "Surrendering your government-issued identification"
 # what_req_signing: "Providing evidence of your private signing key"
 # what_req_appids: "Listing all current and all future application identifiers"
-# what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Ikaw ang dapat magpasya kung aling mga app ang pagtitiwalaan mo sa sarili mong telepono."
 
 # Who this hurts
 # impact_heading: "Who this hurts"
@@ -144,7 +151,6 @@ open_letter_cta: "Basahin ang aming open letter na tumututol sa programa ng Andr
 # act_dev_resist: "Google's plan only works if developers comply. Don't."
 # act_dev_talk: "Talk other developers and organizations out of signing up."
 # act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
-# act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
 # act_google_heading: "Google employees"
 # act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
 
@@ -235,7 +241,8 @@ open_letter_cta: "Basahin ang aming open letter na tumututol sa programa ng Andr
 # footer_get_involved: "Get involved"
 # footer_take_action: "Take action & resources"
 # footer_open_letter: "Open letter"
-# footer_add_banner: "Add countdown banner"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Idagdag ang banner sa iyong website"
 # footer_sign_petition: "Sign the petition"
 # footer_contact: "Contact"
 # footer_report_issues: "Report site issues"
@@ -248,7 +255,50 @@ open_letter_cta: "Basahin ang aming open letter na tumututol sa programa ng Andr
 # FAQ page
 footer_faq: "FAQ"
 faq_title: "Mga Madalas Itanong"
-faq_description: "Mga madalas itanong tungkol sa programa ng Google para sa Android developer verification at ang paparating na app lockdown."
-faq_intro: "Mga sagot sa mga karaniwang tanong tungkol sa programa ng Google para sa Android developer verification at sa app lockdown. Patuloy naming palalawakin ang pahinang ito habang umuusad ang sitwasyon."
-faq_q_datechange: "Bakit nagbago ang petsa ng lockdown mula Setyembre 2026 patungong Enero 2027?"
-faq_a_datechange: "Ang lockdown ay unang sinabing magsisimula sa Setyembre 2026 sa apat na paunang bansa. Mula noon, ito ay na-update upang limitahan ang paunang rollout sa isang tiyak na listahan ng mga Android app store, na hindi kasama ang F-Droid. Nangangahulugan ito na ang aktibasyon sa Setyembre ay HINDI makakaapekto sa F-Droid mismo o sa anumang mga app na na-install sa pamamagitan ng F-Droid. Ang petsa kung kailan magsisimulang maapektuhan ng lockdown ang mga gumagamit ng F-Droid ay hindi pa nailalathala. Patuloy naming ia-update ang pahinang ito sa anumang bagong detalye ng timeline na ibibigay sa amin. Para sa karagdagang detalye, tingnan ang [FAQ ng Google para sa developer verification](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Huling sinuri"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Mga sanggunian"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Ano ang pagberipika sa mga developer ng Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "Noong huling bahagi ng 2025, inanunsyo ng Google ang paghihigpit sa pamamagitan ng pagberipika sa mga developer ng Android (Android Developer Verification (ADV)). Layunin nitong harangin sa mga device na sertipikado ng Android ang pag-install ng mga app mula sa mga developer na hindi nagrehistro ng kanilang sarili at mga app sa sentral na rehistro ng Google."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Kailan ako maaapektuhan ng ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "Noong Setyembre 2026, sinimulan ng Google na ipatupad ang ADV sa mga app na ini-install mula sa ilang piling app store, at sa Brazil, Indonesia, Singapore, at Thailand lang. Nagbabanta ang Google na palawakin sa buong mundo ang pagharang sa lahat ng app mula sa lahat ng pinagmulan sa 2027, pero wala pa itong ibinigay na tiyak na petsa."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Ano ang device na sertipikado ng Android?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Magagamit lang ng telepono o ibang device ang pangalang “Android™” kung sumusunod ito sa programa ng Google para sa sertipikasyon ng Android. Kailangan ito para magkaroon ng Google Play Store at iba pang serbisyo gaya ng Google Mobile Services. Kung may Google Play Store ang telepono mo, malamang na sertipikado ito ng Android. Hindi maaapektuhan ng paghihigpit ang ibang operating system na hango sa AOSP gaya ng LineageOS, GrapheneOS, at /e/OS."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Aling mga app store ang apektado ng ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Sa ngayon, ipinapatupad ang ADV sa Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store, at V-Appstore. Nagbabanta ang Google na sa isang hindi pa tinukoy na petsa sa 2027 ay haharangin din nito ang mga app mula sa ibang tindahan, kabilang ang mga independiyenteng tindahan gaya ng F-Droid."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Apektado ba ng ADV ang mga app na direktang ini-install (“sideloading”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Sa ngayon, hindi hinaharang ng ADV ang mga app na direktang ini-install mula sa web o iba pang pinagmulan (karaniwang tinatawag na “sideloading”). Pero sinabi ng Google na sa 2027 ay magsisimula itong humarang ng mga app mula sa lahat ng pinagmulan, kaya malamang na kasama ang mga direktang ini-install sa device mo."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Ano ang mangyayari sa paborito kong app kung hindi magrehistro sa Google ang developer?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Kung ayaw o hindi kayang magrehistro ng developer sa Google, haharangin ng mga serbisyo ng Android para sa pagberipika ang lahat ng app niya. Palihim nang na-install ang mga serbisyong ito sa lahat ng device na sertipikado ng Android. Hindi mo mai-install ang app sa device mo. Kung naka-install na ito, hindi mo mai-install ang mga update, kahit ang mahahalagang update sa seguridad."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Puwede ko bang i-off ang ADV sa device ko?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Walang alam na paraan para i-off o i-uninstall ang serbisyo ng Android para sa pagberipika kapag na-activate na ito."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "May paraan ba para malampasan ang ADV at makapag-install ng mga app ng mga hindi rehistradong developer?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "May masalimuot na prosesong tinatawag ng Google na “Advanced Flow” na baka magpahintulot sa iyo na mag-install ng mga app ng mga hindi rehistradong developer sa loob ng limitadong panahon. Bukod sa iba pang hadlang, kailangan mong ideklarang developer ka at maghintay nang 24 na oras."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Developer ako. Dapat ba akong magrehistro sa Google?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Inirerekomenda naming huwag magrehistro dahil permanente kang matatali sa mga tuntunin at kundisyon ng programa ng Google para sa mga developer. Puwedeng baguhin ng Google ang mga ito kahit kailan nito gusto, at ginagawa nga nito iyon, pati sa mga singil, paraan ng pagtukoy ng pagkakakilanlan, at mga kinakailangan sa pagpaparehistro ng app."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Bakit ngayon ipinipilit ng Google ang pagberipika sa mga developer?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  Ayon sa Google, pinipilit ng mga manloloko ang mga tao na mag-install ng mga app na nagnanakaw ng pera o personal na impormasyon. Kapag tinanggal ang isang app, mabilis na makakapaglabas ang parehong mga tao ng ibang app sa ibang pangalan. Sinasabi ng Google na makakatulong ang pag-uugnay ng mga app sa beripikadong pagkakakilanlan para makilala at maharang ang mga paulit-ulit na lumalabag.
+
+  Tutol ang Keep Android Open sa pagbibigay sa iisang kumpanya ng ganoon kalaking kontrol sa paraan ng pagbabahagi ng mga tao ng sarili nilang software. Hindi masasabi ng pagberipika sa pagkakakilanlan ng developer kung ano ang gagawin ng app sa data mo.

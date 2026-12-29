@@ -87,4 +87,4 @@ Jeśli jesteś pracownikiem lub podwykonawcą Google o czystym sumieniu i masz w
 
 ### Właściciele stron internetowych: Okażcie swoje wsparcie {#webmasters}
 
-[Dodajcie baner z odliczaniem na swoją stronę](/banner) za pomocą jednego tagu `<script>` — bez dodatkowych zależności, z 20 wbudowanymi wersjami językowymi, z pełną możliwością konfiguracji.
+[Dodajcie baner kampanii na swoją stronę](/banner) za pomocą jednego tagu `<script>` — bez dodatkowych zależności, z 38 wbudowanymi wersjami językowymi, z pełną możliwością konfiguracji.

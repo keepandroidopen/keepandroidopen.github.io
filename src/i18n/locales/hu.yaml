@@ -31,8 +31,8 @@
 
 # [en] title: "Keep Android Open"
 title: "Maradjon nyílt az Android"
-# [en] description: "Your phone is about to stop being yours. In September 2026, Google will block every Android app whose developer hasn't registered with them."
-description: "Az Android megőrzése mint szabad, nyílt platform, ahol bárki fejleszthet alkalmazásokat."
+# Machine translation (LLM). Needs native-speaker review.
+description: "Az Android lezárása már elkezdődött · A Google 2027-re tervezi a világméretű bevezetést"
 # [en] contact_header: "Contact"
 contact_header: "Kapcsolat"
 # [en] contact_email: "Email"
@@ -53,16 +53,16 @@ site_copyright: "**Szerzői jog:** Nincs. Ez a munka szabadon felhasználható."
 open_letter_cta: "Olvasd el nyílt levelünket az Android fejlesztőellenőrzési program ellen"
 # [en] hero_lede: "Your phone is about to stop being yours."
 hero_lede: "A telefonod többé nem lesz igazán a tied."
-# [en] hero_countdown_label: "days until lockdown"
-hero_countdown_label: "nap a zárolásig"
-# [en] hero_sub: "Starting September 2026, a silent update, nonconsensually pushed by Google, will **block every Android app** whose developer hasn't registered with Google, signed their contract, paid up, and handed over government ID."
+# Machine translation (LLM). Needs native-speaker review.
+rollout_status: "Az Android 2027-ben zárt platformmá válik"
+# Machine translation (LLM). Needs native-speaker review.
+banner_close: "Szalag bezárása"
 hero_sub: "2027-től[*](FAQ_URL) egy csendes frissítés, amelyet a Google a felhasználók beleegyezése nélkül küld ki, **blokkolni fog minden Android-alkalmazást**, amelynek fejlesztője nem regisztrált a Google-nál, nem fogadta el a feltételeket, és nem igazolta a személyazonosságát."
-# [en] hero_kicker: "Every app and every device, worldwide, with no opt-out."
 hero_kicker: "Minden alkalmazás és minden eszköz világszerte, kilépési lehetőség nélkül."
 # [en] what_heading: "What Google is doing"
 what_heading: "Mit csinál a Google"
-# [en] what_intro: "In August 2025, Google [announced](https://developer.android.com/developer-verification) a new requirement: starting September 2026, **every Android app developer must register centrally with Google** before their software can be installed on any device. Not just Play Store apps: all apps. This includes apps shared between friends, distributed through [F-Droid](https://f-droid.org), built by hobbyists for personal use. Independent developers, church and community groups, and hobbyists alike will all be frozen out of being able to develop and distribute their software."
-what_intro: "2025 augusztusában a Google [bejelentette](https://developer.android.com/developer-verification) az új követelményt: 2027-től **minden Android-alkalmazás**..."
+# Machine translation (LLM). Needs native-speaker review.
+what_intro: "Az Android fejlesztői ellenőrzése (ADV) megvizsgálja, hogy a telepíteni kívánt alkalmazást igazolt fejlesztő regisztrálta-e."
 # [en] what_registration: "Registration requires:"
 what_registration: "A regisztráció megköveteli:"
 # [en] what_req_fee: "Paying a fee to Google"
@@ -75,8 +75,8 @@ what_req_id: "Hatósági személyazonosító okmány benyújtását"
 what_req_signing: "Az aláírókulcs birtoklásának igazolását"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
 what_req_appids: "Az összes jelenlegi és jövőbeli alkalmazásazonosító listájának megadását"
-# [en] what_pullquote: "If a developer does not comply, their apps get silently blocked on every Android device worldwide."
-what_pullquote: "Ha egy fejlesztő nem felel meg, az alkalmazásai csendben blokkolódnak minden Android-eszközön világszerte."
+# Machine translation (LLM). Needs native-speaker review.
+what_pullquote: "Te dönthesd el, melyik alkalmazásban bízol a saját telefonodon."
 # [en] impact_heading: "Who this hurts"
 impact_heading: "Kit érint ez"
 # [en] impact_you_heading: "You"
@@ -183,8 +183,6 @@ act_dev_resist: "A rendszer csak együttműködéssel működik. Ne támogasd."
 act_dev_talk: "Beszélj más fejlesztőkkel és szervezetekkel."
 # [en] act_dev_warn: "Add the [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) to your apps to warn users."
 act_dev_warn: "Adj figyelmeztetést az alkalmazásaidhoz."
-# [en] act_dev_banner: "Run a website? [Add the countdown banner.](/banner)"
-act_dev_banner: "Van weboldalad? [Add hozzá a visszaszámláló bannert.](/banner)"
 # [en] act_google_heading: "Google employees"
 act_google_heading: "Google alkalmazottak"
 # [en] act_google_text: "If you know something about the program's technical implementation or internal rationale, contact [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) from a *non-work* machine and a *non-Gmail* account. Strict confidence guaranteed."
@@ -287,8 +285,8 @@ footer_get_involved: "Vegyél részt"
 footer_take_action: "Lépések és források"
 # [en] footer_open_letter: "Open letter"
 footer_open_letter: "Nyílt levél"
-# [en] footer_add_banner: "Add countdown banner"
-footer_add_banner: "Add hozzá a visszaszámláló bannert"
+# Machine translation (LLM). Needs native-speaker review.
+footer_add_banner: "Helyezd el a szalagot a weboldaladon"
 # [en] footer_sign_petition: "Sign the petition"
 footer_sign_petition: "Írd alá a petíciót"
 # [en] footer_contact: "Contact"
@@ -371,7 +369,50 @@ footer_help_translate: "Segíts fordítani"
 # FAQ page
 footer_faq: "GYIK"
 faq_title: "Gyakran ismételt kérdések"
-faq_description: "Gyakran ismételt kérdések a Google Android-fejlesztőellenőrzési programjáról és a közelgő alkalmazászárolásról."
-faq_intro: "Válaszok a Google Android-fejlesztőellenőrzési programjával és az alkalmazászárolással kapcsolatos gyakori kérdésekre. Ahogy a helyzet alakul, folyamatosan bővítjük ezt az oldalt."
-faq_q_datechange: "Miért változott a zárolás dátuma 2026 szeptemberéről 2027 januárjára?"
-faq_a_datechange: "A zárolásról eredetileg azt közölték, hogy 2026 szeptemberében indul négy kezdeti országban. Azóta frissítették, hogy a kezdeti bevezetést az Android-alkalmazásboltok egy meghatározott listájára korlátozzák, amely nem tartalmazza az F-Droidot. Ez azt jelenti, hogy a szeptemberi aktiválás NEM érinti magát az F-Droidot, sem az F-Droidon keresztül telepített alkalmazásokat. Az a dátum, amikor a zárolás elkezdi érinteni az F-Droid felhasználóit, még nincs közzétéve. Ezt az oldalt folyamatosan frissítjük minden újabb ütemezési részlettel, amelyet megkapunk. További részletekért lásd a [Google fejlesztőellenőrzési GYIK-ját](https://developer.android.com/developer-verification/guides/faq#general)."
+# Machine translation (LLM). Needs native-speaker review.
+faq_reviewed: "Utoljára ellenőrizve"
+# Machine translation (LLM). Needs native-speaker review.
+faq_references: "Források"
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_verification: "Mit jelent az Android-fejlesztők ellenőrzése?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_verification: "A Google 2025 végén jelentette be az Android-fejlesztők ellenőrzésével (Android Developer Verification (ADV)) járó korlátozást. Célja, hogy az Android-tanúsítvánnyal rendelkező eszközökre ne lehessen olyan fejlesztők alkalmazásait telepíteni, akik magukat és alkalmazásaikat nem regisztrálták a Google központi nyilvántartásában."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_datechange: "Mikor érint engem az ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_datechange: "A Google 2026 szeptemberében kezdte megkövetelni az ADV-t néhány kiválasztott áruházból telepített alkalmazásnál, és csak Brazíliában, Indonéziában, Szingapúrban és Thaiföldön. A Google azzal fenyeget, hogy 2027-ben világszerte minden forrásból származó összes alkalmazásra kiterjeszti a tiltást, de pontos dátumot még nem közölt."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_certification: "Mi az Android-tanúsítvánnyal rendelkező eszköz?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_certification: "Egy telefon vagy más eszköz csak akkor viselheti az „Android™” nevet, ha megfelel a Google Android-tanúsítási programjának. Ez a Google Play Áruház és más szolgáltatások, például a Google Mobile Services előfeltétele. Ha a telefonodon van Google Play Áruház, valószínűleg van Android-tanúsítványa. A tiltás nem érinti az AOSP-re épülő más operációs rendszereket, például a LineageOS-t, a GrapheneOS-t és az /e/OS-t."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_stores: "Mely alkalmazásáruházakat érinti az ADV?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_stores: "Az ADV jelenleg a következő áruházakban kötelező: Galaxy Store, HONOR App Market, OPPO App Market, GetApps, Palm Store és V-Appstore. A Google azzal fenyeget, hogy 2027-ben egy még meg nem nevezett időpontban más áruházak, köztük az F-Droidhoz hasonló független áruházak alkalmazásait is letiltja."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_sideloading: "Érinti az ADV a közvetlenül telepített alkalmazásokat is („sideloading”)?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_sideloading: "Az ADV jelenleg nem tiltja a közvetlenül az internetről vagy más forrásból telepített alkalmazásokat (ezt nevezik „sideloadingnak”). A Google viszont közölte, hogy 2027-ben minden forrásból származó alkalmazást elkezd blokkolni, feltehetően azokat is, amelyeket közvetlenül az eszközödre telepítesz."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_updates: "Mi lesz a kedvenc alkalmazásommal, ha a fejlesztő nem regisztrál a Google-nél?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_updates: "Ha a fejlesztő nem akar vagy nem tud regisztrálni a Google-nél, az Android ellenőrző rendszerszolgáltatásai az összes alkalmazását letiltják. Ezeket már titokban telepítették minden Android-tanúsítvánnyal rendelkező eszközre. Nem tudod majd telepíteni az alkalmazást, ha pedig már telepítetted, nem tudsz frissítéseket telepíteni, még kritikus biztonsági frissítéseket sem."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_disable: "Kikapcsolhatom az ADV-t az eszközömön?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_disable: "Nincs ismert mód az Android ellenőrző szolgáltatásának kikapcsolására vagy eltávolítására az aktiválás után."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_bypass: "Megkerülhetem az ADV-t, hogy nem regisztrált fejlesztők alkalmazásait telepítsem?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_bypass: "A Google által „Advanced Flow” néven emlegetett bonyolult eljárás korlátozott ideig lehetővé teheti nem regisztrált fejlesztők alkalmazásainak telepítését. Egyéb akadályok mellett fejlesztőnek kell nyilvánítanod magad, és kötelezően várnod kell 24 órát."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_developers: "Fejlesztő vagyok. Regisztráljak a Google-nél?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_developers: "Nem javasoljuk a regisztrációt, mert azzal visszavonhatatlanul elfogadod a Google fejlesztői programjának feltételeit. A Google idővel tetszése szerint módosíthatja és módosítja is ezeket, akárcsak a díjszabását, a személyazonosítás módjait és az alkalmazások regisztrációs követelményeit."
+# Machine translation (LLM). Needs native-speaker review.
+faq_q_why: "Miért éppen most teszi kötelezővé a Google a fejlesztők ellenőrzését?"
+# Machine translation (LLM). Needs native-speaker review.
+faq_a_why: |-
+  A Google szerint csalók nyomást gyakorolnak az emberekre, hogy pénzt vagy személyes adatokat lopó alkalmazásokat telepítsenek. Amikor egy alkalmazást eltávolítanak, ugyanazok az emberek gyorsan kiadhatnak egy másikat új néven. A Google állítása szerint az alkalmazások összekapcsolása az ellenőrzött személyazonossággal segít felismerni és letiltani a visszaesőket.
+
+  A Keep Android Open ellenzi, hogy egyetlen vállalatnak ekkora beleszólása legyen abba, hogyan osztják meg az emberek a szoftvereiket. A fejlesztő személyazonosságának ellenőrzése nem árulja el, mit tesz egy alkalmazás az adataiddal.

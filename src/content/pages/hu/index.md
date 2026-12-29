@@ -65,7 +65,7 @@ _Csak a fejlesztői beleegyezésen keresztül lehet sikeres az átvételi tervü
 Elriaszthatod alkalmazásfejlesztő társaid és szervezeteket a programra való regisztrálásról.
 Használj fórumokat, közösségi médiát és blogbejegyzéseket az üzenet terjesztéséhez.
 Helyezd el a [FreeDroidWarn könyvtárat](https://github.com/woheller69/FreeDroidWarn) a kódodban, hogy tájékoztasd a alkalmazásod felhasználóit.
-Ha egy weboldalt kezelsz, fontold meg a [visszaszámlálási bannert hozzáadni](/banner) a tetejére.
+Ha egy weboldalt kezelsz, fontold meg a [kampánybannert hozzáadni](/banner) a tetejére.
 
 Ha a Google alkalmazotta vagy vállalkozója vagy, és további betekintésed van a programba, például a tervezett technikai megvalósítás részleteit vagy a program további indokait, kérjük lépj kapcsolatba a [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) címen egy _nem munkai_ gépről és egy _nem-gmail_ fiókból. Az adataidat szigorúan bizalmasan kezeljük.
 
@@ -80,4 +80,4 @@ Ha a Google alkalmazotta vagy vállalkozója vagy, és további betekintésed va
 
 ### Weboldal tulajdonosok: Mutasd támogatásodat {#webmasters}
 
-[Add hozzá a visszaszámláló bannert weboldaladhoz](/banner) egyetlen `<script>` tag-gel — nincs függőség, 20 beépített lokalizáció, teljesen testreszabható.
+[Add hozzá a kampánybannert weboldaladhoz](/banner) egyetlen `<script>` tag-gel — nincs függőség, 38 beépített lokalizáció, teljesen testreszabható.

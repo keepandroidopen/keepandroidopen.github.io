@@ -82,7 +82,7 @@ Android प्लेटफ़ॉर्म के लिए ऐप विकस�
 
 —— केवल डेवलपर्स की सहमति और समर्पण से ही उनकी यह अधिग्रहण योजना सफल हो सकती है। ——
 
-साथी ऐप डेवलपर्स और संगठनों को program में साइन अप करने से मना करें। संदेश फैलाने के लिए community forums, social media (जैसे की WhatsApp, Facebook आदि) का उपयोग करें। अपने ऐप उपयोगकर्ताओं को सूचित करने के लिए अपने code में [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) शामिल करें। यदि आप कोई वेबसाइट चलाते हैं, तो अपने पेज के शीर्ष पर [countdown banner](/banner) जोड़ने पर विचार करें।
+साथी ऐप डेवलपर्स और संगठनों को program में साइन अप करने से मना करें। संदेश फैलाने के लिए community forums, social media (जैसे की WhatsApp, Facebook आदि) का उपयोग करें। अपने ऐप उपयोगकर्ताओं को सूचित करने के लिए अपने code में [FreeDroidWarn library](https://github.com/woheller69/FreeDroidWarn) शामिल करें। यदि आप कोई वेबसाइट चलाते हैं, तो अपने पेज के शीर्ष पर [अभियान का बैनर](/banner) जोड़ने पर विचार करें।
 
 यदि आप Google के किसी कर्मचारी या contractor हैं जिनमें अभी भी अंतरात्मा जीवित है और आपके पास program के बारे में अतिरिक्त जानकारी है, जिसमें तकनीकी कार्यान्वयन विवरण या program के औचित्य शामिल हैं, तो कृपया गैर-कार्य मशीन और गैर-gmail खाते से [tips@keepandroidopen.org](mailto:tips@keepandroidopen.org) पर संपर्क करें। आपकी जानकारी पूर्णतः गोपनीय रखी जाएगी।
 
@@ -102,6 +102,6 @@ Android प्लेटफ़ॉर्म के लिए ऐप विकस�
 
 ### वेबसाइट मालिकों के लिए: अपना समर्थन दिखाएं {#webmasters}
 
-एक `<script>` tag के साथ [अपनी साइट पर countdown banner जोड़ें](/banner) — कोई dependencies नहीं, 20 built-in localizations, पूरी तरह customizable
+एक `<script>` tag के साथ [अपनी साइट पर अभियान का बैनर जोड़ें](/banner) — कोई dependencies नहीं, 38 built-in localizations, पूरी तरह customizable
 
 देखिये ऊपर लिखी तीन बिंदुओं को साफ़ समझ आता है के Google की नीतियां आपके निजता एवं उपभोक्ता अधिकार का सरासर उल्लंधन करता है अतः , कृपया सहयोग प्रदान करें।

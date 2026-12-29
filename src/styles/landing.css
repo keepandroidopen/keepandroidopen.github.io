@@ -76,7 +76,7 @@
       visibility: hidden;
       opacity: 0;
       position: absolute;
-      right: 0;
+      inset-inline-end: 0;
       top: calc(100% + 0.4rem);
       width: 210px;
       max-height: 65vh;
@@ -241,19 +241,23 @@
       color: #fff;
     }
 
-    /* ===== COUNTDOWN ===== */
-    .countdown-strip {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.15rem;
-      padding: 1.5rem 2.5rem;
+    /* ===== ROLLOUT STATUS ===== */
+    .hero .rollout {
+      display: block;
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-weight: 900;
+      line-height: 1.15;
+      text-transform: uppercase;
+      padding: 1.25rem clamp(1rem, 4vw, 2rem);
+      text-decoration: none;
+      text-wrap: balance;
+      overflow-wrap: anywhere;
       background: linear-gradient(135deg, #b71c1c, #d32f2f, #e53935);
       background-size: 200% 200%;
       animation: pulse-bg 4s ease-in-out infinite;
       border-radius: 1rem;
       color: #fff;
-      max-width: 340px;
+      max-width: 36rem;
       margin: 0 auto;
       box-shadow: 0 8px 32px rgba(211, 47, 47, 0.3);
     }
@@ -263,24 +267,13 @@
       50% { background-position: 100% 50%; }
     }
 
-    .countdown-number {
-      font-size: clamp(3rem, 8vw, 4.5rem);
-      font-weight: 900;
-      line-height: 1;
-      letter-spacing: -0.03em;
-      font-variant-numeric: tabular-nums;
+    .hero .rollout:hover, .hero .rollout:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
     }
 
-    .countdown-label {
-      font-size: 0.85rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      opacity: 0.9;
-
-      [lang^="fa"] & {
-        letter-spacing: unset;
-      }
+    @media (prefers-reduced-motion: reduce) {
+      .hero .rollout { animation: none; }
     }
 
     /* ===== SCROLL CUE ===== */
