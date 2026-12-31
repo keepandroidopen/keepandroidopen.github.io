@@ -61,7 +61,7 @@ what_req_fee: "Eine Gebühr an Google zahlen"
 # [en] what_req_terms: "Agreeing to Google's Terms and Conditions"
 what_req_terms: "Zustimmung zu den Nutzungsbedingungen von Google"
 # [en] what_req_id: "Surrendering your government-issued identification"
-what_req_id: "Abgabe des amtlichen Ausweises"
+what_req_id: "Hochladen eines amtlichen Ausweises"
 # [en] what_req_signing: "Providing evidence of your private signing key"
 what_req_signing: "Nachweis des privaten Signaturschlüssels"
 # [en] what_req_appids: "Listing all current and all future application identifiers"
@@ -92,7 +92,7 @@ impact_gov_heading: "Regierungen und Zivilgesellschaft"
 # [en] impact_gov_p1: "Google has a [documented track record](https://www.aclu.org/news/free-speech/app-store-oligopoly) of complying when authoritarian regimes demand app removals. With this program, the software that runs your country's institutions will exist at the pleasure of a single unaccountable foreign corporation."
 impact_gov_p1: >-
   Google [hat bereits in der Vergangenheit Apps entfernt](https://www.aclu.org/news/free-speech/app-store-oligopoly), weil autoritäre Regime dies gefordert hatten.
-  Mit diesem Programm wird die Software, die die Institutionen Deines Landes steuert, dem Gutdünken eines einzigen, nicht rechenschaftspflichtigen ausländischen Konzerns unterworfen sein.
+  Mit diesem Programm wird die Software, die die Institutionen Deines Landes am Leben hält, von dem Gutdünken eines einzigen, nicht rechenschaftspflichtigen ausländischen Konzerns abhängen.
 # [en] impact_gov_p2: "The [EFF calls](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship) app gatekeeping \"an ever-expanding pathway to internet censorship.\""
 impact_gov_p2: >-
   Die [EFF bezeichnet](https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship) App-Gatekeeping "einen sich ständig erweiternden
@@ -108,7 +108,7 @@ flow_step1: "Öffne die Systemeinstellungen und suche nach den Entwickleroptione
 # [en] flow_step2: "Tap the build number **seven times** to enable Developer Mode"
 flow_step2: "Tippe **sieben Mal** auf die Build-Nummer, um den Entwicklermodus zu aktivieren."
 # [en] flow_step3: "Dismiss scare screens about coercion"
-flow_step3: "Übergeh die abschreckende Meldung über mögliche Schäden."
+flow_step3: "Wegklicken der abschreckende Meldung über mögliche Schäden."
 # [en] flow_step4: "Enter your PIN"
 flow_step4: "Gib Deine PIN ein."
 # [en] flow_step5: "Restart the device"
@@ -125,7 +125,7 @@ flow_step9: "Bestätige erneut, dass Du \"die Risiken\" verstehst."
 flow_summary: "Neun Schritte. Eine erzwungene 24-stündige Bedenkzeit. *Zur Installation von Software auf einem Gerät, das Dein Eigentum ist.*"
 # [en] flow_detail: "Worse: this flow runs entirely through **Google Play Services**, not the Android OS. Google can change it, tighten it, or kill it at any time, with no OS update required and no consent needed."
 flow_detail: >-
-  Schlimmer noch: dieser Ablauf findet vollständig über die **Google-Play-Dienste** statt, nicht über das Android-Betriebssystem. Google kann dies jederzeit ändern, einschränken
+  Schlimmer noch: dieser Ablauf findet vollständig über die **Google-Play-Dienste** statt, nicht über das Android-Betriebssystem. Google kann diesen Weg jederzeit ändern, einschränken
   oder ganz abschalten, ohne dass ein Betriebssystem-Update oder eine Zustimmung erforderlich ist.
 # [en] precedent_heading: "This is bigger than Android"
 precedent_heading: "Das ist größer als Android."
@@ -134,7 +134,7 @@ precedent_pullquote: "Wenn Google nachträglich Milliarden von Geräten sperren 
 # [en] precedent_p1: "The principle being established: **the company that made your device gets to decide, after you've bought it, what software you're allowed to run.** In software, this is called a \"rug pull\"; but at least you could always install competing software. In hardware, it is a *fait accompli* that strips you of your agency and renders you powerless to the whims of a single unaccountable gatekeeper and convicted monopolist."
 precedent_p1: >-
   Dadurch wird dieses Prinzip eingeführt: **Das Unternehmen, das Dein Gerät hergestellt hat, entscheidet nach dem Kauf, welche Software Du darauf ausführen darfst.** In der Softwarebranche spricht man
-  von einem "Rug Pull"; dort könnte man aber immer noch Konkurrenzprodukte installieren. In der Hardwarebranche hingegen handelt es sich um eine vollendete Tatsache, die einem die Handlungsfähigkeit raubt
+  von einem "Rug Pull"; dort könnte man aber immer noch Software der Konkurenz installieren. In der Hardwarebranche hingegen handelt es sich um eine vollendete Tatsache, die einem die Handlungsfähigkeit raubt
   und einen den Launen eines einzelnen, nicht zur Rechenschaft gezogenen Gatekeepers und verurteilten Monopolisten ausliefert.
 # [en] precedent_p2: "Android's openness was never just a feature. It was the *promise* that distinguished it from iPhone. Millions chose Android for exactly that reason. Google is now revoking that promise unilaterally, on devices *already* in people's pockets, because they've decided they have enough market dominance and regulatory capture to get away with it."
 precedent_p2: >-
@@ -196,7 +196,7 @@ act_regulators:  >-
   und möchten direkt von Betroffenen und besorgten Personen hören.
 # [en] act_share: "**Share this page.** Link to [keepandroidopen.org](https://keepandroidopen.org) everywhere."
 act_share: >-
-  **Teile diese Seite.** Setze einen Link zu [keepandroidopen.org](https://keepandroidopen.org) überall.
+  **Teile diese Seite.** Verlink [keepandroidopen.org](https://keepandroidopen.org) überall.
 # [en] act_astroturf: "**Push back on astroturfers.** The \"well, actually...\" crowd is out in force. Don't let them set the narrative."
 act_astroturf: >-
   **Wehre Dich gegen Astroturfer.** Die "Nun ja, eigentlich ..."-Fraktion ist zahlreich vertreten. Lass nicht zu, dass sie die Deutungshoheit übernehmen.
@@ -272,7 +272,7 @@ closing_share_heading: "Verbreite die Nachricht"
 # [en] social_callout_x_1: "Starting September 2026, Google will block any Android app whose developer hasn't registered and provided government ID. This affects every Android device worldwide. Learn more: {url} @AlteredDeal #KeepAndroidOpen"
 social_callout_x_1: "Ab 2027 blockiert Google alle Android-Apps, deren Entwickler sich nicht registriert und eine staatliche ID vorgelegt haben. Dies betrifft alle Android-Geräte weltweit. Mehr dazu: {url} @AlteredDeal #KeepAndroidOpen"
 # [en] social_callout_x_2: "Google announced that all Android app developers must register centrally, pay a fee, and submit government ID, or their apps will be blocked on every device. over 67 organizations oppose this. {url} @AlteredDeal #KeepAndroidOpen"
-social_callout_x_2: "Google: alle Android-Entwickler müssen sich registrieren, eine Gebühr zahlen und einen Ausweis vorlegen, sonst werden ihre Apps blockiert. Über 67 Organisationen lehnen das ab. {url} @AlteredDeal #KeepAndroidOpen"
+social_callout_x_2: "Google: alle Android-Entwickler müssen sich registrieren, eine Gebühr zahlen und einen Ausweis hochladen, sonst werden ihre Apps blockiert. Über 67 Organisationen lehnen das ab. {url} @AlteredDeal #KeepAndroidOpen"
 # [en] social_callout_x_3: "Android's openness distinguished it from iPhone for 17 years. Google is now requiring mandatory developer registration for all apps, including those distributed outside the Play Store. {url} #KeepAndroidOpen"
 social_callout_x_3: "Androids Offenheit unterschied es 17 Jahre lang vom iPhone. Google verlangt nun die obligatorische Entwicklerregistrierung für alle Apps, auch für solche, die außerhalb des Play Stores vertrieben werden. {url} #KeepAndroidOpen"
 # [en] social_callout_x_4: "F-Droid, the open-source Android app store, calls Google's developer verification an \"existential threat\" to alternative app distribution. The EFF warns it creates a pathway to censorship. {url} #KeepAndroidOpen"
@@ -294,13 +294,13 @@ social_callout_linkedin_2: "Androids Offenheit ist seit fast zwei Jahrzehnten se
 # [en] social_callout_linkedin_3: "Google's developer verification program would give a single company the technical ability to block any app, from any developer, on any certified Android device worldwide. This affects independent developers, open-source projects, and the principle that you control the software on hardware you own. {url} #KeepAndroidOpen"
 social_callout_linkedin_3: "Googles Entwicklerverifizierungsprogramm würde einem einzelnen Unternehmen die technische Möglichkeit geben, jede App von jedem Entwickler auf jedem zertifizierten Android-Gerät weltweit zu blockieren. Dies betrifft unabhängige Entwickler, Open-Source-Projekte und das Prinzip, dass man die Software auf eigener Hardware selbst kontrolliert. {url} #KeepAndroidOpen"
 # [en] social_callout_linkedin_4: "F-Droid estimates 85% of its open-source apps could face distribution issues under Google's new developer verification rules. The requirement for government ID and signing keys creates barriers for anonymous contributors, developers in sanctioned countries, and volunteer-maintained projects. {url} #KeepAndroidOpen"
-social_callout_linkedin_4: "F-Droid schätzt, dass 85 % seiner Open-Source-Apps aufgrund der neuen Entwicklerverifizierungsregeln von Google mit Vertriebsproblemen konfrontiert sein könnten. Die Anforderung eines amtlichen Ausweises und von Signaturschlüsseln stellt eine Hürde für anonyme Mitwirkende, Entwickler in sanktionierten Ländern und ehrenamtlich betreute Projekte dar. {url} #KeepAndroidOpen"
+social_callout_linkedin_4: "F-Droid schätzt, dass 85 % seiner Open-Source-Apps aufgrund der neuen Entwicklerverifizierungsregeln von Google mit Vertriebsproblemen konfrontiert sein könnten. Die Forderung nach einem amtlichen Ausweises und Signaturschlüsseln stellt eine Hürde für anonyme Mitwirkende, Entwickler in sanktionierten Ländern und ehrenamtlich betreute Projekte dar. {url} #KeepAndroidOpen"
 # [en] social_callout_bluesky_1: "Starting September 2026, Google will block any Android app whose developer hasn't registered and provided government ID. This affects all apps, not just Play Store apps. F-Droid calls it an \"existential threat.\" @keepandroidopen.bsky.social #KeepAndroidOpen {url}"
 social_callout_bluesky_1: "Ab 2027 blockiert Google alle Android-Apps, deren Entwickler sich nicht registriert und ausgewiesen haben. Betrifft alle Apps, nicht nur den Play Store. F-Droid nennt dies eine \"existenzielle Bedrohung\". @keepandroidopen.bsky.social #KeepAndroidOpen {url}"
 # [en] social_callout_bluesky_2: "Google is requiring all Android developers to register centrally, pay a fee, and submit government ID. Apps from unregistered developers will be silently blocked. over 67 organizations oppose this. @keepandroidopen.bsky.social {url}"
-social_callout_bluesky_2: "Google verlangt von allen Android-Entwicklern Registrierung, Gebühr und amtlichen Ausweis. Apps nicht registrierter Entwickler werden blockiert. Über 67 Organisationen lehnen das ab. @keepandroidopen.bsky.social {url}"
+social_callout_bluesky_2: "Google verlangt von allen Android-Entwicklern eine Registrierung, eine Gebühr und einen amtlichen Ausweis. Apps nicht registrierter Entwickler werden blockiert. Über 67 Organisationen lehnen das ab. @keepandroidopen.bsky.social {url}"
 # [en] social_callout_bluesky_3: "After 17 years of marketing Android as an open platform, Google is mandating developer registration for all apps. Independent developers, open-source contributors, and alternative stores like F-Droid face an uncertain future. @keepandroidopen.bsky.social {url}"
-social_callout_bluesky_3: "Nach 17 Jahren Android als offene Plattform macht Google die Registrierung aller Entwickler verpflichtend. Unabhängige Entwickler, Open-Source und Stores wie F-Droid stehen vor ungewisser Zukunft. @keepandroidopen.bsky.social {url}"
+social_callout_bluesky_3: "Nach 17 Jahren Android als offene Plattform macht Google die Registrierung aller Entwickler verpflichtend. Unabhängige Entwickler, Open-Source und Stores wie F-Droid stehen vor einer ungewissen Zukunft. @keepandroidopen.bsky.social {url}"
 # [en] social_callout_bluesky_5: "The EFF warns that Google's developer verification creates \"a pathway to censorship.\" Developers in restrictive countries, anonymous open-source contributors, and privacy tool maintainers are among those most affected. @keepandroidopen.bsky.social {url}"
 social_callout_bluesky_5: "Die EFF warnt, dass Googles Entwicklerverifizierung \"einen Weg zur Zensur ebnet\". Entwickler in restriktiven Ländern, anonyme Open-Source-Mitwirkende und Betreuer von Datenschutztools gehören zu den am stärksten Betroffenen. @keepandroidopen.bsky.social {url}"
 # [en] social_callout_bluesky_6: "Google's plan to block unverified apps is a 'rug pull' on the 3 billion people who chose Android for its openness. Don't let them turn your phone into a walled garden. @keepandroidopen.bsky.social #KeepAndroidOpen {url}"
@@ -419,7 +419,7 @@ faq_q_verification: "Was ist die Android-Entwicklerverifizierung?"
 # Machine translation (LLM). Needs native-speaker review.
 faq_a_verification: "Ende 2025 kündigte Google die Sperre durch die Android-Entwicklerverifizierung (Android Developer Verification (ADV)) an. Sie soll auf Android-zertifizierten Geräten die Installation von Apps verhindern, deren Entwickler sich und ihre Apps nicht zentral bei Google registriert haben."
 # Machine translation (LLM). Needs native-speaker review.
-faq_q_datechange: "Wann betrifft mich ADV?"
+faq_q_datechange: "Wann betrifft mich die Android-Entwicklerverifizierung?"
 # Machine translation (LLM). Needs native-speaker review.
 faq_a_datechange: "Seit September 2026 setzt Google ADV für Apps aus einigen ausgewählten App-Stores durch, zunächst nur in Brasilien, Indonesien, Singapur und Thailand. Google droht, die Sperre 2027 weltweit auf alle Apps aus sämtlichen Quellen auszuweiten. Einen genauen Termin hat Google bisher nicht genannt."
 # Machine translation (LLM). Needs native-speaker review.
